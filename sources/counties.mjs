@@ -1,0 +1,559 @@
+/**
+ * The county/code source register.
+ *
+ * One entry per county. Each code points at the official directory that
+ * publishes club crests, the adapter that understands that directory, and a
+ * status:
+ *   ready    - configured; scrape it
+ *   pending  - no usable directory identified yet (recorded as a gap)
+ *   blocked  - directory exists but publishes no crest artwork
+ *   imported - already collected by the original service library
+ *
+ * `legacyPrefix` tells the coverage report how to recognise older register
+ * entries that predate the explicit `county`/`code` fields.
+ */
+const source = (adapter, url, label, extra = {}) => ({
+  adapter,
+  url,
+  label,
+  status: "ready",
+  ...extra,
+});
+const pending = (note) => ({ status: "pending", note });
+const imported = (note) => ({ status: "imported", note });
+
+export const counties = [
+  {
+    slug: "antrim",
+    name: "Antrim",
+    aliases: ["Aontroim"],
+    province: "Ulster",
+    legacyPrefix: "antrim",
+    sources: {
+      gaa: source(
+        "antrim-assets",
+        "https://antrim.gaa.ie/clubs/",
+        "Antrim GAA club directory",
+      ),
+      lgfa: pending("Official Antrim LGFA domain not yet identified."),
+      camogie: pending("Official Antrim camogie domain not yet identified."),
+    },
+  },
+  {
+    slug: "armagh",
+    name: "Armagh",
+    aliases: ["Ard Mhacha"],
+    province: "Ulster",
+    legacyPrefix: "armagh",
+    sources: {
+      gaa: source(
+        "wp-image-title",
+        "https://armaghgaa.net/clubs/",
+        "Armagh GAA club directory",
+      ),
+      lgfa: pending("Official Armagh LGFA domain not yet identified."),
+      camogie: pending("Armagh camogie directory does not publish crests."),
+    },
+  },
+  {
+    slug: "carlow",
+    name: "Carlow",
+    aliases: ["Ceatharlach"],
+    province: "Leinster",
+    legacyPrefix: "carlow",
+    sources: {
+      gaa: source(
+        "wp-alt-images",
+        "https://carlowgaa.ie/clubs/",
+        "Carlow GAA club directory",
+        {
+          partial: true,
+          note: "Only clubs that publish artwork on the county page are listed; the remaining clubs still need an artwork source.",
+        },
+      ),
+      lgfa: pending("Official Carlow LGFA domain not yet identified."),
+      camogie: pending("Official Carlow camogie domain not yet identified."),
+    },
+  },
+  {
+    slug: "cavan",
+    name: "Cavan",
+    aliases: ["An Cabhán"],
+    province: "Ulster",
+    legacyPrefix: "cavan",
+    sources: {
+      gaa: source(
+        "wordpress-cards",
+        "https://cavangaa.ie/clubs/",
+        "Cavan GAA club directory",
+      ),
+      lgfa: pending("Official Cavan LGFA domain not yet identified."),
+      camogie: pending("Official Cavan camogie domain not yet identified."),
+    },
+  },
+  {
+    slug: "clare",
+    name: "Clare",
+    aliases: ["An Clár"],
+    province: "Munster",
+    legacyPrefix: "clare",
+    sources: {
+      gaa: pending("Clare GAA club directory does not publish crest artwork."),
+      lgfa: pending("Official Clare LGFA domain not yet identified."),
+      camogie: pending("Official Clare camogie domain not yet identified."),
+    },
+  },
+  {
+    slug: "cork",
+    name: "Cork",
+    aliases: ["Corcaigh"],
+    province: "Munster",
+    legacyPrefix: "cork",
+    sources: {
+      gaa: source(
+        "sportlomo-grid",
+        "https://corkgaa.ie/clubs/",
+        "Cork GAA club directory",
+      ),
+      lgfa: pending("Official Cork LGFA domain not yet identified."),
+      camogie: pending("Official Cork camogie domain not yet identified."),
+    },
+  },
+  {
+    slug: "derry",
+    name: "Derry",
+    aliases: ["Doire"],
+    province: "Ulster",
+    legacyPrefix: "derry",
+    sources: {
+      gaa: pending("Derry GAA club directory URL not yet identified."),
+      lgfa: pending("Official Derry LGFA domain not yet identified."),
+      camogie: pending("Official Derry camogie domain not yet identified."),
+    },
+  },
+  {
+    slug: "donegal",
+    name: "Donegal",
+    aliases: ["Dún na nGall"],
+    province: "Ulster",
+    legacyPrefix: "donegal",
+    sources: {
+      gaa: source(
+        "wordpress-cards",
+        "https://donegalgaa.ie/clubs/",
+        "Donegal GAA club directory",
+      ),
+      lgfa: pending("Official Donegal LGFA domain not yet identified."),
+      camogie: pending("Official Donegal camogie domain not yet identified."),
+    },
+  },
+  {
+    slug: "down",
+    name: "Down",
+    aliases: ["An Dún"],
+    province: "Ulster",
+    legacyPrefix: "down",
+    sources: {
+      gaa: source(
+        "wordpress-cards",
+        "https://downgaa.net/clubs/",
+        "Down GAA club directory",
+      ),
+      lgfa: pending("Official Down LGFA domain not yet identified."),
+      camogie: pending("Official Down camogie domain not yet identified."),
+    },
+  },
+  {
+    slug: "dublin",
+    name: "Dublin",
+    aliases: ["Baile Átha Cliath"],
+    province: "Leinster",
+    legacyPrefix: "dublin",
+    sources: {
+      gaa: pending("Dublin GAA club directory URL not yet identified."),
+      lgfa: pending("Official Dublin LGFA directory not yet identified."),
+      camogie: pending("Official Dublin camogie directory not yet identified."),
+    },
+  },
+  {
+    slug: "fermanagh",
+    name: "Fermanagh",
+    aliases: ["Fear Manach"],
+    province: "Ulster",
+    legacyPrefix: "fermanagh",
+    sources: {
+      gaa: pending("Fermanagh GAA club directory URL not yet identified."),
+      lgfa: pending("Official Fermanagh LGFA domain not yet identified."),
+      camogie: pending("Official Fermanagh camogie domain not yet identified."),
+    },
+  },
+  {
+    slug: "galway",
+    name: "Galway",
+    aliases: ["Gaillimh"],
+    province: "Connacht",
+    legacyPrefix: "galway",
+    sources: {
+      gaa: imported("Imported from the service Connacht GAA register."),
+      lgfa: imported("Imported from the service Connacht LGFA register."),
+      camogie: imported("Imported from the service camogie register."),
+    },
+  },
+  {
+    slug: "kerry",
+    name: "Kerry",
+    aliases: ["Ciarraí"],
+    province: "Munster",
+    legacyPrefix: "kerry",
+    sources: {
+      gaa: source(
+        "wordpress-cards",
+        "https://kerrygaa.ie/clubs/",
+        "Kerry GAA club directory",
+      ),
+      lgfa: pending("Official Kerry LGFA domain not yet identified."),
+      camogie: pending("Official Kerry camogie domain not yet identified."),
+    },
+  },
+  {
+    slug: "kildare",
+    name: "Kildare",
+    aliases: ["Cill Dara"],
+    province: "Leinster",
+    legacyPrefix: "kildare",
+    sources: {
+      gaa: source(
+        "wordpress-cards",
+        "https://kildaregaa.ie/clubs/",
+        "Kildare GAA club directory",
+      ),
+      lgfa: source(
+        "wordpress-cards",
+        "https://kildarelgfa.ie/clubs/",
+        "Kildare LGFA club directory",
+      ),
+      camogie: source(
+        "wordpress-cards",
+        "https://kildarecamogie.ie/clubs/",
+        "Kildare camogie club directory",
+      ),
+    },
+  },
+  {
+    slug: "kilkenny",
+    name: "Kilkenny",
+    aliases: ["Cill Chainnigh"],
+    province: "Leinster",
+    legacyPrefix: "kilkenny",
+    sources: {
+      gaa: source(
+        "wordpress-cards",
+        "https://kilkennygaa.ie/clubs/",
+        "Kilkenny GAA club directory",
+      ),
+      lgfa: pending("Official Kilkenny LGFA domain not yet identified."),
+      camogie: source(
+        "wordpress-cards",
+        "https://kilkennycamogie.ie/clubs/",
+        "Kilkenny camogie club directory",
+      ),
+    },
+  },
+  {
+    slug: "laois",
+    name: "Laois",
+    aliases: ["Laoighis"],
+    province: "Leinster",
+    legacyPrefix: "laois",
+    sources: {
+      gaa: source(
+        "wordpress-cards",
+        "https://laoisgaa.ie/clubs/",
+        "Laois GAA club directory",
+      ),
+      lgfa: source(
+        "wordpress-cards",
+        "https://laoislgfa.ie/clubs/",
+        "Laois LGFA club directory",
+      ),
+      camogie: pending("Official Laois camogie domain not yet identified."),
+    },
+  },
+  {
+    slug: "leitrim",
+    name: "Leitrim",
+    aliases: ["Liatroim"],
+    province: "Connacht",
+    legacyPrefix: "leitrim",
+    sources: {
+      gaa: imported("Imported from the service Connacht GAA register."),
+      lgfa: imported("Imported from the service Connacht LGFA register."),
+      camogie: imported("Imported from the service camogie register."),
+    },
+  },
+  {
+    slug: "limerick",
+    name: "Limerick",
+    aliases: ["Luimneach"],
+    province: "Munster",
+    legacyPrefix: "limerick",
+    sources: {
+      gaa: pending(
+        "Limerick GAA club directory does not publish crest artwork.",
+      ),
+      lgfa: pending("Official Limerick LGFA domain not yet identified."),
+      camogie: pending("Official Limerick camogie domain not yet identified."),
+    },
+  },
+  {
+    slug: "longford",
+    name: "Longford",
+    aliases: ["An Longfort"],
+    province: "Leinster",
+    legacyPrefix: "longford",
+    sources: {
+      gaa: pending(
+        "Longford GAA club directory does not publish crest artwork.",
+      ),
+      lgfa: pending("Official Longford LGFA domain not yet identified."),
+      camogie: pending("Official Longford camogie domain not yet identified."),
+    },
+  },
+  {
+    slug: "louth",
+    name: "Louth",
+    aliases: ["Lú"],
+    province: "Leinster",
+    legacyPrefix: "louth",
+    sources: {
+      gaa: pending("Louth GAA club directory URL not yet identified."),
+      lgfa: pending("Official Louth LGFA domain not yet identified."),
+      camogie: pending("Official Louth camogie domain not yet identified."),
+    },
+  },
+  {
+    slug: "mayo",
+    name: "Mayo",
+    aliases: ["Maigh Eo"],
+    province: "Connacht",
+    legacyPrefix: "mayo",
+    sources: {
+      gaa: imported("Imported from the service Mayo GAA register."),
+      lgfa: imported("Imported from the service Mayo LGFA register."),
+      camogie: imported("Imported from the service camogie register."),
+    },
+  },
+  {
+    slug: "meath",
+    name: "Meath",
+    aliases: ["An Mhí"],
+    province: "Leinster",
+    legacyPrefix: "meath",
+    sources: {
+      gaa: pending("Meath GAA club directory URL not yet identified."),
+      lgfa: pending("Official Meath LGFA domain not yet identified."),
+      camogie: pending("Official Meath camogie domain not yet identified."),
+    },
+  },
+  {
+    slug: "monaghan",
+    name: "Monaghan",
+    aliases: ["Muineachán"],
+    province: "Ulster",
+    legacyPrefix: "monaghan",
+    sources: {
+      gaa: source(
+        "wordpress-cards",
+        "https://monaghangaa.ie/clubs/",
+        "Monaghan GAA club directory",
+      ),
+      lgfa: pending("Official Monaghan LGFA domain not yet identified."),
+      camogie: pending("Official Monaghan camogie domain not yet identified."),
+    },
+  },
+  {
+    slug: "offaly",
+    name: "Offaly",
+    aliases: ["Uíbh Fhailí"],
+    province: "Leinster",
+    legacyPrefix: "offaly",
+    sources: {
+      gaa: pending("Offaly GAA club directory URL not yet identified."),
+      lgfa: pending("Official Offaly LGFA domain not yet identified."),
+      camogie: pending("Official Offaly camogie domain not yet identified."),
+    },
+  },
+  {
+    slug: "roscommon",
+    name: "Roscommon",
+    aliases: ["Ros Comáin"],
+    province: "Connacht",
+    legacyPrefix: "roscommon",
+    sources: {
+      gaa: imported("Imported from the service Roscommon GAA register."),
+      lgfa: imported("Imported from the service Roscommon LGFA register."),
+      camogie: imported("Imported from the service camogie register."),
+    },
+  },
+  {
+    slug: "sligo",
+    name: "Sligo",
+    aliases: ["Sligeach"],
+    province: "Connacht",
+    legacyPrefix: "sligo",
+    sources: {
+      gaa: imported("Imported from the service Connacht GAA register."),
+      lgfa: imported("Imported from the service Connacht LGFA register."),
+      camogie: imported("Imported from the service camogie register."),
+    },
+  },
+  {
+    slug: "tipperary",
+    name: "Tipperary",
+    aliases: ["Tiobraid Árann"],
+    province: "Munster",
+    legacyPrefix: "tipperary",
+    sources: {
+      gaa: source(
+        "wordpress-cards",
+        "https://tipperary.gaa.ie/clubs/",
+        "Tipperary GAA club directory",
+      ),
+      lgfa: pending("Official Tipperary LGFA domain not yet identified."),
+      camogie: pending("Official Tipperary camogie domain not yet identified."),
+    },
+  },
+  {
+    slug: "tyrone",
+    name: "Tyrone",
+    aliases: ["Tír Eoghain"],
+    province: "Ulster",
+    legacyPrefix: "tyrone",
+    sources: {
+      gaa: source(
+        "wordpress-cards",
+        "https://tyronegaa.ie/clubs/",
+        "Tyrone GAA club directory",
+      ),
+      lgfa: pending("Official Tyrone LGFA domain not yet identified."),
+      camogie: pending("Official Tyrone camogie domain not yet identified."),
+    },
+  },
+  {
+    slug: "waterford",
+    name: "Waterford",
+    aliases: ["Port Láirge"],
+    province: "Munster",
+    legacyPrefix: "waterford",
+    sources: {
+      gaa: pending("Waterford GAA club directory URL not yet identified."),
+      lgfa: pending("Official Waterford LGFA domain not yet identified."),
+      camogie: pending("Official Waterford camogie domain not yet identified."),
+    },
+  },
+  {
+    slug: "westmeath",
+    name: "Westmeath",
+    aliases: ["An Iarmhí"],
+    province: "Leinster",
+    legacyPrefix: "westmeath",
+    sources: {
+      gaa: source(
+        "wordpress-cards",
+        "https://westmeathgaa.ie/clubs/",
+        "Westmeath GAA club directory",
+      ),
+      lgfa: pending("Official Westmeath LGFA domain not yet identified."),
+      camogie: pending("Official Westmeath camogie domain not yet identified."),
+    },
+  },
+  {
+    slug: "wexford",
+    name: "Wexford",
+    aliases: ["Loch Garman"],
+    province: "Leinster",
+    legacyPrefix: "wexford",
+    sources: {
+      gaa: pending("Wexford GAA club directory URL not yet identified."),
+      lgfa: pending("Official Wexford LGFA domain not yet identified."),
+      camogie: pending("Official Wexford camogie domain not yet identified."),
+    },
+  },
+  {
+    slug: "wicklow",
+    name: "Wicklow",
+    aliases: ["Cill Mhantáin"],
+    province: "Leinster",
+    legacyPrefix: "wicklow",
+    sources: {
+      gaa: pending("Wicklow GAA club directory URL not yet identified."),
+      lgfa: pending("Official Wicklow LGFA domain not yet identified."),
+      camogie: pending("Official Wicklow camogie domain not yet identified."),
+    },
+  },
+  {
+    slug: "london",
+    name: "London",
+    aliases: ["Londain"],
+    province: "Britain and overseas",
+    legacyPrefix: "london",
+    sources: {
+      gaa: pending("London GAA club directory URL not yet identified."),
+      lgfa: pending("Official London LGFA directory not yet identified."),
+      camogie: pending("Official London camogie directory not yet identified."),
+    },
+  },
+  {
+    slug: "new-york",
+    name: "New York",
+    aliases: ["Nua-Eabhrac"],
+    province: "Britain and overseas",
+    legacyPrefix: "new-york",
+    sources: {
+      gaa: pending("New York GAA club directory URL not yet identified."),
+      lgfa: pending("Official New York LGFA directory not yet identified."),
+      camogie: pending(
+        "Official New York camogie directory not yet identified.",
+      ),
+    },
+  },
+  {
+    slug: "lancashire",
+    name: "Lancashire",
+    aliases: [],
+    province: "Britain and overseas",
+    legacyPrefix: "lancashire",
+    sources: {
+      gaa: pending("Lancashire GAA club directory URL not yet identified."),
+      lgfa: pending("Official Lancashire LGFA directory not yet identified."),
+      camogie: pending(
+        "Official Lancashire camogie directory not yet identified.",
+      ),
+    },
+  },
+  {
+    slug: "warwickshire",
+    name: "Warwickshire",
+    aliases: [],
+    province: "Britain and overseas",
+    legacyPrefix: "warwickshire",
+    sources: {
+      gaa: pending("Warwickshire GAA club directory URL not yet identified."),
+      lgfa: pending("Official Warwickshire LGFA directory not yet identified."),
+      camogie: pending(
+        "Official Warwickshire camogie directory not yet identified.",
+      ),
+    },
+  },
+];
+
+export const countyBySlug = new Map(
+  counties.map((county) => [county.slug, county]),
+);
+
+export const configuredSources = () =>
+  counties.flatMap((county) =>
+    Object.entries(county.sources)
+      .filter(([, entry]) => entry?.status === "ready")
+      .map(([code, entry]) => ({ ...entry, county, code })),
+  );

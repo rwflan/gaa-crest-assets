@@ -1,0 +1,28 @@
+{
+  "name": "gaa-crest-assets",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Public GAA crest asset origin, with the scrape and normalisation pipeline that builds it.",
+  "type": "module",
+  "packageManager": "pnpm@10.10.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "scrape": "node src/cli.mjs scrape",
+    "validate": "node src/cli.mjs validate",
+    "coverage": "node src/cli.mjs coverage",
+    "report": "node src/cli.mjs report",
+    "test": "node --test",
+    "check": "npm run validate && npm test",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "dependencies": {
+    "cheerio": "^1.1.2",
+    "sharp": "^0.34.4"
+  },
+  "devDependencies": {
+    "prettier": "^3.6.2"
+  }
+}
