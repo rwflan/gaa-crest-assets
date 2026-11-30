@@ -1,0 +1,227 @@
+import { load } from "cheerio";
+import { absoluteUrl, cleanName, stripSizeSuffix } from "./util.mjs";
+
+const NOISE =
+  /\b(sponsor|sponsors|tickets?|shop|store|newsletter|health|wellbeing|safeguarding|logo|app|partners?|gallery|facebook|twitter|instagram|youtube|fixtures|results|contact|about|home|login|register|membership|lottery|club kildare|county board|executive|officers|development|coaching|referees?|policies|documents?|forms?)\b/i;
+
+export const isNoiseName = (name, countyName) => {
+  const value = cleanName(name);
+  if (value.length < 2 || value.length > 80) return true;
+  if (/^\d+$/.test(value)) return true;
+  if (NOISE.test(value)) return true;
+  const lower = value.toLowerCase();
+  const county = countyName.toLowerCase();
+  if (
+    lower === county ||
+    lower === `${county} gaa` ||
+    lower === `${county} lgfa`
+  )
+    return true;
+  if (lower === "gaa" || lower === "clg" || lower === "lgfa") return true;
+  return false;
+};
+
+const imageFrom = ($, element) => {
+  const img = $(element);
+  const src =
+    img.attr("data-src") ||
+    img.attr("data-lazy-src") ||
+    img.attr("data-original") ||
+    img.attr("src") ||
+    "";
+  if (!src || src.startsWith("data:")) return "";
+  return src;
+};
+
+const titleName = (value) =>
+  cleanName(
+    String(value ?? "")
+      .replace(/[_-]+/g, " ")
+      .replace(/\s*\d+$/, "")
+      .replace(/\s+/g, " "),
+  );
+
+const nameFromImageUrl = (url) => {
+  const file = decodeURIComponent(url.split("/").pop() ?? "").split("?")[0];
+  return titleName(file.replace(/\.(png|jpe?g|gif|webp|svg)$/i, ""));
+};
+
+const pushCandidate = (list, seen, candidate, countyName) => {
+  if (!candidate?.name || !candidate?.url) return;
+  if (isNoiseName(candidate.name, countyName)) return;
+  const original = candidate.url;
+  candidate.fallbackUrl = candidate.fallbackUrl ?? original;
+  candidate.url = stripSizeSuffix(original);
+  if (candidate.url === candidate.fallbackUrl) delete candidate.fallbackUrl;
+  const key = `${candidate.name}|${candidate.url}`;
+  if (seen.has(key)) return;
+  seen.add(key);
+  list.push(candidate);
+};
+
+const wordpressCards = (html, { pageUrl, countyName }) => {
+  const $ = load(html);
+  const list = [];
+  const seen = new Set();
+  $("article, .card").each((_, element) => {
+    const image = $(element).find("img.card-img-top").first();
+    if (!image.length) return;
+    const link = $(element).find('a[href*="/clubs/"]').first();
+    const name = cleanName(
+      link.attr("title") ||
+        image.attr("alt") ||
+        $(element).find(".card-text, .card-title").first().text(),
+    );
+    const src = imageFrom($, image);
+    const href = link.attr("href");
+    pushCandidate(
+      list,
+      seen,
+      {
+        name,
+        url: absoluteUrl(src, pageUrl),
+        pageUrl: href ? absoluteUrl(href, pageUrl) : pageUrl,
+        slugHint: href ? new URL(href, pageUrl).pathname : undefined,
+      },
+      countyName,
+    );
+  });
+  return list;
+};
+
+const wordpressImageTitles = (html, { pageUrl, countyName }) => {
+  const $ = load(html);
+  const list = [];
+  const seen = new Set();
+  $("img").each((_, element) => {
+    const image = $(element);
+    const src = imageFrom($, image);
+    if (!src) return;
+    const className = String(image.attr("class") ?? "");
+    const name =
+      titleName(image.attr("title")) ||
+      cleanName(image.attr("alt")) ||
+      nameFromImageUrl(src);
+    if (!className.includes("vc_single_image-img") && !image.attr("title"))
+      return;
+    pushCandidate(
+      list,
+      seen,
+      { name, url: absoluteUrl(src, pageUrl), pageUrl },
+      countyName,
+    );
+  });
+  return list;
+};
+
+const wordpressAltImages = (html, { pageUrl, countyName }) => {
+  const $ = load(html);
+  const list = [];
+  const seen = new Set();
+  $("img").each((_, element) => {
+    const image = $(element);
+    const src = imageFrom($, image);
+    if (!src) return;
+    const alt = cleanName(image.attr("alt"));
+    if (!alt) return;
+    if (!/wp-content\/uploads/i.test(src)) return;
+    pushCandidate(
+      list,
+      seen,
+      {
+        name: alt,
+        url: absoluteUrl(stripSizeSuffix(src), pageUrl),
+        fallbackUrl: absoluteUrl(src, pageUrl),
+        pageUrl,
+      },
+      countyName,
+    );
+  });
+  return list;
+};
+
+const sportlomoGrid = (html, { pageUrl, countyName }) => {
+  const $ = load(html);
+  const list = [];
+  const seen = new Set();
+  $("li, .card, .club").each((_, element) => {
+    const image = $(element)
+      .find("img")
+      .filter((_, img) =>
+        /clubLogos/i.test(
+          `${$(img).attr("src") ?? ""} ${$(img).attr("data-src") ?? ""}`,
+        ),
+      )
+      .first();
+    if (!image.length) return;
+    const src = imageFrom($, image);
+    const name = cleanName(
+      $(element).find(".title a").first().text() ||
+        image.attr("alt") ||
+        nameFromImageUrl(src),
+    );
+    const href = $(element).find("a[href]").first().attr("href");
+    pushCandidate(
+      list,
+      seen,
+      {
+        name,
+        url: absoluteUrl(src, pageUrl),
+        pageUrl: href ? absoluteUrl(href, pageUrl) : pageUrl,
+      },
+      countyName,
+    );
+  });
+  return list;
+};
+
+const antrimAssets = (html, { pageUrl, countyName }) => {
+  const $ = load(html);
+  const list = [];
+  const seen = new Set();
+  $("img").each((_, element) => {
+    const image = $(element);
+    const src = imageFrom($, image);
+    if (!/\/club-crests\//i.test(src)) return;
+    pushCandidate(
+      list,
+      seen,
+      {
+        name: cleanName(image.attr("alt")) || nameFromImageUrl(src),
+        url: absoluteUrl(src, pageUrl),
+        pageUrl,
+      },
+      countyName,
+    );
+  });
+  return list;
+};
+
+const manual = (html, { source }) =>
+  (source.clubs ?? []).map((club) => ({
+    name: club.name,
+    url: club.url,
+    fallbackUrl: club.fallbackUrl,
+    aliases: club.aliases ?? [],
+    pageUrl: club.pageUrl ?? source.url,
+  }));
+
+export const ADAPTERS = {
+  "wordpress-cards": wordpressCards,
+  "wp-image-title": wordpressImageTitles,
+  "wp-alt-images": wordpressAltImages,
+  "sportlomo-grid": sportlomoGrid,
+  "antrim-assets": antrimAssets,
+  manual,
+};
+
+export const extractCandidates = (source, html) => {
+  const adapter = ADAPTERS[source.adapter];
+  if (!adapter)
+    throw new Error(`unknown adapter "${source.adapter}" for ${source.url}`);
+  return adapter(html, {
+    pageUrl: source.url,
+    countyName: source.countyName ?? source.county?.name ?? "",
+    source,
+  });
+};

@@ -1,0 +1,1291 @@
+{
+  "generatedAt": "2026-11-30T14:03:58.443Z",
+  "standards": {
+    "crestMaxPixels": 192,
+    "postCanvasPixels": 112,
+    "postArtPixels": 100,
+    "minSourcePixels": 32,
+    "backgroundTolerance": 64,
+    "marginRatio": 0.04,
+    "format": "png"
+  },
+  "totals": {
+    "clubs": 1323,
+    "counties": 36,
+    "fallback": 1,
+    "byCode": {
+      "gaa": 1036,
+      "lgfa": 182,
+      "camogie": 105
+    },
+    "readySources": 19,
+    "pendingSources": 74,
+    "gaps": 0,
+    "unscopedClubs": 0
+  },
+  "counties": [
+    {
+      "county": "antrim",
+      "name": "Antrim",
+      "province": "Ulster",
+      "codes": {
+        "gaa": {
+          "status": "ready",
+          "partial": false,
+          "source": "https://antrim.gaa.ie/clubs/",
+          "adapter": "antrim-assets",
+          "registered": 47,
+          "discovered": 47,
+          "missing": [],
+          "extra": [],
+          "capturedAt": "2026-11-30T13:48:56.216Z"
+        },
+        "lgfa": {
+          "status": "pending",
+          "note": "Official Antrim LGFA domain not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        },
+        "camogie": {
+          "status": "pending",
+          "note": "Official Antrim camogie domain not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        }
+      }
+    },
+    {
+      "county": "armagh",
+      "name": "Armagh",
+      "province": "Ulster",
+      "codes": {
+        "gaa": {
+          "status": "ready",
+          "partial": false,
+          "source": "https://armaghgaa.net/clubs/",
+          "adapter": "wp-image-title",
+          "registered": 47,
+          "discovered": 47,
+          "missing": [],
+          "extra": [],
+          "capturedAt": "2026-11-30T13:48:56.235Z"
+        },
+        "lgfa": {
+          "status": "pending",
+          "note": "Official Armagh LGFA domain not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        },
+        "camogie": {
+          "status": "pending",
+          "note": "Armagh camogie directory does not publish crests.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        }
+      }
+    },
+    {
+      "county": "carlow",
+      "name": "Carlow",
+      "province": "Leinster",
+      "codes": {
+        "gaa": {
+          "status": "ready",
+          "note": "Only clubs that publish artwork on the county page are listed; the remaining clubs still need an artwork source.",
+          "partial": true,
+          "source": "https://carlowgaa.ie/clubs/",
+          "adapter": "wp-alt-images",
+          "registered": 8,
+          "discovered": 8,
+          "missing": [],
+          "extra": [],
+          "capturedAt": "2026-11-30T13:48:56.242Z"
+        },
+        "lgfa": {
+          "status": "pending",
+          "note": "Official Carlow LGFA domain not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        },
+        "camogie": {
+          "status": "pending",
+          "note": "Official Carlow camogie domain not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        }
+      }
+    },
+    {
+      "county": "cavan",
+      "name": "Cavan",
+      "province": "Ulster",
+      "codes": {
+        "gaa": {
+          "status": "ready",
+          "partial": false,
+          "source": "https://cavangaa.ie/clubs/",
+          "adapter": "wordpress-cards",
+          "registered": 41,
+          "discovered": 41,
+          "missing": [],
+          "extra": [],
+          "capturedAt": "2026-11-30T13:48:56.259Z"
+        },
+        "lgfa": {
+          "status": "pending",
+          "note": "Official Cavan LGFA domain not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        },
+        "camogie": {
+          "status": "pending",
+          "note": "Official Cavan camogie domain not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        }
+      }
+    },
+    {
+      "county": "clare",
+      "name": "Clare",
+      "province": "Munster",
+      "codes": {
+        "gaa": {
+          "status": "pending",
+          "note": "Clare GAA club directory does not publish crest artwork.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        },
+        "lgfa": {
+          "status": "pending",
+          "note": "Official Clare LGFA domain not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        },
+        "camogie": {
+          "status": "pending",
+          "note": "Official Clare camogie domain not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        }
+      }
+    },
+    {
+      "county": "cork",
+      "name": "Cork",
+      "province": "Munster",
+      "codes": {
+        "gaa": {
+          "status": "ready",
+          "partial": false,
+          "source": "https://corkgaa.ie/clubs/",
+          "adapter": "sportlomo-grid",
+          "registered": 169,
+          "discovered": 169,
+          "missing": [],
+          "extra": [],
+          "capturedAt": "2026-11-30T13:48:56.288Z"
+        },
+        "lgfa": {
+          "status": "pending",
+          "note": "Official Cork LGFA domain not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        },
+        "camogie": {
+          "status": "pending",
+          "note": "Official Cork camogie domain not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        }
+      }
+    },
+    {
+      "county": "derry",
+      "name": "Derry",
+      "province": "Ulster",
+      "codes": {
+        "gaa": {
+          "status": "pending",
+          "note": "Derry GAA club directory URL not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        },
+        "lgfa": {
+          "status": "pending",
+          "note": "Official Derry LGFA domain not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        },
+        "camogie": {
+          "status": "pending",
+          "note": "Official Derry camogie domain not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        }
+      }
+    },
+    {
+      "county": "donegal",
+      "name": "Donegal",
+      "province": "Ulster",
+      "codes": {
+        "gaa": {
+          "status": "ready",
+          "partial": false,
+          "source": "https://donegalgaa.ie/clubs/",
+          "adapter": "wordpress-cards",
+          "registered": 40,
+          "discovered": 40,
+          "missing": [],
+          "extra": [],
+          "capturedAt": "2026-11-30T13:48:56.303Z"
+        },
+        "lgfa": {
+          "status": "pending",
+          "note": "Official Donegal LGFA domain not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        },
+        "camogie": {
+          "status": "pending",
+          "note": "Official Donegal camogie domain not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        }
+      }
+    },
+    {
+      "county": "down",
+      "name": "Down",
+      "province": "Ulster",
+      "codes": {
+        "gaa": {
+          "status": "ready",
+          "partial": false,
+          "source": "https://downgaa.net/clubs/",
+          "adapter": "wordpress-cards",
+          "registered": 48,
+          "discovered": 48,
+          "missing": [],
+          "extra": [],
+          "capturedAt": "2026-11-30T13:48:56.317Z"
+        },
+        "lgfa": {
+          "status": "pending",
+          "note": "Official Down LGFA domain not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        },
+        "camogie": {
+          "status": "pending",
+          "note": "Official Down camogie domain not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        }
+      }
+    },
+    {
+      "county": "dublin",
+      "name": "Dublin",
+      "province": "Leinster",
+      "codes": {
+        "gaa": {
+          "status": "pending",
+          "note": "Dublin GAA club directory URL not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        },
+        "lgfa": {
+          "status": "pending",
+          "note": "Official Dublin LGFA directory not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        },
+        "camogie": {
+          "status": "pending",
+          "note": "Official Dublin camogie directory not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        }
+      }
+    },
+    {
+      "county": "fermanagh",
+      "name": "Fermanagh",
+      "province": "Ulster",
+      "codes": {
+        "gaa": {
+          "status": "pending",
+          "note": "Fermanagh GAA club directory URL not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        },
+        "lgfa": {
+          "status": "pending",
+          "note": "Official Fermanagh LGFA domain not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        },
+        "camogie": {
+          "status": "pending",
+          "note": "Official Fermanagh camogie domain not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        }
+      }
+    },
+    {
+      "county": "galway",
+      "name": "Galway",
+      "province": "Connacht",
+      "codes": {
+        "gaa": {
+          "status": "imported",
+          "note": "Imported from the service Connacht GAA register.",
+          "partial": false,
+          "registered": 85,
+          "discovered": 85,
+          "missing": [],
+          "extra": []
+        },
+        "lgfa": {
+          "status": "imported",
+          "note": "Imported from the service Connacht LGFA register.",
+          "partial": false,
+          "registered": 41,
+          "discovered": 41,
+          "missing": [],
+          "extra": []
+        },
+        "camogie": {
+          "status": "imported",
+          "note": "Imported from the service camogie register.",
+          "partial": false,
+          "registered": 35,
+          "discovered": 35,
+          "missing": [],
+          "extra": []
+        }
+      }
+    },
+    {
+      "county": "kerry",
+      "name": "Kerry",
+      "province": "Munster",
+      "codes": {
+        "gaa": {
+          "status": "ready",
+          "partial": false,
+          "source": "https://kerrygaa.ie/clubs/",
+          "adapter": "wordpress-cards",
+          "registered": 70,
+          "discovered": 70,
+          "missing": [],
+          "extra": [],
+          "capturedAt": "2026-11-30T13:48:56.341Z"
+        },
+        "lgfa": {
+          "status": "pending",
+          "note": "Official Kerry LGFA domain not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        },
+        "camogie": {
+          "status": "pending",
+          "note": "Official Kerry camogie domain not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        }
+      }
+    },
+    {
+      "county": "kildare",
+      "name": "Kildare",
+      "province": "Leinster",
+      "codes": {
+        "gaa": {
+          "status": "ready",
+          "partial": false,
+          "source": "https://kildaregaa.ie/clubs/",
+          "adapter": "wordpress-cards",
+          "registered": 48,
+          "discovered": 48,
+          "missing": [],
+          "extra": [],
+          "capturedAt": "2026-11-30T13:48:56.364Z"
+        },
+        "lgfa": {
+          "status": "ready",
+          "partial": false,
+          "source": "https://kildarelgfa.ie/clubs/",
+          "adapter": "wordpress-cards",
+          "registered": 40,
+          "discovered": 40,
+          "missing": [],
+          "extra": [],
+          "capturedAt": "2026-11-30T14:02:59.842Z"
+        },
+        "camogie": {
+          "status": "ready",
+          "partial": false,
+          "source": "https://kildarecamogie.ie/clubs/",
+          "adapter": "wordpress-cards",
+          "registered": 26,
+          "discovered": 26,
+          "missing": [],
+          "extra": [],
+          "capturedAt": "2026-11-30T14:03:33.911Z"
+        }
+      }
+    },
+    {
+      "county": "kilkenny",
+      "name": "Kilkenny",
+      "province": "Leinster",
+      "codes": {
+        "gaa": {
+          "status": "ready",
+          "partial": false,
+          "source": "https://kilkennygaa.ie/clubs/",
+          "adapter": "wordpress-cards",
+          "registered": 41,
+          "discovered": 41,
+          "missing": [],
+          "extra": [],
+          "capturedAt": "2026-11-30T13:48:56.373Z"
+        },
+        "lgfa": {
+          "status": "pending",
+          "note": "Official Kilkenny LGFA domain not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        },
+        "camogie": {
+          "status": "ready",
+          "partial": false,
+          "source": "https://kilkennycamogie.ie/clubs/",
+          "adapter": "wordpress-cards",
+          "registered": 34,
+          "discovered": 34,
+          "missing": [],
+          "extra": [],
+          "capturedAt": "2026-11-30T14:03:41.891Z"
+        }
+      }
+    },
+    {
+      "county": "laois",
+      "name": "Laois",
+      "province": "Leinster",
+      "codes": {
+        "gaa": {
+          "status": "ready",
+          "partial": false,
+          "source": "https://laoisgaa.ie/clubs/",
+          "adapter": "wordpress-cards",
+          "registered": 48,
+          "discovered": 48,
+          "missing": [],
+          "extra": [],
+          "capturedAt": "2026-11-30T13:48:56.382Z"
+        },
+        "lgfa": {
+          "status": "ready",
+          "partial": false,
+          "source": "https://laoislgfa.ie/clubs/",
+          "adapter": "wordpress-cards",
+          "registered": 19,
+          "discovered": 19,
+          "missing": [],
+          "extra": [],
+          "capturedAt": "2026-11-30T14:03:12.415Z"
+        },
+        "camogie": {
+          "status": "pending",
+          "note": "Official Laois camogie domain not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        }
+      }
+    },
+    {
+      "county": "leitrim",
+      "name": "Leitrim",
+      "province": "Connacht",
+      "codes": {
+        "gaa": {
+          "status": "imported",
+          "note": "Imported from the service Connacht GAA register.",
+          "partial": false,
+          "registered": 25,
+          "discovered": 25,
+          "missing": [],
+          "extra": []
+        },
+        "lgfa": {
+          "status": "imported",
+          "note": "Imported from the service Connacht LGFA register.",
+          "partial": false,
+          "registered": 19,
+          "discovered": 19,
+          "missing": [],
+          "extra": []
+        },
+        "camogie": {
+          "status": "imported",
+          "note": "Imported from the service camogie register.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        }
+      }
+    },
+    {
+      "county": "limerick",
+      "name": "Limerick",
+      "province": "Munster",
+      "codes": {
+        "gaa": {
+          "status": "pending",
+          "note": "Limerick GAA club directory does not publish crest artwork.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        },
+        "lgfa": {
+          "status": "pending",
+          "note": "Official Limerick LGFA domain not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        },
+        "camogie": {
+          "status": "pending",
+          "note": "Official Limerick camogie domain not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        }
+      }
+    },
+    {
+      "county": "longford",
+      "name": "Longford",
+      "province": "Leinster",
+      "codes": {
+        "gaa": {
+          "status": "pending",
+          "note": "Longford GAA club directory does not publish crest artwork.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        },
+        "lgfa": {
+          "status": "pending",
+          "note": "Official Longford LGFA domain not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        },
+        "camogie": {
+          "status": "pending",
+          "note": "Official Longford camogie domain not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        }
+      }
+    },
+    {
+      "county": "louth",
+      "name": "Louth",
+      "province": "Leinster",
+      "codes": {
+        "gaa": {
+          "status": "pending",
+          "note": "Louth GAA club directory URL not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        },
+        "lgfa": {
+          "status": "pending",
+          "note": "Official Louth LGFA domain not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        },
+        "camogie": {
+          "status": "pending",
+          "note": "Official Louth camogie domain not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        }
+      }
+    },
+    {
+      "county": "mayo",
+      "name": "Mayo",
+      "province": "Connacht",
+      "codes": {
+        "gaa": {
+          "status": "imported",
+          "note": "Imported from the service Mayo GAA register.",
+          "partial": false,
+          "registered": 60,
+          "discovered": 60,
+          "missing": [],
+          "extra": []
+        },
+        "lgfa": {
+          "status": "imported",
+          "note": "Imported from the service Mayo LGFA register.",
+          "partial": false,
+          "registered": 35,
+          "discovered": 35,
+          "missing": [],
+          "extra": []
+        },
+        "camogie": {
+          "status": "imported",
+          "note": "Imported from the service camogie register.",
+          "partial": false,
+          "registered": 4,
+          "discovered": 4,
+          "missing": [],
+          "extra": []
+        }
+      }
+    },
+    {
+      "county": "meath",
+      "name": "Meath",
+      "province": "Leinster",
+      "codes": {
+        "gaa": {
+          "status": "pending",
+          "note": "Meath GAA club directory URL not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        },
+        "lgfa": {
+          "status": "pending",
+          "note": "Official Meath LGFA domain not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        },
+        "camogie": {
+          "status": "pending",
+          "note": "Official Meath camogie domain not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        }
+      }
+    },
+    {
+      "county": "monaghan",
+      "name": "Monaghan",
+      "province": "Ulster",
+      "codes": {
+        "gaa": {
+          "status": "ready",
+          "partial": false,
+          "source": "https://monaghangaa.ie/clubs/",
+          "adapter": "wordpress-cards",
+          "registered": 32,
+          "discovered": 32,
+          "missing": [],
+          "extra": [],
+          "capturedAt": "2026-11-30T13:48:56.393Z"
+        },
+        "lgfa": {
+          "status": "pending",
+          "note": "Official Monaghan LGFA domain not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        },
+        "camogie": {
+          "status": "pending",
+          "note": "Official Monaghan camogie domain not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        }
+      }
+    },
+    {
+      "county": "offaly",
+      "name": "Offaly",
+      "province": "Leinster",
+      "codes": {
+        "gaa": {
+          "status": "pending",
+          "note": "Offaly GAA club directory URL not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        },
+        "lgfa": {
+          "status": "pending",
+          "note": "Official Offaly LGFA domain not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        },
+        "camogie": {
+          "status": "pending",
+          "note": "Official Offaly camogie domain not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        }
+      }
+    },
+    {
+      "county": "roscommon",
+      "name": "Roscommon",
+      "province": "Connacht",
+      "codes": {
+        "gaa": {
+          "status": "imported",
+          "note": "Imported from the service Roscommon GAA register.",
+          "partial": false,
+          "registered": 32,
+          "discovered": 32,
+          "missing": [],
+          "extra": []
+        },
+        "lgfa": {
+          "status": "imported",
+          "note": "Imported from the service Roscommon LGFA register.",
+          "partial": false,
+          "registered": 7,
+          "discovered": 7,
+          "missing": [],
+          "extra": []
+        },
+        "camogie": {
+          "status": "imported",
+          "note": "Imported from the service camogie register.",
+          "partial": false,
+          "registered": 6,
+          "discovered": 6,
+          "missing": [],
+          "extra": []
+        }
+      }
+    },
+    {
+      "county": "sligo",
+      "name": "Sligo",
+      "province": "Connacht",
+      "codes": {
+        "gaa": {
+          "status": "imported",
+          "note": "Imported from the service Connacht GAA register.",
+          "partial": false,
+          "registered": 26,
+          "discovered": 26,
+          "missing": [],
+          "extra": []
+        },
+        "lgfa": {
+          "status": "imported",
+          "note": "Imported from the service Connacht LGFA register.",
+          "partial": false,
+          "registered": 21,
+          "discovered": 21,
+          "missing": [],
+          "extra": []
+        },
+        "camogie": {
+          "status": "imported",
+          "note": "Imported from the service camogie register.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        }
+      }
+    },
+    {
+      "county": "tipperary",
+      "name": "Tipperary",
+      "province": "Munster",
+      "codes": {
+        "gaa": {
+          "status": "ready",
+          "partial": false,
+          "source": "https://tipperary.gaa.ie/clubs/",
+          "adapter": "wordpress-cards",
+          "registered": 71,
+          "discovered": 71,
+          "missing": [],
+          "extra": [],
+          "capturedAt": "2026-11-30T13:48:56.407Z"
+        },
+        "lgfa": {
+          "status": "pending",
+          "note": "Official Tipperary LGFA domain not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        },
+        "camogie": {
+          "status": "pending",
+          "note": "Official Tipperary camogie domain not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        }
+      }
+    },
+    {
+      "county": "tyrone",
+      "name": "Tyrone",
+      "province": "Ulster",
+      "codes": {
+        "gaa": {
+          "status": "ready",
+          "partial": false,
+          "source": "https://tyronegaa.ie/clubs/",
+          "adapter": "wordpress-cards",
+          "registered": 52,
+          "discovered": 52,
+          "missing": [],
+          "extra": [],
+          "capturedAt": "2026-11-30T13:48:56.419Z"
+        },
+        "lgfa": {
+          "status": "pending",
+          "note": "Official Tyrone LGFA domain not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        },
+        "camogie": {
+          "status": "pending",
+          "note": "Official Tyrone camogie domain not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        }
+      }
+    },
+    {
+      "county": "waterford",
+      "name": "Waterford",
+      "province": "Munster",
+      "codes": {
+        "gaa": {
+          "status": "pending",
+          "note": "Waterford GAA club directory URL not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        },
+        "lgfa": {
+          "status": "pending",
+          "note": "Official Waterford LGFA domain not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        },
+        "camogie": {
+          "status": "pending",
+          "note": "Official Waterford camogie domain not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        }
+      }
+    },
+    {
+      "county": "westmeath",
+      "name": "Westmeath",
+      "province": "Leinster",
+      "codes": {
+        "gaa": {
+          "status": "ready",
+          "partial": false,
+          "source": "https://westmeathgaa.ie/clubs/",
+          "adapter": "wordpress-cards",
+          "registered": 46,
+          "discovered": 46,
+          "missing": [],
+          "extra": [],
+          "capturedAt": "2026-11-30T13:48:56.433Z"
+        },
+        "lgfa": {
+          "status": "pending",
+          "note": "Official Westmeath LGFA domain not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        },
+        "camogie": {
+          "status": "pending",
+          "note": "Official Westmeath camogie domain not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        }
+      }
+    },
+    {
+      "county": "wexford",
+      "name": "Wexford",
+      "province": "Leinster",
+      "codes": {
+        "gaa": {
+          "status": "pending",
+          "note": "Wexford GAA club directory URL not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        },
+        "lgfa": {
+          "status": "pending",
+          "note": "Official Wexford LGFA domain not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        },
+        "camogie": {
+          "status": "pending",
+          "note": "Official Wexford camogie domain not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        }
+      }
+    },
+    {
+      "county": "wicklow",
+      "name": "Wicklow",
+      "province": "Leinster",
+      "codes": {
+        "gaa": {
+          "status": "pending",
+          "note": "Wicklow GAA club directory URL not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        },
+        "lgfa": {
+          "status": "pending",
+          "note": "Official Wicklow LGFA domain not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        },
+        "camogie": {
+          "status": "pending",
+          "note": "Official Wicklow camogie domain not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        }
+      }
+    },
+    {
+      "county": "london",
+      "name": "London",
+      "province": "Britain and overseas",
+      "codes": {
+        "gaa": {
+          "status": "pending",
+          "note": "London GAA club directory URL not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        },
+        "lgfa": {
+          "status": "pending",
+          "note": "Official London LGFA directory not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        },
+        "camogie": {
+          "status": "pending",
+          "note": "Official London camogie directory not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        }
+      }
+    },
+    {
+      "county": "new-york",
+      "name": "New York",
+      "province": "Britain and overseas",
+      "codes": {
+        "gaa": {
+          "status": "pending",
+          "note": "New York GAA club directory URL not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        },
+        "lgfa": {
+          "status": "pending",
+          "note": "Official New York LGFA directory not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        },
+        "camogie": {
+          "status": "pending",
+          "note": "Official New York camogie directory not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        }
+      }
+    },
+    {
+      "county": "lancashire",
+      "name": "Lancashire",
+      "province": "Britain and overseas",
+      "codes": {
+        "gaa": {
+          "status": "pending",
+          "note": "Lancashire GAA club directory URL not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        },
+        "lgfa": {
+          "status": "pending",
+          "note": "Official Lancashire LGFA directory not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        },
+        "camogie": {
+          "status": "pending",
+          "note": "Official Lancashire camogie directory not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        }
+      }
+    },
+    {
+      "county": "warwickshire",
+      "name": "Warwickshire",
+      "province": "Britain and overseas",
+      "codes": {
+        "gaa": {
+          "status": "pending",
+          "note": "Warwickshire GAA club directory URL not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        },
+        "lgfa": {
+          "status": "pending",
+          "note": "Official Warwickshire LGFA directory not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        },
+        "camogie": {
+          "status": "pending",
+          "note": "Official Warwickshire camogie directory not yet identified.",
+          "partial": false,
+          "registered": 0,
+          "discovered": 0,
+          "missing": [],
+          "extra": []
+        }
+      }
+    }
+  ]
+}
