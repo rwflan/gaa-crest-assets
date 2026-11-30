@@ -54,6 +54,62 @@ export const counties = [
         "wp-image-title",
         "https://armaghgaa.net/clubs/",
         "Armagh GAA club directory",
+        {
+          // Two directory images are not club crests (a TV logo and a
+          // duplicate scenic crop); the rest below are kept under their
+          // verified club names via extraClubs instead of file-derived titles.
+          exclude: [
+            "Armagh TV Mono Orange@4x",
+            "Rectangle",
+            "clans crest",
+            "THUMBNAIL REDMOND",
+            "SILVERBRIDGE bg",
+            "Keady (1)",
+            "Crossmaglen",
+            "DERRYNOOSE GAC",
+            "culloville blues gac 250x",
+            "MiddletownCrest",
+            "grange",
+          ],
+          extraClubs: [
+            {
+              name: "Lurgan Clan na Gael",
+              url: "https://armaghgaa.net/wp-content/uploads/2022/04/clans-crest-01.png",
+            },
+            {
+              name: "Poyntzpass Redmond O'Hanlon's",
+              url: "https://armaghgaa.net/wp-content/uploads/2022/04/THUMBNAIL-REDMOND.png",
+            },
+            {
+              name: "Silverbridge Harps",
+              url: "https://armaghgaa.net/wp-content/uploads/2022/04/SILVERBRIDGE-bg.png",
+            },
+            {
+              name: "Keady Michael Dwyer's",
+              url: "https://armaghgaa.net/wp-content/uploads/2022/04/Keady-1.png",
+            },
+            {
+              name: "Crosmaglen Rangers",
+              url: "https://armaghgaa.net/wp-content/uploads/2022/04/Crossmaglen.png",
+            },
+            {
+              name: "Derrynoose St Mochua's",
+              url: "https://armaghgaa.net/wp-content/uploads/2022/04/DERRYNOOSE-GAC.png",
+            },
+            {
+              name: "Culloville Blues",
+              url: "https://armaghgaa.net/wp-content/uploads/2022/04/culloville-blues-gac-250x250-1.png",
+            },
+            {
+              name: "Middletown Eoghan Ruadh",
+              url: "https://armaghgaa.net/wp-content/uploads/2022/04/MiddletownCrest.png",
+            },
+            {
+              name: "Grange St Colmcille's",
+              url: "https://armaghgaa.net/wp-content/uploads/2022/04/grange.png",
+            },
+          ],
+        },
       ),
       lgfa: pending("Official Armagh LGFA domain not yet identified."),
       camogie: pending("Armagh camogie directory does not publish crests."),
@@ -693,6 +749,23 @@ for (const county of counties) {
       ),
     },
   ];
+}
+
+// Hurling-section crests whose club is already registered under a short name
+// the duplicate check cannot see ("St Galls HC" beside "St Galls GAC").
+const mirrorExcludes = {
+  antrim: ["St Galls HC"],
+  clare: ["Ruan HC", "Eire Og Ennis HC"],
+  dublin: ["St Judes HC"],
+  kildare: ["Naas HC"],
+  meath: ["Trim HC"],
+  offaly: ["Birr HC"],
+  tipperary: ["Drom and Inch HC"],
+  waterford: ["An Rinn HC"],
+};
+for (const county of counties) {
+  const excluded = mirrorExcludes[county.slug];
+  if (excluded && county.mirrors?.length) county.mirrors[0].exclude = excluded;
 }
 
 export const countyBySlug = new Map(

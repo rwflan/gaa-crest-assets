@@ -137,7 +137,7 @@ export const isHttpUrl = (value) => /^https?:\/\//i.test(value ?? "");
 export const normaliseName = (value) =>
   String(value ?? "")
     .toLowerCase()
-    .replace(/['’`]/g, "")
+    .replace(/['’`]/g, " ")
     .normalize("NFKD")
     .replace(/[\u0300-\u036f]/g, "")
     .replace(/[^a-z0-9]+/g, " ")
@@ -165,18 +165,66 @@ const tokensFor = (value) =>
         : token,
     );
 
+/** True when two tokens differ by at most one single-character edit. */
+const editsWithinOne = (left, right) => {
+  if (left === right) return true;
+  const long = left.length >= right.length ? left : right;
+  const short = left.length >= right.length ? right : left;
+  if (long.length - short.length > 1) return false;
+  let edits = 0;
+  let index = 0;
+  let other = 0;
+  while (index < long.length && other < short.length) {
+    if (long[index] === short[other]) {
+      index += 1;
+      other += 1;
+      continue;
+    }
+    edits += 1;
+    if (edits > 1) return false;
+    if (long.length === short.length) {
+      index += 1;
+      other += 1;
+    } else {
+      index += 1;
+    }
+  }
+  edits += long.length - index;
+  return edits <= 1;
+};
+
+/**
+ * Near-equivalence for longer tokens: directory spellings drift by a doubled
+ * consonant or a dropped vowel ("Crossmaglen" / "Crosmaglen"). Short tokens
+ * need an exact match so neighbouring clubs ("Ahane" / "Adare") stay apart.
+ */
+const tokensNear = (left, right) =>
+  Math.min(left.length, right.length) >= 6 && editsWithinOne(left, right);
+
+const tokenIn = (token, others) =>
+  others.some((other) => other === token || tokensNear(token, other));
+
 /** Loose name match used to compare an external roster with the register. */
 export const namesMatch = (name, candidates) => {
   const left = tokensFor(name);
   if (!left.length) return true;
+  const joinedLeft = left.join("");
   return candidates.some((candidate) => {
     const right = tokensFor(candidate);
-    if (right.length < 2 || left.length < 2)
-      return normaliseName(name) === normaliseName(candidate);
-    return (
-      left.every((token) => right.includes(token)) ||
-      right.every((token) => left.includes(token))
-    );
+    if (!right.length) return false;
+    if (joinedLeft === right.join("")) return true;
+    if (right.length < 2 || left.length < 2) {
+      // A single token carries no containment evidence, so the normalised
+      // tokens must agree outright, allowing one typo in a longer token.
+      if (left.join(" ") === right.join(" ")) return true;
+      return (
+        left.length === right.length &&
+        left.every((token, index) => tokensNear(token, right[index]))
+      );
+    }
+    const [small, big] =
+      left.length <= right.length ? [left, right] : [right, left];
+    return small.every((token) => tokenIn(token, big));
   });
 };
 

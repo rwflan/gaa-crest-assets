@@ -3,7 +3,7 @@ import { test } from "node:test";
 import sharp from "sharp";
 import { extractCandidates, isNoiseName } from "../src/lib/extract.mjs";
 import { normaliseCrest } from "../src/lib/image.mjs";
-import { confidentMatch } from "../src/lib/util.mjs";
+import { confidentMatch, namesMatch, normaliseName } from "../src/lib/util.mjs";
 import {
   aliasFromSlug,
   aliasesFor,
@@ -11,6 +11,7 @@ import {
   stripSizeSuffix,
 } from "../src/lib/util.mjs";
 import { assetScope } from "../src/lib/coverage.mjs";
+import { assetSourceId } from "../src/lib/scrape.mjs";
 
 const crestSvg = (width = 300, height = 360) =>
   Buffer.from(
@@ -273,4 +274,108 @@ test("flip boxes expose a crest image and a club heading", () => {
 test("a longer external name is recognised as the same club", () => {
   assert.ok(confidentMatch("Ballybay Pearse Brothers GFC", ["Ballybay"]));
   assert.ok(!confidentMatch("Newtown Blues", ["St Mary's"]));
+});
+
+test("roster names tolerate punctuation, spacing and single typos", () => {
+  assert.equal(normaliseName("Fr. O'Neills"), "fr o neills");
+  assert.ok(namesMatch("Fr. O'Neills", ["Fr O Neills"]));
+  assert.ok(namesMatch("Tadhg MacCarthaigh", ["Tadhg Mac Carthaigh"]));
+  assert.ok(namesMatch("Twomilehouse", ["Two Mile House"]));
+  assert.ok(namesMatch("McQuillan's", ["McQuillan GAC"]));
+  assert.ok(namesMatch("Gaultier", ["Gaultier GAA Club"]));
+  assert.ok(namesMatch("Capagh", ["Cappagh"]));
+  assert.ok(namesMatch("Kilanerin–Ballyfad", ["Killanerin Ballyfad"]));
+  assert.ok(namesMatch("Éire Óg Annacarty", ["Eire Óg Annacarthy Donohill"]));
+});
+
+test("roster matching keeps neighbouring clubs apart", () => {
+  assert.ok(!namesMatch("Ballinure", ["Ballinora"]));
+  assert.ok(!namesMatch("Ahane", ["Adare GFC"]));
+  assert.ok(!namesMatch("Ardmore", ["Micheal MacCraith Tramore"]));
+  assert.ok(!namesMatch("Burt", ["Beart"]));
+  assert.ok(!namesMatch("Crossmaglen Geraldines", ["Crossmaglen"]));
+  assert.ok(!namesMatch("Crossmaglen Geraldines", ["Crosmaglen Rangers"]));
+  assert.ok(!namesMatch("Parnells Coolock Dublin 5", ["Pobal Parnell"]));
+  assert.ok(!namesMatch("Ballyneale", ["Grangemockler-Ballyneale"]));
+  assert.ok(!namesMatch("St Nicholas'", ["St Nicks"]));
+  // Short tokens stay exact: these need a curated alias instead.
+  assert.ok(!namesMatch("Eskra Emmets", ["Eskra Emmetts"]));
+  assert.ok(!namesMatch("Afane Cappoquin", ["Cappoquin Affane"]));
+});
+
+test("image titles with a logo suffix keep the club name", () => {
+  const html = `
+    <img class="vc_single_image-img" data-src="https://example.test/clonmore.png"
+         title="Clonmore_Robert_Emmet's_GFC_logo" />
+    <img class="vc_single_image-img" data-src="https://example.test/site.png"
+         title="Site Logo" />`;
+  const candidates = extractCandidates(
+    {
+      adapter: "wp-image-title",
+      url: "https://example.test/clubs/",
+      countyName: "Armagh",
+    },
+    html,
+  );
+  assert.deepEqual(
+    candidates.map((entry) => entry.name),
+    ["Clonmore Robert Emmet's GFC"],
+  );
+});
+
+test("clubinfo small crests fill gaps and skip colleges", () => {
+  const html = `
+    <img src="/crests/clubs_large/5.jpg" alt="Adare GFC" />
+    <img src="/crests/clubs/9.jpg" alt="Adare HC" />
+    <img src="/crests/clubs/10.jpg" alt="Ahane HC" />
+    <img src="/crests/clubs/11.jpg" alt="UCC HC" />`;
+  const candidates = extractCandidates(
+    {
+      adapter: "clubinfo-crests",
+      url: "https://www.clubinfo.ie/county/limerick/",
+      countyName: "Limerick",
+    },
+    html,
+  );
+  assert.deepEqual(
+    candidates.map((entry) => entry.name),
+    ["Adare GFC", "Ahane HC"],
+  );
+  assert.equal(
+    candidates[1].url,
+    "https://www.clubinfo.ie/crests/clubs_large/10.jpg",
+  );
+  assert.equal(
+    candidates[1].fallbackUrl,
+    "https://www.clubinfo.ie/crests/clubs/10.jpg",
+  );
+});
+
+test("pruning attributes assets to their own source", () => {
+  const main = { adapter: "wordpress-cards" };
+  assert.equal(
+    assetSourceId(
+      { code: "gaa", sourcePage: "https://armaghgaa.net/clubs/" },
+      main,
+    ),
+    "gaa",
+  );
+  assert.equal(
+    assetSourceId(
+      { code: "gaa", sourcePage: "https://www.clubinfo.ie/county/armagh/" },
+      main,
+    ),
+    "gaa-clubinfo",
+  );
+  assert.equal(
+    assetSourceId(
+      { code: "gaa", sourcePage: "https://www.clubinfo.ie/county/derry/" },
+      { adapter: "clubinfo-crests" },
+    ),
+    "gaa",
+  );
+  assert.equal(
+    assetSourceId({ code: "gaa", sourceId: "gaa-clubinfo" }, main),
+    "gaa-clubinfo",
+  );
 });

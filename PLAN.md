@@ -71,11 +71,22 @@ A third pass added a further 139 crests: Carlow's remaining directory pages
 Louth, Derry, Limerick and 23 other counties with duplicate checking (99).
 The library now holds 2,012 club crests.
 
+A fourth pass closed the name-variant gaps and swept the archives again: 77
+hand-verified entries in `sources/aliases.mjs` (Irish names, parish shorts,
+nicknames and directory typos, each checked before it was added), tolerant
+roster matching for punctuation, spacing and single-letter typos, the
+Clubinfo.ie small-crest files with large-variant fallback (18 more Limerick
+crests plus Kevin Lynch's, Brosna Gaels and St Mullin's), three Armagh clubs
+whose directory titles end in "_logo", and proper names for nine
+file-titled Armagh crests (two non-crest images removed). The library now
+holds 2,038 club crests.
+
 `reports/coverage.md` is generated from both the source register and
 `sources/rosters.json`, an external list of affiliated clubs used only to
-name gaps. It lists 324 clubs still without a crest, mostly clubs whose board
-publishes no artwork or whose name in the external roster differs from the
-name used by the county directory.
+name gaps. It lists 166 clubs still without a crest, almost all of them
+clubs whose board publishes no artwork and which no archive covers
+(Limerick 37, Louth 27, Derry 22, Tyrone 16, Armagh 14, Antrim 12). Those
+need club-level sources: the club's own site or social pages.
 
 Counties that share the same county-board platform are handled by one adapter,
 which is why the Leinster and Ulster phases move quickly: the WordPress club

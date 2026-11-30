@@ -3,10 +3,10 @@
     "repository": "https://github.com/rwflan/gaa-crest-assets",
     "repositoryVisibility": "public",
     "path": "dist/crests",
-    "retrievedAt": "2026-11-30T14:47:03.913Z"
+    "retrievedAt": "2026-11-30T16:27:37.423Z"
   },
   "counts": {
-    "clubs": 2012,
+    "clubs": 2038,
     "counties": 36,
     "fallback": 1
   },
@@ -237,7 +237,9 @@
         "Cuchullains GAC",
         "Cuchullains",
         "Cuchullains GAC Antrim",
-        "Cuchullains GAC Antrim GAA"
+        "Cuchullains GAC Antrim GAA",
+        "Dunloy Cuchullain's",
+        "Cuchullains-Dunloy HC"
       ],
       "sourceUrl": "https://antrim.gaa.ie/transforms/general/club-crests/_1024xAUTO_fit_center-center_85_none/709/Cuchullains-Dun-Latha%C3%AD-Dunloy.webp",
       "sourcePage": "https://antrim.gaa.ie/clubs/",
@@ -622,7 +624,8 @@
         "Loughgiel Shamrocks GAC",
         "Loughgiel Shamrocks",
         "Loughgiel Shamrocks GAC Antrim",
-        "Loughgiel Shamrocks GAC Antrim GAA"
+        "Loughgiel Shamrocks GAC Antrim GAA",
+        "Loughgiel Shamrocks HC"
       ],
       "sourceUrl": "https://antrim.gaa.ie/transforms/general/club-crests/_1280xAUTO_fit_center-center_85_none/1145/Na-Seamr%C3%B3ga-Loughgiel-crest-green.webp",
       "sourcePage": "https://antrim.gaa.ie/clubs/",
@@ -654,7 +657,9 @@
         "McQuillan GAC",
         "McQuillan",
         "McQuillan GAC Antrim",
-        "McQuillan GAC Antrim GAA"
+        "McQuillan GAC Antrim GAA",
+        "Mac Uilin Ballycastle",
+        "Mac Uilin Ballycastle HC"
       ],
       "sourceUrl": "https://antrim.gaa.ie/transforms/general/club-crests/_945xAUTO_fit_center-center_85_none/1133/Mac-U%C3%ADl%C3%ADn-CLG-Ballycastle-crp.webp",
       "sourcePage": "https://antrim.gaa.ie/clubs/",
@@ -784,7 +789,9 @@
         "Naomh Eoin Belfast",
         "Naomh Eoin Belfast GFC Antrim",
         "Naomh Eoin Belfast GFC Antrim GAA",
-        "Antrim"
+        "Antrim",
+        "Naomh Eoin Beal Feirste",
+        "Naomh Eoin Beal Feirste HC"
       ],
       "sourceUrl": "https://www.clubinfo.ie/crests/clubs_large/590.jpg",
       "sourcePage": "https://www.clubinfo.ie/county/antrim/",
@@ -881,7 +888,8 @@
         "Oisin CLG",
         "Oisin",
         "Oisin CLG Antrim",
-        "Oisin CLG Antrim GAA"
+        "Oisin CLG Antrim GAA",
+        "Oisín Glenariff"
       ],
       "sourceUrl": "https://antrim.gaa.ie/transforms/general/club-crests/_1272xAUTO_fit_center-center_85_none/1142/Glenariffe-Oisin-CLG.webp",
       "sourcePage": "https://antrim.gaa.ie/clubs/",
@@ -1042,7 +1050,8 @@
         "Ruairí Óg GAC",
         "Ruairí Óg",
         "Ruairí Óg GAC Antrim",
-        "Ruairí Óg GAC Antrim GAA"
+        "Ruairí Óg GAC Antrim GAA",
+        "Ruairi Og Cushendall HC"
       ],
       "sourceUrl": "https://antrim.gaa.ie/transforms/general/club-crests/_1851xAUTO_fit_center-center_85_none/1139/Ruair%C3%AD-%C3%93g-cushendall.webp",
       "sourcePage": "https://antrim.gaa.ie/clubs/",
@@ -1170,7 +1179,8 @@
         "St Brigids Cloughmills GAC",
         "St Brigids Cloughmills",
         "St Brigids Cloughmills GAC Antrim",
-        "St Brigids Cloughmills GAC Antrim GAA"
+        "St Brigids Cloughmills GAC Antrim GAA",
+        "St Brigids Cloughmills HC"
       ],
       "sourceUrl": "https://antrim.gaa.ie/transforms/general/club-crests/_1086xAUTO_fit_center-center_85_none/1148/Naomh-Brid-Cloiche-An-Mhuillinn.webp",
       "sourcePage": "https://antrim.gaa.ie/clubs/",
@@ -1526,7 +1536,8 @@
         "St. Mary's Ahoghill GA & CC Antrim",
         "St. Mary's Ahoghill GA & CC Antrim GAA",
         "Clooney Gaels",
-        "St Mary's Ahoghill GFC"
+        "St Mary's Ahoghill GFC",
+        "Clooney Gaels HC"
       ],
       "sourceUrl": "https://antrim.gaa.ie/transforms/general/club-crests/_622xAUTO_fit_center-center_85_none/696/Ghaeil-Chluanaidh-Same-as-Ahoghill.webp",
       "sourcePage": "https://antrim.gaa.ie/clubs/",
@@ -3012,37 +3023,6 @@
       "postSha256": "6b78485faf4b190f591209278ee1851774bc260dda1b6595f5dffb4f9225322c"
     },
     {
-      "id": "club:armagh-gaa-armagh-tv-mono-orange-4x",
-      "kind": "club",
-      "county": "armagh",
-      "code": "gaa",
-      "name": "Armagh TV Mono Orange@4x",
-      "aliases": [
-        "Armagh TV Mono Orange@4x",
-        "Armagh TV Mono Orange@4x Armagh",
-        "Armagh TV Mono Orange@4x Armagh GAA"
-      ],
-      "sourceUrl": "https://armaghgaa.net/wp-content/uploads/2022/03/Armagh-TV-Mono-Orange@4x.png",
-      "sourcePage": "https://armaghgaa.net/clubs/",
-      "sourceLabel": "Armagh GAA club directory",
-      "sourceFormat": "png",
-      "sourceWidth": 216,
-      "sourceHeight": 45,
-      "sourceBytes": 7000,
-      "licence": "GAA club crest, used to identify the club (see source page)",
-      "retrievedAt": "2026-11-30T13:43:43.481Z",
-      "file": "/crests/clubs/armagh-gaa-armagh-tv-mono-orange-4x.png",
-      "bytes": 7313,
-      "width": 192,
-      "height": 53,
-      "sha256": "51ae80bb598dfd71380084dc98337112cdf8bd1424396b0926bbd8175332e6bb",
-      "postFile": "/crests/clubs/armagh-gaa-armagh-tv-mono-orange-4x-post.png",
-      "postBytes": 4115,
-      "postWidth": 112,
-      "postHeight": 112,
-      "postSha256": "480a40b7a039245ca97b595917384f73cb747933308c355706dcac3a84e35f95"
-    },
-    {
       "id": "club:armagh-gaa-ballyhegan",
       "kind": "club",
       "county": "armagh",
@@ -3051,7 +3031,8 @@
       "aliases": [
         "Ballyhegan",
         "Ballyhegan Armagh",
-        "Ballyhegan Armagh GAA"
+        "Ballyhegan Armagh GAA",
+        "Ballyhegan Davitts"
       ],
       "sourceUrl": "https://armaghgaa.net/wp-content/uploads/2022/04/Ballyhegan2.png",
       "sourcePage": "https://armaghgaa.net/clubs/",
@@ -3177,7 +3158,8 @@
       "aliases": [
         "Clady",
         "Clady Armagh",
-        "Clady Armagh GAA"
+        "Clady Armagh GAA",
+        "Clady Sean South's"
       ],
       "sourceUrl": "https://armaghgaa.net/wp-content/uploads/2022/04/Clady.png",
       "sourcePage": "https://armaghgaa.net/clubs/",
@@ -3232,35 +3214,37 @@
       "postSha256": "5a5839d2371b026e95e2ae9ac419b8441eddc7ff2edeed8186948ad396d57465"
     },
     {
-      "id": "club:armagh-gaa-clans-crest",
+      "id": "club:armagh-gaa-clonmore-robert-emmet-s-gfc",
       "kind": "club",
       "county": "armagh",
       "code": "gaa",
-      "name": "clans crest",
+      "sourceId": "gaa",
+      "name": "Clonmore Robert Emmet's GFC",
       "aliases": [
-        "clans crest",
-        "clans crest Armagh",
-        "clans crest Armagh GAA"
+        "Clonmore Robert Emmet's GFC",
+        "Clonmore Robert Emmet's",
+        "Clonmore Robert Emmet's GFC Armagh",
+        "Clonmore Robert Emmet's GFC Armagh GAA"
       ],
-      "sourceUrl": "https://armaghgaa.net/wp-content/uploads/2022/04/clans-crest-01.png",
+      "sourceUrl": "https://armaghgaa.net/wp-content/uploads/2022/04/Clonmore_Robert_Emmets_GFC_logo.png",
       "sourcePage": "https://armaghgaa.net/clubs/",
       "sourceLabel": "Armagh GAA club directory",
       "sourceFormat": "png",
       "sourceWidth": 177,
       "sourceHeight": 177,
-      "sourceBytes": 24833,
+      "sourceBytes": 22682,
       "licence": "GAA club crest, used to identify the club (see source page)",
-      "retrievedAt": "2026-11-30T13:43:32.089Z",
-      "file": "/crests/clubs/armagh-gaa-clans-crest.png",
-      "bytes": 22931,
-      "width": 165,
-      "height": 161,
-      "sha256": "0c4010628acf42a0f01a1856c46aa9bffcd793d7ca974f4244e33db92cd894c3",
-      "postFile": "/crests/clubs/armagh-gaa-clans-crest-post.png",
-      "postBytes": 17235,
+      "retrievedAt": "2026-11-30T16:22:20.477Z",
+      "file": "/crests/clubs/armagh-gaa-clonmore-robert-emmet-s-gfc.png",
+      "bytes": 19325,
+      "width": 163,
+      "height": 163,
+      "sha256": "aa90ee78d9aaab79623346fb0aefd91f3e56dbfb13ad0a6f9fe91866a8b2168e",
+      "postFile": "/crests/clubs/armagh-gaa-clonmore-robert-emmet-s-gfc-post.png",
+      "postBytes": 11563,
       "postWidth": 112,
       "postHeight": 112,
-      "postSha256": "18622321aad098775cc2e2066352929d33148cdfd22afdfbe55ca8a303e5b9b9"
+      "postSha256": "69e5812ba83d1e339a8a5f420eb6c80a328891d09050cef1b2ac8eb3387cc7a9"
     },
     {
       "id": "club:armagh-gaa-collegeland-o-rahilly-s",
@@ -3325,15 +3309,17 @@
       "postSha256": "7d60dd2fd8b7fa3d3b0c6741f1211cc303e6cccbe631d4a275c316344940b0c1"
     },
     {
-      "id": "club:armagh-gaa-crossmaglen",
+      "id": "club:armagh-gaa-crosmaglen-rangers",
       "kind": "club",
       "county": "armagh",
       "code": "gaa",
-      "name": "Crossmaglen",
+      "sourceId": "gaa",
+      "name": "Crosmaglen Rangers",
       "aliases": [
+        "Crosmaglen Rangers",
+        "Crosmaglen Rangers Armagh",
+        "Crosmaglen Rangers Armagh GAA",
         "Crossmaglen",
-        "Crossmaglen Armagh",
-        "Crossmaglen Armagh GAA",
         "Crossmaglen Rangers GFC"
       ],
       "sourceUrl": "https://armaghgaa.net/wp-content/uploads/2022/04/Crossmaglen.png",
@@ -3344,13 +3330,13 @@
       "sourceHeight": 177,
       "sourceBytes": 26139,
       "licence": "GAA club crest, used to identify the club (see source page)",
-      "retrievedAt": "2026-11-30T13:43:33.269Z",
-      "file": "/crests/clubs/armagh-gaa-crossmaglen.png",
+      "retrievedAt": "2026-11-30T16:10:16.722Z",
+      "file": "/crests/clubs/armagh-gaa-crosmaglen-rangers.png",
       "bytes": 25804,
       "width": 133,
       "height": 169,
       "sha256": "a27b64ace59eb2e8d118b8487eebaea7802b295e57ea7cfce0602931e656ef74",
-      "postFile": "/crests/clubs/armagh-gaa-crossmaglen-post.png",
+      "postFile": "/crests/clubs/armagh-gaa-crosmaglen-rangers-post.png",
       "postBytes": 14171,
       "postWidth": 112,
       "postHeight": 112,
@@ -3388,15 +3374,16 @@
       "postSha256": "7a502eb29b159d8c5c204267b5dcbddc7b539d6b53c1e8818b699b6cb2db77cd"
     },
     {
-      "id": "club:armagh-gaa-culloville-blues-gac-250x",
+      "id": "club:armagh-gaa-culloville-blues",
       "kind": "club",
       "county": "armagh",
       "code": "gaa",
-      "name": "culloville blues gac 250x",
+      "sourceId": "gaa",
+      "name": "Culloville Blues",
       "aliases": [
-        "culloville blues gac 250x",
-        "culloville blues gac 250x Armagh",
-        "culloville blues gac 250x Armagh GAA",
+        "Culloville Blues",
+        "Culloville Blues Armagh",
+        "Culloville Blues Armagh GAA",
         "Culloville Blues GFC"
       ],
       "sourceUrl": "https://armaghgaa.net/wp-content/uploads/2022/04/culloville-blues-gac-250x250-1.png",
@@ -3407,29 +3394,30 @@
       "sourceHeight": 177,
       "sourceBytes": 28134,
       "licence": "GAA club crest, used to identify the club (see source page)",
-      "retrievedAt": "2026-11-30T13:43:33.860Z",
-      "file": "/crests/clubs/armagh-gaa-culloville-blues-gac-250x.png",
+      "retrievedAt": "2026-11-30T16:10:16.796Z",
+      "file": "/crests/clubs/armagh-gaa-culloville-blues.png",
       "bytes": 28769,
       "width": 159,
       "height": 175,
       "sha256": "e60335c401199ae49d993ae810ef1ad01140b78b30f24b5ed42c1c659d8a5e12",
-      "postFile": "/crests/clubs/armagh-gaa-culloville-blues-gac-250x-post.png",
+      "postFile": "/crests/clubs/armagh-gaa-culloville-blues-post.png",
       "postBytes": 16843,
       "postWidth": 112,
       "postHeight": 112,
       "postSha256": "ae07128aee3a9c37ffc834327f8bb9f173465582cd9eb90471d01905934cc7bc"
     },
     {
-      "id": "club:armagh-gaa-derrynoose-gac",
+      "id": "club:armagh-gaa-derrynoose-st-mochua-s",
       "kind": "club",
       "county": "armagh",
       "code": "gaa",
-      "name": "DERRYNOOSE GAC",
+      "sourceId": "gaa",
+      "name": "Derrynoose St Mochua's",
       "aliases": [
-        "DERRYNOOSE GAC",
-        "DERRYNOOSE",
-        "DERRYNOOSE GAC Armagh",
-        "DERRYNOOSE GAC Armagh GAA"
+        "Derrynoose St Mochua's",
+        "Derrynoose St Mochua's Armagh",
+        "Derrynoose St Mochua's Armagh GAA",
+        "Derrynoose"
       ],
       "sourceUrl": "https://armaghgaa.net/wp-content/uploads/2022/04/DERRYNOOSE-GAC.png",
       "sourcePage": "https://armaghgaa.net/clubs/",
@@ -3439,17 +3427,49 @@
       "sourceHeight": 177,
       "sourceBytes": 31113,
       "licence": "GAA club crest, used to identify the club (see source page)",
-      "retrievedAt": "2026-11-30T13:43:34.167Z",
-      "file": "/crests/clubs/armagh-gaa-derrynoose-gac.png",
+      "retrievedAt": "2026-11-30T16:10:16.757Z",
+      "file": "/crests/clubs/armagh-gaa-derrynoose-st-mochua-s.png",
       "bytes": 27957,
       "width": 147,
       "height": 167,
       "sha256": "55f8eb01c498a2b2d625325f4ccf734290d8747efd68743b0da6f1f6f7c33db1",
-      "postFile": "/crests/clubs/armagh-gaa-derrynoose-gac-post.png",
+      "postFile": "/crests/clubs/armagh-gaa-derrynoose-st-mochua-s-post.png",
       "postBytes": 17826,
       "postWidth": 112,
       "postHeight": 112,
       "postSha256": "47b9b8c719c92041192ca2a67908333567f70f840f3279743136f9e8fc565da5"
+    },
+    {
+      "id": "club:armagh-gaa-dorsey-emmet-s-gaelic-football-club",
+      "kind": "club",
+      "county": "armagh",
+      "code": "gaa",
+      "sourceId": "gaa",
+      "name": "Dorsey Emmet's Gaelic Football Club",
+      "aliases": [
+        "Dorsey Emmet's Gaelic Football Club",
+        "Dorsey Emmet's Gaelic Football Club Armagh",
+        "Dorsey Emmet's Gaelic Football Club Armagh GAA"
+      ],
+      "sourceUrl": "https://armaghgaa.net/wp-content/uploads/2022/04/Dorsey_Emmets_Gaelic_Football_Club_logo.png",
+      "sourcePage": "https://armaghgaa.net/clubs/",
+      "sourceLabel": "Armagh GAA club directory",
+      "sourceFormat": "png",
+      "sourceWidth": 177,
+      "sourceHeight": 177,
+      "sourceBytes": 52029,
+      "licence": "GAA club crest, used to identify the club (see source page)",
+      "retrievedAt": "2026-11-30T16:22:20.690Z",
+      "file": "/crests/clubs/armagh-gaa-dorsey-emmet-s-gaelic-football-club.png",
+      "bytes": 43073,
+      "width": 147,
+      "height": 186,
+      "sha256": "d5c1bdc22703db549588ed8b2c390aebe68698774e363fb02b89d95de5c31092",
+      "postFile": "/crests/clubs/armagh-gaa-dorsey-emmet-s-gaelic-football-club-post.png",
+      "postBytes": 20555,
+      "postWidth": 112,
+      "postHeight": 112,
+      "postSha256": "4d5c64c129d40905f4238630c62828d53330803ebe8e382341e3a506d26282b2"
     },
     {
       "id": "club:armagh-gaa-dromintee",
@@ -3461,7 +3481,8 @@
         "Dromintee",
         "Dromintee Armagh",
         "Dromintee Armagh GAA",
-        "Dromintee GFC"
+        "Dromintee GFC",
+        "Dromintee St Patrick's"
       ],
       "sourceUrl": "https://armaghgaa.net/wp-content/uploads/2022/04/Dromintee.png",
       "sourcePage": "https://armaghgaa.net/clubs/",
@@ -3524,7 +3545,8 @@
         "Forkhill",
         "Forkhill Armagh",
         "Forkhill Armagh GAA",
-        "Peadar O Doirnan Forkhill GFC"
+        "Peadar O Doirnan Forkhill GFC",
+        "Forkhill Peadar Ó Doirnín"
       ],
       "sourceUrl": "https://armaghgaa.net/wp-content/uploads/2022/04/Forkhill.png",
       "sourcePage": "https://armaghgaa.net/clubs/",
@@ -3556,7 +3578,8 @@
         "Granemore",
         "Granemore Armagh",
         "Granemore Armagh GAA",
-        "Granemore GFC"
+        "Granemore GFC",
+        "Granemore St Mary's"
       ],
       "sourceUrl": "https://armaghgaa.net/wp-content/uploads/2022/04/Granemore.png",
       "sourcePage": "https://armaghgaa.net/clubs/",
@@ -3579,15 +3602,17 @@
       "postSha256": "812df7f5c73d78c8659e203c948fa4a0214bcb4e46f096d167a3e6aeeaa31a4b"
     },
     {
-      "id": "club:armagh-gaa-grange",
+      "id": "club:armagh-gaa-grange-st-colmcille-s",
       "kind": "club",
       "county": "armagh",
       "code": "gaa",
-      "name": "grange",
+      "sourceId": "gaa",
+      "name": "Grange St Colmcille's",
       "aliases": [
-        "grange",
-        "grange Armagh",
-        "grange Armagh GAA",
+        "Grange St Colmcille's",
+        "Grange St Colmcille's Armagh",
+        "Grange St Colmcille's Armagh GAA",
+        "Grange",
         "Grange St Colmcilles GFC"
       ],
       "sourceUrl": "https://armaghgaa.net/wp-content/uploads/2022/04/grange.png",
@@ -3598,48 +3623,17 @@
       "sourceHeight": 177,
       "sourceBytes": 31523,
       "licence": "GAA club crest, used to identify the club (see source page)",
-      "retrievedAt": "2026-11-30T13:43:35.670Z",
-      "file": "/crests/clubs/armagh-gaa-grange.png",
+      "retrievedAt": "2026-11-30T16:10:16.852Z",
+      "file": "/crests/clubs/armagh-gaa-grange-st-colmcille-s.png",
       "bytes": 30468,
       "width": 139,
       "height": 163,
       "sha256": "77e385ee58fa4598e59afccbc164404390530806551681ee24a05de85f0f4255",
-      "postFile": "/crests/clubs/armagh-gaa-grange-post.png",
+      "postFile": "/crests/clubs/armagh-gaa-grange-st-colmcille-s-post.png",
       "postBytes": 18409,
       "postWidth": 112,
       "postHeight": 112,
       "postSha256": "38088d4ec4730ce8c905491aa62b44eab5e72c3e97c894ddac443365ccc69ab1"
-    },
-    {
-      "id": "club:armagh-gaa-keady-1",
-      "kind": "club",
-      "county": "armagh",
-      "code": "gaa",
-      "name": "Keady (1)",
-      "aliases": [
-        "Keady (1)",
-        "Keady (1) Armagh",
-        "Keady (1) Armagh GAA"
-      ],
-      "sourceUrl": "https://armaghgaa.net/wp-content/uploads/2022/04/Keady-1.png",
-      "sourcePage": "https://armaghgaa.net/clubs/",
-      "sourceLabel": "Armagh GAA club directory",
-      "sourceFormat": "png",
-      "sourceWidth": 177,
-      "sourceHeight": 177,
-      "sourceBytes": 25589,
-      "licence": "GAA club crest, used to identify the club (see source page)",
-      "retrievedAt": "2026-11-30T13:43:35.959Z",
-      "file": "/crests/clubs/armagh-gaa-keady-1.png",
-      "bytes": 27950,
-      "width": 155,
-      "height": 192,
-      "sha256": "9bb2bfc00d4dc7e65e1e7a6f0832a84fee260799332735b6769c4c955a20ca4a",
-      "postFile": "/crests/clubs/armagh-gaa-keady-1-post.png",
-      "postBytes": 12881,
-      "postWidth": 112,
-      "postHeight": 112,
-      "postSha256": "4340269fe83a235e7c09698ff35fccc64fe805ed0d84338f2b7df7a4ed323495"
     },
     {
       "id": "club:armagh-gaa-keady-lamh-dhearg",
@@ -3671,6 +3665,39 @@
       "postWidth": 112,
       "postHeight": 112,
       "postSha256": "2b1aaf337af026e2c0a32b72a9258257447170882e1bdadea6e22371b7852748"
+    },
+    {
+      "id": "club:armagh-gaa-keady-michael-dwyer-s",
+      "kind": "club",
+      "county": "armagh",
+      "code": "gaa",
+      "sourceId": "gaa",
+      "name": "Keady Michael Dwyer's",
+      "aliases": [
+        "Keady Michael Dwyer's",
+        "Keady Michael Dwyer's Armagh",
+        "Keady Michael Dwyer's Armagh GAA",
+        "Keady"
+      ],
+      "sourceUrl": "https://armaghgaa.net/wp-content/uploads/2022/04/Keady-1.png",
+      "sourcePage": "https://armaghgaa.net/clubs/",
+      "sourceLabel": "Armagh GAA club directory",
+      "sourceFormat": "png",
+      "sourceWidth": 177,
+      "sourceHeight": 177,
+      "sourceBytes": 25589,
+      "licence": "GAA club crest, used to identify the club (see source page)",
+      "retrievedAt": "2026-11-30T16:10:16.694Z",
+      "file": "/crests/clubs/armagh-gaa-keady-michael-dwyer-s.png",
+      "bytes": 27950,
+      "width": 155,
+      "height": 192,
+      "sha256": "9bb2bfc00d4dc7e65e1e7a6f0832a84fee260799332735b6769c4c955a20ca4a",
+      "postFile": "/crests/clubs/armagh-gaa-keady-michael-dwyer-s-post.png",
+      "postBytes": 12881,
+      "postWidth": 112,
+      "postHeight": 112,
+      "postSha256": "4340269fe83a235e7c09698ff35fccc64fe805ed0d84338f2b7df7a4ed323495"
     },
     {
       "id": "club:armagh-gaa-killeavy",
@@ -3736,6 +3763,39 @@
       "postSha256": "e5121d91c50ac6e06cc9ddf1931049829ec918b104f62e97041291273153ac1e"
     },
     {
+      "id": "club:armagh-gaa-lurgan-clan-na-gael",
+      "kind": "club",
+      "county": "armagh",
+      "code": "gaa",
+      "sourceId": "gaa",
+      "name": "Lurgan Clan na Gael",
+      "aliases": [
+        "Lurgan Clan na Gael",
+        "Lurgan Clan na Gael Armagh",
+        "Lurgan Clan na Gael Armagh GAA",
+        "Clan na Gael"
+      ],
+      "sourceUrl": "https://armaghgaa.net/wp-content/uploads/2022/04/clans-crest-01.png",
+      "sourcePage": "https://armaghgaa.net/clubs/",
+      "sourceLabel": "Armagh GAA club directory",
+      "sourceFormat": "png",
+      "sourceWidth": 177,
+      "sourceHeight": 177,
+      "sourceBytes": 24833,
+      "licence": "GAA club crest, used to identify the club (see source page)",
+      "retrievedAt": "2026-11-30T16:10:16.609Z",
+      "file": "/crests/clubs/armagh-gaa-lurgan-clan-na-gael.png",
+      "bytes": 22931,
+      "width": 165,
+      "height": 161,
+      "sha256": "0c4010628acf42a0f01a1856c46aa9bffcd793d7ca974f4244e33db92cd894c3",
+      "postFile": "/crests/clubs/armagh-gaa-lurgan-clan-na-gael-post.png",
+      "postBytes": 17235,
+      "postWidth": 112,
+      "postHeight": 112,
+      "postSha256": "18622321aad098775cc2e2066352929d33148cdfd22afdfbe55ca8a303e5b9b9"
+    },
+    {
       "id": "club:armagh-gaa-madden",
       "kind": "club",
       "county": "armagh",
@@ -3778,7 +3838,9 @@
         "Maghery Sean MacDiarmada",
         "Maghery Sean MacDiarmada GFC Armagh",
         "Maghery Sean MacDiarmada GFC Armagh GAA",
-        "Armagh"
+        "Armagh",
+        "Maghery Sean MacDermott's GAC",
+        "Pearse Og GFC Armagh"
       ],
       "sourceUrl": "https://www.clubinfo.ie/crests/clubs_large/421.jpg",
       "sourcePage": "https://www.clubinfo.ie/county/armagh/",
@@ -3801,15 +3863,17 @@
       "postSha256": "751dc50f12c069ae370463cf617e45d3c61c9440ca298e3efc7868e07482f5aa"
     },
     {
-      "id": "club:armagh-gaa-middletowncrest",
+      "id": "club:armagh-gaa-middletown-eoghan-ruadh",
       "kind": "club",
       "county": "armagh",
       "code": "gaa",
-      "name": "MiddletownCrest",
+      "sourceId": "gaa",
+      "name": "Middletown Eoghan Ruadh",
       "aliases": [
-        "MiddletownCrest",
-        "MiddletownCrest Armagh",
-        "MiddletownCrest Armagh GAA"
+        "Middletown Eoghan Ruadh",
+        "Middletown Eoghan Ruadh Armagh",
+        "Middletown Eoghan Ruadh Armagh GAA",
+        "Middletown"
       ],
       "sourceUrl": "https://armaghgaa.net/wp-content/uploads/2022/04/MiddletownCrest.png",
       "sourcePage": "https://armaghgaa.net/clubs/",
@@ -3819,13 +3883,13 @@
       "sourceHeight": 177,
       "sourceBytes": 45719,
       "licence": "GAA club crest, used to identify the club (see source page)",
-      "retrievedAt": "2026-11-30T13:43:37.803Z",
-      "file": "/crests/clubs/armagh-gaa-middletowncrest.png",
+      "retrievedAt": "2026-11-30T16:10:16.828Z",
+      "file": "/crests/clubs/armagh-gaa-middletown-eoghan-ruadh.png",
       "bytes": 39009,
       "width": 158,
       "height": 174,
       "sha256": "ba6ee47dad0151e02c2e36aa87fda6d28b78531afdc2b7fccab6e3cf8827e37f",
-      "postFile": "/crests/clubs/armagh-gaa-middletowncrest-post.png",
+      "postFile": "/crests/clubs/armagh-gaa-middletown-eoghan-ruadh-post.png",
       "postBytes": 18670,
       "postWidth": 112,
       "postHeight": 112,
@@ -3841,7 +3905,8 @@
         "Mullabrack GFC",
         "Mullabrack",
         "Mullabrack GFC Armagh",
-        "Mullabrack GFC Armagh GAA"
+        "Mullabrack GFC Armagh GAA",
+        "Mullabrack O'Donovan Rossa"
       ],
       "sourceUrl": "https://armaghgaa.net/wp-content/uploads/2022/04/Mullabrack-GFC.png",
       "sourcePage": "https://armaghgaa.net/clubs/",
@@ -3872,7 +3937,8 @@
       "aliases": [
         "Mullaghbawn",
         "Mullaghbawn Armagh",
-        "Mullaghbawn Armagh GAA"
+        "Mullaghbawn Armagh GAA",
+        "Mullaghbawn Cuchullian's"
       ],
       "sourceUrl": "https://armaghgaa.net/wp-content/uploads/2022/04/Mullaghbawn.png",
       "sourcePage": "https://armaghgaa.net/clubs/",
@@ -3927,35 +3993,37 @@
       "postSha256": "e45167884223cdf12499d921ec6897d9ea73bfbb91286b512eaed543eb132fa9"
     },
     {
-      "id": "club:armagh-gaa-rectangle",
+      "id": "club:armagh-gaa-poyntzpass-redmond-o-hanlon-s",
       "kind": "club",
       "county": "armagh",
       "code": "gaa",
-      "name": "Rectangle",
+      "sourceId": "gaa",
+      "name": "Poyntzpass Redmond O'Hanlon's",
       "aliases": [
-        "Rectangle",
-        "Rectangle Armagh",
-        "Rectangle Armagh GAA"
+        "Poyntzpass Redmond O'Hanlon's",
+        "Poyntzpass Redmond O'Hanlon's Armagh",
+        "Poyntzpass Redmond O'Hanlon's Armagh GAA",
+        "Poyntzpass"
       ],
-      "sourceUrl": "https://armaghgaa.net/wp-content/uploads/2022/04/Rectangle-206.png",
+      "sourceUrl": "https://armaghgaa.net/wp-content/uploads/2022/04/THUMBNAIL-REDMOND.png",
       "sourcePage": "https://armaghgaa.net/clubs/",
       "sourceLabel": "Armagh GAA club directory",
       "sourceFormat": "png",
       "sourceWidth": 177,
       "sourceHeight": 177,
-      "sourceBytes": 17257,
+      "sourceBytes": 25483,
       "licence": "GAA club crest, used to identify the club (see source page)",
-      "retrievedAt": "2026-11-30T13:43:37.449Z",
-      "file": "/crests/clubs/armagh-gaa-rectangle.png",
-      "bytes": 17824,
-      "width": 157,
-      "height": 157,
-      "sha256": "62ba638b79915efe43e3372abec3af3b829c22a540975adbd6aceecf948dce49",
-      "postFile": "/crests/clubs/armagh-gaa-rectangle-post.png",
-      "postBytes": 12193,
+      "retrievedAt": "2026-11-30T16:10:16.636Z",
+      "file": "/crests/clubs/armagh-gaa-poyntzpass-redmond-o-hanlon-s.png",
+      "bytes": 22958,
+      "width": 172,
+      "height": 171,
+      "sha256": "597c69857854e088672f552aa0eed07356bbe8ba73850af598d96915b683ac33",
+      "postFile": "/crests/clubs/armagh-gaa-poyntzpass-redmond-o-hanlon-s-post.png",
+      "postBytes": 12670,
       "postWidth": 112,
       "postHeight": 112,
-      "postSha256": "4eca23f693f53d383407371376a3a2f975144f5898b584301309d4c4fb337199"
+      "postSha256": "9e349cfcef82543488901e21f90b7b1a69c1b331c25b8ed2422298c026c6cef5"
     },
     {
       "id": "club:armagh-gaa-sarsfields",
@@ -4021,15 +4089,49 @@
       "postSha256": "7f7560100fabe14680c408e740af114f2787ca9e89f714b303f046394a2d04ae"
     },
     {
-      "id": "club:armagh-gaa-silverbridge-bg",
+      "id": "club:armagh-gaa-shane-o-neill-s-gaelic-athletic-club",
       "kind": "club",
       "county": "armagh",
       "code": "gaa",
-      "name": "SILVERBRIDGE bg",
+      "sourceId": "gaa",
+      "name": "Shane O'Neill's Gaelic Athletic Club",
       "aliases": [
-        "SILVERBRIDGE bg",
-        "SILVERBRIDGE bg Armagh",
-        "SILVERBRIDGE bg Armagh GAA"
+        "Shane O'Neill's Gaelic Athletic Club",
+        "Shane O'Neill's Gaelic Athletic Club Armagh",
+        "Shane O'Neill's Gaelic Athletic Club Armagh GAA"
+      ],
+      "sourceUrl": "https://armaghgaa.net/wp-content/uploads/2022/04/Shane_ONeills_Gaelic_Athletic_Club_logo.png",
+      "sourcePage": "https://armaghgaa.net/clubs/",
+      "sourceLabel": "Armagh GAA club directory",
+      "sourceFormat": "png",
+      "sourceWidth": 177,
+      "sourceHeight": 177,
+      "sourceBytes": 38182,
+      "licence": "GAA club crest, used to identify the club (see source page)",
+      "retrievedAt": "2026-11-30T16:22:20.979Z",
+      "file": "/crests/clubs/armagh-gaa-shane-o-neill-s-gaelic-athletic-club.png",
+      "bytes": 33826,
+      "width": 149,
+      "height": 177,
+      "sha256": "350194bad9c04441207ce8502ef86559bcfda406336b79af3cfdd2f889dbcc19",
+      "postFile": "/crests/clubs/armagh-gaa-shane-o-neill-s-gaelic-athletic-club-post.png",
+      "postBytes": 18947,
+      "postWidth": 112,
+      "postHeight": 112,
+      "postSha256": "dc9beb8d61582cba77028302f93cf5b4ef7564168afba1a8ce5ad41a45acac16"
+    },
+    {
+      "id": "club:armagh-gaa-silverbridge-harps",
+      "kind": "club",
+      "county": "armagh",
+      "code": "gaa",
+      "sourceId": "gaa",
+      "name": "Silverbridge Harps",
+      "aliases": [
+        "Silverbridge Harps",
+        "Silverbridge Harps Armagh",
+        "Silverbridge Harps Armagh GAA",
+        "Silverbridge"
       ],
       "sourceUrl": "https://armaghgaa.net/wp-content/uploads/2022/04/SILVERBRIDGE-bg.png",
       "sourcePage": "https://armaghgaa.net/clubs/",
@@ -4039,13 +4141,13 @@
       "sourceHeight": 177,
       "sourceBytes": 40031,
       "licence": "GAA club crest, used to identify the club (see source page)",
-      "retrievedAt": "2026-11-30T13:43:39.860Z",
-      "file": "/crests/clubs/armagh-gaa-silverbridge-bg.png",
+      "retrievedAt": "2026-11-30T16:10:16.664Z",
+      "file": "/crests/clubs/armagh-gaa-silverbridge-harps.png",
       "bytes": 34340,
       "width": 171,
       "height": 181,
       "sha256": "02051a15768eb8a7291d6debae112e42ecd1c52ff6e4e989c6803698abb47938",
-      "postFile": "/crests/clubs/armagh-gaa-silverbridge-bg-post.png",
+      "postFile": "/crests/clubs/armagh-gaa-silverbridge-harps-post.png",
       "postBytes": 14454,
       "postWidth": 112,
       "postHeight": 112,
@@ -4336,37 +4438,6 @@
       "postSha256": "0d584f333492d2ac1f5824a4a399b7c7fa95568fe2731aafc3ddf9339da9dfbb"
     },
     {
-      "id": "club:armagh-gaa-thumbnail-redmond",
-      "kind": "club",
-      "county": "armagh",
-      "code": "gaa",
-      "name": "THUMBNAIL REDMOND",
-      "aliases": [
-        "THUMBNAIL REDMOND",
-        "THUMBNAIL REDMOND Armagh",
-        "THUMBNAIL REDMOND Armagh GAA"
-      ],
-      "sourceUrl": "https://armaghgaa.net/wp-content/uploads/2022/04/THUMBNAIL-REDMOND.png",
-      "sourcePage": "https://armaghgaa.net/clubs/",
-      "sourceLabel": "Armagh GAA club directory",
-      "sourceFormat": "png",
-      "sourceWidth": 177,
-      "sourceHeight": 177,
-      "sourceBytes": 25483,
-      "licence": "GAA club crest, used to identify the club (see source page)",
-      "retrievedAt": "2026-11-30T13:43:38.936Z",
-      "file": "/crests/clubs/armagh-gaa-thumbnail-redmond.png",
-      "bytes": 22958,
-      "width": 172,
-      "height": 171,
-      "sha256": "597c69857854e088672f552aa0eed07356bbe8ba73850af598d96915b683ac33",
-      "postFile": "/crests/clubs/armagh-gaa-thumbnail-redmond-post.png",
-      "postBytes": 12670,
-      "postWidth": 112,
-      "postHeight": 112,
-      "postSha256": "9e349cfcef82543488901e21f90b7b1a69c1b331c25b8ed2422298c026c6cef5"
-    },
-    {
       "id": "club:armagh-gaa-tir-na-nog-portadown-gfc",
       "kind": "club",
       "county": "armagh",
@@ -4439,7 +4510,8 @@
       "aliases": [
         "Tullysaran",
         "Tullysaran Armagh",
-        "Tullysaran Armagh GAA"
+        "Tullysaran Armagh GAA",
+        "Tullysaran O'Connell's"
       ],
       "sourceUrl": "https://armaghgaa.net/wp-content/uploads/2022/04/Tullysaran.png",
       "sourcePage": "https://armaghgaa.net/clubs/",
@@ -5123,7 +5195,11 @@
         "Ballinkillen HC",
         "Ballinkillen",
         "Ballinkillen HC Carlow",
-        "Ballinkillen HC Carlow GAA"
+        "Ballinkillen HC Carlow GAA",
+        "Carlow",
+        "Eire Og GFC Carlow",
+        "Grange Carlow GFC",
+        "Kilbride Carlow GFC"
       ],
       "sourceUrl": "https://carlowgaa.ie/wp-content/uploads/2019/12/Ballinkillen-GAA-logo.png",
       "sourcePage": "https://carlowgaa.ie/clubs/page/2/?et_blog",
@@ -5302,6 +5378,40 @@
       "postWidth": 112,
       "postHeight": 112,
       "postSha256": "73132098b75818882e3379761fa91ba50da23a9ea5ebb4843ab7313dd79d53a3"
+    },
+    {
+      "id": "club:carlow-gaa-erins-own-mhuine-bheag-hc",
+      "kind": "club",
+      "county": "carlow",
+      "code": "gaa",
+      "sourceId": "gaa-clubinfo",
+      "name": "Erins Own, Mhuine Bheag HC",
+      "aliases": [
+        "Erins Own, Mhuine Bheag HC",
+        "Erins Own, Mhuine Bheag",
+        "Erins Own, Mhuine Bheag HC Carlow",
+        "Erins Own, Mhuine Bheag HC Carlow GAA",
+        "Carlow"
+      ],
+      "sourceUrl": "https://www.clubinfo.ie/crests/clubs_large/284.jpg",
+      "sourcePage": "https://www.clubinfo.ie/county/carlow/",
+      "sourceLabel": "Clubinfo.ie Carlow club crest directory",
+      "sourceFormat": "jpeg",
+      "sourceWidth": 83,
+      "sourceHeight": 110,
+      "sourceBytes": 13241,
+      "licence": "GAA club crest, used to identify the club (see source page)",
+      "retrievedAt": "2026-11-30T16:25:23.462Z",
+      "file": "/crests/clubs/carlow-gaa-erins-own-mhuine-bheag-hc.png",
+      "bytes": 15061,
+      "width": 87,
+      "height": 114,
+      "sha256": "1ed72a9c781abfca6fe88e2f30596a1311f1a16ddc8a22846f83b9f3249b5211",
+      "postFile": "/crests/clubs/carlow-gaa-erins-own-mhuine-bheag-hc-post.png",
+      "postBytes": 15269,
+      "postWidth": 112,
+      "postHeight": 112,
+      "postSha256": "9ae4a8a00364d6fe47aa7a5c9c18fa46ca6607ae25cab76732c7e2420c77d82b"
     },
     {
       "id": "club:carlow-gaa-fenagh",
@@ -5568,7 +5678,8 @@
         "Naomh Eoin GAA",
         "Naomh Eoin",
         "Naomh Eoin GAA Carlow",
-        "Naomh Eoin GAA Carlow GAA"
+        "Naomh Eoin GAA Carlow GAA",
+        "Naomh Eoin, Myshall HC"
       ],
       "sourceUrl": "https://carlowgaa.ie/wp-content/uploads/2020/07/Naomh-Eoin-GAA-200x200-1.jpg",
       "sourcePage": "https://carlowgaa.ie/clubs/page/2/?et_blog",
@@ -5759,7 +5870,9 @@
       "aliases": [
         "Setanta Ceatharlach",
         "Setanta Ceatharlach Carlow",
-        "Setanta Ceatharlach Carlow GAA"
+        "Setanta Ceatharlach Carlow GAA",
+        "Setanta",
+        "Setanta Ceatharlach HC"
       ],
       "sourceUrl": "https://carlowgaa.ie/wp-content/uploads/2019/12/Setanta-GAA-logo.png",
       "sourcePage": "https://carlowgaa.ie/clubs/page/2/?et_blog",
@@ -5780,6 +5893,40 @@
       "postWidth": 112,
       "postHeight": 112,
       "postSha256": "3f8ad991362cb1ec4ee4b4088b1804b1c6b76fb42a31336247fbbdafd3d40fd2"
+    },
+    {
+      "id": "club:carlow-gaa-st-mullins-hc",
+      "kind": "club",
+      "county": "carlow",
+      "code": "gaa",
+      "sourceId": "gaa-clubinfo",
+      "name": "St Mullins HC",
+      "aliases": [
+        "St Mullins HC",
+        "St Mullins",
+        "St Mullins HC Carlow",
+        "St Mullins HC Carlow GAA",
+        "Carlow"
+      ],
+      "sourceUrl": "https://www.clubinfo.ie/crests/clubs_large/641.jpg",
+      "sourcePage": "https://www.clubinfo.ie/county/carlow/",
+      "sourceLabel": "Clubinfo.ie Carlow club crest directory",
+      "sourceFormat": "jpeg",
+      "sourceWidth": 92,
+      "sourceHeight": 112,
+      "sourceBytes": 4815,
+      "licence": "GAA club crest, used to identify the club (see source page)",
+      "retrievedAt": "2026-11-30T16:25:23.619Z",
+      "file": "/crests/clubs/carlow-gaa-st-mullins-hc.png",
+      "bytes": 17334,
+      "width": 96,
+      "height": 114,
+      "sha256": "a4a61f5583d515ad1440005e07c08cbfa7af7380365173a18934d4c05c10063e",
+      "postFile": "/crests/clubs/carlow-gaa-st-mullins-hc-post.png",
+      "postBytes": 17367,
+      "postWidth": 112,
+      "postHeight": 112,
+      "postSha256": "b02e4b76db58c8a572b3529482d81571d5bcc226cb39ba15cc3a6218f49d8aef"
     },
     {
       "id": "club:carlow-gaa-st-patrick-s-tullow",
@@ -6538,7 +6685,8 @@
         "Drumgoon Eire Og",
         "Drumgoon Eire Og Cavan",
         "Drumgoon Eire Og Cavan GAA",
-        "Drumgoon Eire Og GFC"
+        "Drumgoon Eire Og GFC",
+        "Drumgoon"
       ],
       "sourceUrl": "https://cavangaa.ie/wp-content/uploads/2024/10/Drumgoon-New-Crest.png",
       "sourcePage": "https://cavangaa.ie/clubs/drumgoon-eire-og/",
@@ -7074,7 +7222,8 @@
         "Mullahoran St Josephs Cavan",
         "Mullahoran St Josephs Cavan GAA",
         "Mullahoran",
-        "Mullahoran GFC"
+        "Mullahoran GFC",
+        "Mullahoran Dreadnoughts"
       ],
       "sourceUrl": "https://cavangaa.ie/wp-content/uploads/2025/01/481043267_1195293592598786_9128775257309381524_n-1.jpg",
       "sourcePage": "https://cavangaa.ie/clubs/mullahoran-st-josephs/",
@@ -7433,7 +7582,8 @@
         "Whitegate",
         "Whitegate Clare",
         "Whitegate Clare GAA",
-        "An Geata Ban Whitegate"
+        "An Geata Ban Whitegate",
+        "Whitegate HC"
       ],
       "sourceUrl": "https://clare.gaa.ie/wp-content/uploads/2018/08/Whitegate-Club-Crest.jpg",
       "sourcePage": "https://clare.gaa.ie/clubs/an-geata-ban-whitegate/",
@@ -7464,7 +7614,8 @@
       "aliases": [
         "Ballyea",
         "Ballyea Clare",
-        "Ballyea Clare GAA"
+        "Ballyea Clare GAA",
+        "Ballyea HC"
       ],
       "sourceUrl": "https://clare.gaa.ie/wp-content/uploads/2018/08/ballyea.jpg",
       "sourcePage": "https://clare.gaa.ie/clubs/ballyea/",
@@ -7557,7 +7708,8 @@
       "aliases": [
         "Broadford",
         "Broadford Clare",
-        "Broadford Clare GAA"
+        "Broadford Clare GAA",
+        "Broadford HC"
       ],
       "sourceUrl": "https://clare.gaa.ie/wp-content/uploads/2018/08/broadford.jpg",
       "sourcePage": "https://clare.gaa.ie/clubs/broadford/",
@@ -7588,7 +7740,8 @@
       "aliases": [
         "Clarecastle",
         "Clarecastle Clare",
-        "Clarecastle Clare GAA"
+        "Clarecastle Clare GAA",
+        "Clarecastle HC"
       ],
       "sourceUrl": "https://clare.gaa.ie/wp-content/uploads/2018/08/Clarecastle-GAA-Logo_Secretary-Clarecastl.jpg",
       "sourcePage": "https://clare.gaa.ie/clubs/clarecastle/",
@@ -7683,7 +7836,8 @@
       "aliases": [
         "Clonlara",
         "Clonlara Clare",
-        "Clonlara Clare GAA"
+        "Clonlara Clare GAA",
+        "Clonlara HC"
       ],
       "sourceUrl": "https://clare.gaa.ie/wp-content/uploads/2018/08/clonlara.jpg",
       "sourcePage": "https://clare.gaa.ie/clubs/clonlara/",
@@ -7714,7 +7868,8 @@
       "aliases": [
         "Clooney Quin",
         "Clooney Quin Clare",
-        "Clooney Quin Clare GAA"
+        "Clooney Quin Clare GAA",
+        "Clooney-Quin HC"
       ],
       "sourceUrl": "https://clare.gaa.ie/wp-content/uploads/2018/08/clooney-quin.jpg",
       "sourcePage": "https://clare.gaa.ie/clubs/clooney-quin/",
@@ -7872,7 +8027,8 @@
       "aliases": [
         "Crusheen",
         "Crusheen Clare",
-        "Crusheen Clare GAA"
+        "Crusheen Clare GAA",
+        "Crusheen HC"
       ],
       "sourceUrl": "https://clare.gaa.ie/wp-content/uploads/2018/08/images-4.jpeg",
       "sourcePage": "https://clare.gaa.ie/clubs/crusheen/",
@@ -8065,7 +8221,8 @@
       "aliases": [
         "Feakle",
         "Feakle Clare",
-        "Feakle Clare GAA"
+        "Feakle Clare GAA",
+        "Feakle HC"
       ],
       "sourceUrl": "https://clare.gaa.ie/wp-content/uploads/2018/08/feakle.jpg",
       "sourcePage": "https://clare.gaa.ie/clubs/feakle/",
@@ -8096,7 +8253,8 @@
       "aliases": [
         "Inagh Kilnamona",
         "Inagh Kilnamona Clare",
-        "Inagh Kilnamona Clare GAA"
+        "Inagh Kilnamona Clare GAA",
+        "Inagh Kilnamona HC"
       ],
       "sourceUrl": "https://clare.gaa.ie/wp-content/uploads/2018/08/inagh-kilnamona.jpg",
       "sourcePage": "https://clare.gaa.ie/clubs/inagh-kilnamona/",
@@ -8221,7 +8379,8 @@
       "aliases": [
         "Killanena",
         "Killanena Clare",
-        "Killanena Clare GAA"
+        "Killanena Clare GAA",
+        "Killanena HC"
       ],
       "sourceUrl": "https://clare.gaa.ie/wp-content/uploads/2018/08/IMG-20230323-WA0001.jpg",
       "sourcePage": "https://clare.gaa.ie/clubs/killanena/",
@@ -8252,7 +8411,8 @@
       "aliases": [
         "Kilmaley",
         "Kilmaley Clare",
-        "Kilmaley Clare GAA"
+        "Kilmaley Clare GAA",
+        "Kilmaley HC"
       ],
       "sourceUrl": "https://clare.gaa.ie/wp-content/uploads/2018/08/kilmaley.jpg",
       "sourcePage": "https://clare.gaa.ie/clubs/kilmaley/",
@@ -8535,7 +8695,8 @@
         "Newmarket on Fergus",
         "Newmarket on Fergus Clare",
         "Newmarket on Fergus Clare GAA",
-        "Newmarket On Fergus"
+        "Newmarket On Fergus",
+        "Newmarket on Fergus HC"
       ],
       "sourceUrl": "https://clare.gaa.ie/wp-content/uploads/2018/08/newmarket-on-fergus.jpg",
       "sourcePage": "https://clare.gaa.ie/clubs/newmarket-on-fergus/",
@@ -8567,7 +8728,8 @@
         "O’Callaghan’s Mills",
         "O’Callaghan’s Mills Clare",
         "O’Callaghan’s Mills Clare GAA",
-        "O Callaghans Mills"
+        "O Callaghans Mills",
+        "O'Callaghans Mills HC"
       ],
       "sourceUrl": "https://clare.gaa.ie/wp-content/uploads/2018/08/43728C13-7C9D-4B4C-BB90-E79CA72E1840.png",
       "sourcePage": "https://clare.gaa.ie/clubs/o-callaghans-mills/",
@@ -8632,7 +8794,8 @@
         "O’Gonnelloe",
         "O’Gonnelloe Clare",
         "O’Gonnelloe Clare GAA",
-        "Ogonnelloe"
+        "Ogonnelloe",
+        "Ogonnelloe HC"
       ],
       "sourceUrl": "https://clare.gaa.ie/wp-content/uploads/2018/08/OgonnelloeCrest3_Secretary-Ogonnelloe.jpg",
       "sourcePage": "https://clare.gaa.ie/clubs/ogonnelloe/",
@@ -8664,7 +8827,8 @@
         "Parteen Meelick",
         "Parteen Meelick Clare",
         "Parteen Meelick Clare GAA",
-        "Parteenmeelick"
+        "Parteenmeelick",
+        "Parteen HC"
       ],
       "sourceUrl": "https://clare.gaa.ie/wp-content/uploads/2018/08/parm.jpeg",
       "sourcePage": "https://clare.gaa.ie/clubs/parteenmeelick/",
@@ -8726,7 +8890,8 @@
       "aliases": [
         "Scariff",
         "Scariff Clare",
-        "Scariff Clare GAA"
+        "Scariff Clare GAA",
+        "Scariff HC"
       ],
       "sourceUrl": "https://clare.gaa.ie/wp-content/uploads/2018/08/scariffe.jpg",
       "sourcePage": "https://clare.gaa.ie/clubs/scariff/",
@@ -8788,7 +8953,8 @@
       "aliases": [
         "Sixmilebridge",
         "Sixmilebridge Clare",
-        "Sixmilebridge Clare GAA"
+        "Sixmilebridge Clare GAA",
+        "Sixmilebridge HC"
       ],
       "sourceUrl": "https://clare.gaa.ie/wp-content/uploads/2018/08/SMBGAA_Secretary-Sixmilebri.jpg",
       "sourcePage": "https://clare.gaa.ie/clubs/sixmilebridge/",
@@ -8820,7 +8986,8 @@
         "Smith O’Briens",
         "Smith O’Briens Clare",
         "Smith O’Briens Clare GAA",
-        "Smith O Briens"
+        "Smith O Briens",
+        "Smith O'Briens Killaloe HC"
       ],
       "sourceUrl": "https://clare.gaa.ie/wp-content/uploads/2018/08/smith-o-briens.jpg",
       "sourcePage": "https://clare.gaa.ie/clubs/smith-o-briens/",
@@ -9045,7 +9212,8 @@
       "aliases": [
         "Tubber",
         "Tubber Clare",
-        "Tubber Clare GAA"
+        "Tubber Clare GAA",
+        "Tubber HC"
       ],
       "sourceUrl": "https://clare.gaa.ie/wp-content/uploads/2018/08/an-tober.jpg",
       "sourcePage": "https://clare.gaa.ie/clubs/tubber/",
@@ -9076,7 +9244,8 @@
       "aliases": [
         "Tulla",
         "Tulla Clare",
-        "Tulla Clare GAA"
+        "Tulla Clare GAA",
+        "Tulla HC"
       ],
       "sourceUrl": "https://clare.gaa.ie/wp-content/uploads/2018/08/tulla-e1746803880725.jpg",
       "sourcePage": "https://clare.gaa.ie/clubs/tulla/",
@@ -9511,7 +9680,8 @@
       "aliases": [
         "Ballinhassig",
         "Ballinhassig Cork",
-        "Ballinhassig Cork GAA"
+        "Ballinhassig Cork GAA",
+        "Ballinhassig HC"
       ],
       "sourceUrl": "https://sportlomo-userupload.s3.amazonaws.com/clubLogos/2018/ballinhassig.gif",
       "sourcePage": "https://gaacork.ie/clubprofile/2018",
@@ -9697,7 +9867,8 @@
       "aliases": [
         "Ballyhea",
         "Ballyhea Cork",
-        "Ballyhea Cork GAA"
+        "Ballyhea Cork GAA",
+        "Ballyhea HC"
       ],
       "sourceUrl": "https://sportlomo-userupload.s3.amazonaws.com/clubLogos/2030/Ballyhead%20GAA.jpg",
       "sourcePage": "https://gaacork.ie/clubprofile/2030",
@@ -9759,7 +9930,8 @@
       "aliases": [
         "Ballymartle",
         "Ballymartle Cork",
-        "Ballymartle Cork GAA"
+        "Ballymartle Cork GAA",
+        "Ballymartle HC"
       ],
       "sourceUrl": "https://sportlomo-userupload.s3.amazonaws.com/clubLogos/2032/Ballymartle.gif",
       "sourcePage": "https://gaacork.ie/clubprofile/2032",
@@ -9821,7 +9993,8 @@
       "aliases": [
         "Bandon",
         "Bandon Cork",
-        "Bandon Cork GAA"
+        "Bandon Cork GAA",
+        "Bandon HC"
       ],
       "sourceUrl": "https://sportlomo-userupload.s3.amazonaws.com/clubLogos/2033/bandon.gif",
       "sourcePage": "https://gaacork.ie/clubprofile/2033",
@@ -10102,7 +10275,8 @@
       "aliases": [
         "Blackrock",
         "Blackrock Cork",
-        "Blackrock Cork GAA"
+        "Blackrock Cork GAA",
+        "Blackrock HC"
       ],
       "sourceUrl": "https://sportlomo-userupload.s3.amazonaws.com/clubLogos/2019/blackrock.gif",
       "sourcePage": "https://gaacork.ie/clubprofile/2019",
@@ -10133,7 +10307,8 @@
       "aliases": [
         "Blarney",
         "Blarney Cork",
-        "Blarney Cork GAA"
+        "Blarney Cork GAA",
+        "Blarney HC"
       ],
       "sourceUrl": "https://sportlomo-userupload.s3.amazonaws.com/clubLogos/2031/blarney.gif",
       "sourcePage": "https://gaacork.ie/clubprofile/2031",
@@ -10226,7 +10401,8 @@
       "aliases": [
         "Bride Rovers",
         "Bride Rovers Cork",
-        "Bride Rovers Cork GAA"
+        "Bride Rovers Cork GAA",
+        "Bride Rovers HC"
       ],
       "sourceUrl": "https://sportlomo-userupload.s3.amazonaws.com/clubLogos/2020/briderovers.gif",
       "sourcePage": "https://gaacork.ie/clubprofile/2020",
@@ -10383,7 +10559,8 @@
       "aliases": [
         "Carraig na bhFear",
         "Carraig na bhFear Cork",
-        "Carraig na bhFear Cork GAA"
+        "Carraig na bhFear Cork GAA",
+        "Carrignavar"
       ],
       "sourceUrl": "https://sportlomo-userupload.s3.amazonaws.com/clubLogos/6206/Untitled%20design%20(15).png",
       "sourcePage": "https://gaacork.ie/clubprofile/6206",
@@ -10446,7 +10623,8 @@
       "aliases": [
         "Carrigdhoun",
         "Carrigdhoun Cork",
-        "Carrigdhoun Cork GAA"
+        "Carrigdhoun Cork GAA",
+        "Carrigdhoun HC"
       ],
       "sourceUrl": "https://sportlomo-userupload.s3.amazonaws.com/clubLogos/2372/live%20feed%20-%202023%20dIVISIONAL%20%20cOLLEGES%20sECTION%20fOOTBALL%20(1).png",
       "sourcePage": "https://gaacork.ie/clubprofile/2372",
@@ -10477,7 +10655,8 @@
       "aliases": [
         "Carrigtwohill",
         "Carrigtwohill Cork",
-        "Carrigtwohill Cork GAA"
+        "Carrigtwohill Cork GAA",
+        "Carrigtwohill HC"
       ],
       "sourceUrl": "https://sportlomo-userupload.s3.amazonaws.com/clubLogos/2034/Carrig2hillGAA.jpg",
       "sourcePage": "https://gaacork.ie/clubprofile/2034",
@@ -10540,7 +10719,8 @@
       "aliases": [
         "Castlelyons",
         "Castlelyons Cork",
-        "Castlelyons Cork GAA"
+        "Castlelyons Cork GAA",
+        "Castlelyons HC"
       ],
       "sourceUrl": "https://sportlomo-userupload.s3.amazonaws.com/clubLogos/2021/Castlelyons.jpg",
       "sourcePage": "https://gaacork.ie/clubprofile/2021",
@@ -10695,7 +10875,8 @@
       "aliases": [
         "Charleville",
         "Charleville Cork",
-        "Charleville Cork GAA"
+        "Charleville Cork GAA",
+        "Charleville HC"
       ],
       "sourceUrl": "https://sportlomo-userupload.s3.amazonaws.com/clubLogos/11673/castke.png",
       "sourcePage": "https://gaacork.ie/clubprofile/11673",
@@ -10726,7 +10907,8 @@
       "aliases": [
         "Cill na Martra",
         "Cill na Martra Cork",
-        "Cill na Martra Cork GAA"
+        "Cill na Martra Cork GAA",
+        "Kilnamartyra"
       ],
       "sourceUrl": "https://sportlomo-userupload.s3.amazonaws.com/clubLogos/2195/Untitled%20design.jpg",
       "sourcePage": "https://gaacork.ie/clubprofile/2195",
@@ -10915,7 +11097,8 @@
       "aliases": [
         "Cloyne",
         "Cloyne Cork",
-        "Cloyne Cork GAA"
+        "Cloyne Cork GAA",
+        "Cloyne HC"
       ],
       "sourceUrl": "https://sportlomo-userupload.s3.amazonaws.com/clubLogos/2022/cloyne.gif",
       "sourcePage": "https://gaacork.ie/clubprofile/2022",
@@ -11009,7 +11192,8 @@
       "aliases": [
         "Courcey Rovers",
         "Courcey Rovers Cork",
-        "Courcey Rovers Cork GAA"
+        "Courcey Rovers Cork GAA",
+        "Courcey Rovers HC"
       ],
       "sourceUrl": "https://sportlomo-userupload.s3.amazonaws.com/clubLogos/2157/courceyrovers.gif",
       "sourcePage": "https://gaacork.ie/clubprofile/2157",
@@ -11562,6 +11746,41 @@
       "postSha256": "15852467fd95c8427251a97772683087adc9fb4e4a4935adc2791d0041e29d5a"
     },
     {
+      "id": "club:cork-gaa-erins-own-hc-cork",
+      "kind": "club",
+      "county": "cork",
+      "code": "gaa",
+      "sourceId": "gaa-clubinfo",
+      "name": "Erins Own HC Cork",
+      "aliases": [
+        "Erins Own HC Cork",
+        "Erins Own HC Cork Cork",
+        "Erins Own HC Cork Cork GAA",
+        "Cork",
+        "Erin's Own",
+        "Erin's Own Ballynoe"
+      ],
+      "sourceUrl": "https://www.clubinfo.ie/crests/clubs_large/287.jpg",
+      "sourcePage": "https://www.clubinfo.ie/county/cork/",
+      "sourceLabel": "Clubinfo.ie Cork club crest directory",
+      "sourceFormat": "jpeg",
+      "sourceWidth": 110,
+      "sourceHeight": 110,
+      "sourceBytes": 3393,
+      "licence": "GAA club crest, used to identify the club (see source page)",
+      "retrievedAt": "2026-11-30T16:25:23.931Z",
+      "file": "/crests/clubs/cork-gaa-erins-own-hc-cork.png",
+      "bytes": 17649,
+      "width": 114,
+      "height": 114,
+      "sha256": "21688c3a9813cd3b583bb1b1272e7b0bf53022a581c6d58728e2eb486508caab",
+      "postFile": "/crests/clubs/cork-gaa-erins-own-hc-cork-post.png",
+      "postBytes": 17443,
+      "postWidth": 112,
+      "postHeight": 112,
+      "postSha256": "ee345b2cbe58913baa630450fdf10aa80061f5bb650c3accb541250a6844b9e1"
+    },
+    {
       "id": "club:cork-gaa-fermoy",
       "kind": "club",
       "county": "cork",
@@ -11570,7 +11789,8 @@
       "aliases": [
         "Fermoy",
         "Fermoy Cork",
-        "Fermoy Cork GAA"
+        "Fermoy Cork GAA",
+        "Fermoy HC"
       ],
       "sourceUrl": "https://sportlomo-userupload.s3.amazonaws.com/clubLogos/2014/fermoy.gif",
       "sourcePage": "https://gaacork.ie/clubprofile/2014",
@@ -11818,7 +12038,8 @@
       "aliases": [
         "Glen Rovers",
         "Glen Rovers Cork",
-        "Glen Rovers Cork GAA"
+        "Glen Rovers Cork GAA",
+        "Glen Rovers HC"
       ],
       "sourceUrl": "https://sportlomo-userupload.s3.amazonaws.com/clubLogos/2023/glen-rovers.gif",
       "sourcePage": "https://gaacork.ie/clubprofile/2023",
@@ -12161,7 +12382,8 @@
       "aliases": [
         "Inniscarra",
         "Inniscarra Cork",
-        "Inniscarra Cork GAA"
+        "Inniscarra Cork GAA",
+        "Inniscarra HC"
       ],
       "sourceUrl": "https://sportlomo-userupload.s3.amazonaws.com/clubLogos/2040/iniscarra.png",
       "sourcePage": "https://gaacork.ie/clubprofile/2040",
@@ -12223,7 +12445,8 @@
       "aliases": [
         "Kanturk",
         "Kanturk Cork",
-        "Kanturk Cork GAA"
+        "Kanturk Cork GAA",
+        "Kanturk HC"
       ],
       "sourceUrl": "https://sportlomo-userupload.s3.amazonaws.com/clubLogos/2041/res_Kanturk%20New.jpg",
       "sourcePage": "https://gaacork.ie/clubprofile/2041",
@@ -12409,7 +12632,8 @@
       "aliases": [
         "Killeagh",
         "Killeagh Cork",
-        "Killeagh Cork GAA"
+        "Killeagh Cork GAA",
+        "Killeagh HC"
       ],
       "sourceUrl": "https://sportlomo-userupload.s3.amazonaws.com/clubLogos/2024/Killeagh%20crest.jpg",
       "sourcePage": "https://gaacork.ie/clubprofile/2024",
@@ -12564,7 +12788,8 @@
       "aliases": [
         "Kilworth",
         "Kilworth Cork",
-        "Kilworth Cork GAA"
+        "Kilworth Cork GAA",
+        "Kilworth HC"
       ],
       "sourceUrl": "https://sportlomo-userupload.s3.amazonaws.com/clubLogos/2773/Kilworth.jpg",
       "sourcePage": "https://gaacork.ie/clubprofile/2773",
@@ -12905,7 +13130,8 @@
       "aliases": [
         "Mallow",
         "Mallow Cork",
-        "Mallow Cork GAA"
+        "Mallow Cork GAA",
+        "Mallow HC"
       ],
       "sourceUrl": "https://sportlomo-userupload.s3.amazonaws.com/clubLogos/1989/mallow.gif",
       "sourcePage": "https://gaacork.ie/clubprofile/1989",
@@ -12998,7 +13224,8 @@
       "aliases": [
         "Midleton",
         "Midleton Cork",
-        "Midleton Cork GAA"
+        "Midleton Cork GAA",
+        "Midleton HC"
       ],
       "sourceUrl": "https://sportlomo-userupload.s3.amazonaws.com/clubLogos/2025/midleton.gif",
       "sourcePage": "https://gaacork.ie/clubprofile/2025",
@@ -13185,7 +13412,8 @@
       "aliases": [
         "Na Piarsaigh",
         "Na Piarsaigh Cork",
-        "Na Piarsaigh Cork GAA"
+        "Na Piarsaigh Cork GAA",
+        "Na Piarsaigh HC Cork"
       ],
       "sourceUrl": "https://sportlomo-userupload.s3.amazonaws.com/clubLogos/1991/napiarsaighs[1].gif",
       "sourcePage": "https://gaacork.ie/clubprofile/1991",
@@ -13342,7 +13570,8 @@
       "aliases": [
         "Newtownshandrum",
         "Newtownshandrum Cork",
-        "Newtownshandrum Cork GAA"
+        "Newtownshandrum Cork GAA",
+        "Newtownshandrum HC"
       ],
       "sourceUrl": "https://sportlomo-userupload.s3.amazonaws.com/clubLogos/2026/baile%20nua%20sheandroma.png",
       "sourcePage": "https://gaacork.ie/clubprofile/2026",
@@ -13654,7 +13883,8 @@
       "aliases": [
         "Sarsfields",
         "Sarsfields Cork",
-        "Sarsfields Cork GAA"
+        "Sarsfields Cork GAA",
+        "Sarsfields HC Cork"
       ],
       "sourceUrl": "https://sportlomo-userupload.s3.amazonaws.com/clubLogos/2045/Sarsfields%20-%20Senior%20Hurling.png",
       "sourcePage": "https://gaacork.ie/clubprofile/2045",
@@ -14185,7 +14415,8 @@
       "aliases": [
         "St Vincents",
         "St Vincents Cork",
-        "St Vincents Cork GAA"
+        "St Vincents Cork GAA",
+        "St Vincent's HC Cork"
       ],
       "sourceUrl": "https://sportlomo-userupload.s3.amazonaws.com/clubLogos/2005/St.%20Vincents.jpg",
       "sourcePage": "https://gaacork.ie/clubprofile/2005",
@@ -14247,7 +14478,8 @@
       "aliases": [
         "Tracton",
         "Tracton Cork",
-        "Tracton Cork GAA"
+        "Tracton Cork GAA",
+        "Tracton HC"
       ],
       "sourceUrl": "https://sportlomo-userupload.s3.amazonaws.com/clubLogos/2044/Tracton.jpg",
       "sourcePage": "https://gaacork.ie/clubprofile/2044",
@@ -14436,7 +14668,8 @@
       "aliases": [
         "Watergrasshill",
         "Watergrasshill Cork",
-        "Watergrasshill Cork GAA"
+        "Watergrasshill Cork GAA",
+        "Watergrasshill HC"
       ],
       "sourceUrl": "https://sportlomo-userupload.s3.amazonaws.com/clubLogos/2046/watergrassshill.gif",
       "sourcePage": "https://gaacork.ie/clubprofile/2046",
@@ -14529,7 +14762,8 @@
       "aliases": [
         "Youghal",
         "Youghal Cork",
-        "Youghal Cork GAA"
+        "Youghal Cork GAA",
+        "Youghal HC"
       ],
       "sourceUrl": "https://sportlomo-userupload.s3.amazonaws.com/clubLogos/1997/Youghal.jpg",
       "sourcePage": "https://gaacork.ie/clubprofile/1997",
@@ -14643,7 +14877,8 @@
         "Ballinderry Shamrocks",
         "Ballinderry Shamrocks GFC Derry",
         "Ballinderry Shamrocks GFC Derry GAA",
-        "Derry"
+        "Derry",
+        "Ballinderry"
       ],
       "sourceUrl": "https://www.clubinfo.ie/crests/clubs_large/56.jpg",
       "sourcePage": "https://www.clubinfo.ie/county/derry/",
@@ -14676,7 +14911,8 @@
         "Banagher St Marys",
         "Banagher St Marys GFC Derry",
         "Banagher St Marys GFC Derry GAA",
-        "Derry"
+        "Derry",
+        "Banagher"
       ],
       "sourceUrl": "https://www.clubinfo.ie/crests/clubs_large/88.jpg",
       "sourcePage": "https://www.clubinfo.ie/county/derry/",
@@ -14709,7 +14945,8 @@
         "Bellaghy Wolfe Tones",
         "Bellaghy Wolfe Tones GFC Derry",
         "Bellaghy Wolfe Tones GFC Derry GAA",
-        "Derry"
+        "Derry",
+        "Bellaghy"
       ],
       "sourceUrl": "https://www.clubinfo.ie/crests/clubs_large/93.jpg",
       "sourcePage": "https://www.clubinfo.ie/county/derry/",
@@ -14742,7 +14979,8 @@
         "Claudy John Mitchel's",
         "Claudy John Mitchel's GFC Derry",
         "Claudy John Mitchel's GFC Derry GAA",
-        "Derry"
+        "Derry",
+        "Claudy"
       ],
       "sourceUrl": "https://www.clubinfo.ie/crests/clubs_large/923.jpg",
       "sourcePage": "https://www.clubinfo.ie/county/derry/",
@@ -14841,7 +15079,8 @@
         "Erins Own Lavey",
         "Erins Own Lavey GFC Derry",
         "Erins Own Lavey GFC Derry GAA",
-        "Derry"
+        "Derry",
+        "Lavey"
       ],
       "sourceUrl": "https://www.clubinfo.ie/crests/clubs_large/399.jpg",
       "sourcePage": "https://www.clubinfo.ie/county/derry/",
@@ -14874,7 +15113,8 @@
         "Foreglen O'Briens",
         "Foreglen O'Briens GFC Derry",
         "Foreglen O'Briens GFC Derry GAA",
-        "Derry"
+        "Derry",
+        "Foreglen"
       ],
       "sourceUrl": "https://www.clubinfo.ie/crests/clubs_large/299.jpg",
       "sourcePage": "https://www.clubinfo.ie/county/derry/",
@@ -14907,7 +15147,8 @@
         "Glen Watty Grahams",
         "Glen Watty Grahams GFC Derry",
         "Glen Watty Grahams GFC Derry GAA",
-        "Derry"
+        "Derry",
+        "Glen"
       ],
       "sourceUrl": "https://www.clubinfo.ie/crests/clubs_large/315.jpg",
       "sourcePage": "https://www.clubinfo.ie/county/derry/",
@@ -14963,6 +15204,40 @@
       "postSha256": "c18c26aae3dc16211cea284bc974bbf4c186a0f3a8c0a0c28737499548039f52"
     },
     {
+      "id": "club:derry-gaa-kevin-lynch-s-hc",
+      "kind": "club",
+      "county": "derry",
+      "code": "gaa",
+      "sourceId": "gaa",
+      "name": "Kevin Lynch's HC",
+      "aliases": [
+        "Kevin Lynch's HC",
+        "Kevin Lynch's",
+        "Kevin Lynch's HC Derry",
+        "Kevin Lynch's HC Derry GAA",
+        "Derry"
+      ],
+      "sourceUrl": "https://www.clubinfo.ie/crests/clubs_large/794.jpg",
+      "sourcePage": "https://www.clubinfo.ie/county/derry/",
+      "sourceLabel": "Clubinfo.ie Derry club crest directory",
+      "sourceFormat": "jpeg",
+      "sourceWidth": 85,
+      "sourceHeight": 110,
+      "sourceBytes": 7302,
+      "licence": "GAA club crest, used to identify the club (see source page)",
+      "retrievedAt": "2026-11-30T16:25:05.054Z",
+      "file": "/crests/clubs/derry-gaa-kevin-lynch-s-hc.png",
+      "bytes": 21183,
+      "width": 89,
+      "height": 114,
+      "sha256": "f5e187dbb72f9efa5eace9d2b6b881e757b06f7ad461652d585920e525f2aafe",
+      "postFile": "/crests/clubs/derry-gaa-kevin-lynch-s-hc-post.png",
+      "postBytes": 21237,
+      "postWidth": 112,
+      "postHeight": 112,
+      "postSha256": "284f750e8447b51188f14bdae23a3ef39542d153360cffc283fdcde37522fe56"
+    },
+    {
       "id": "club:derry-gaa-kilrea-pearses-gfc",
       "kind": "club",
       "county": "derry",
@@ -14973,7 +15248,8 @@
         "Kilrea Pearses",
         "Kilrea Pearses GFC Derry",
         "Kilrea Pearses GFC Derry GAA",
-        "Derry"
+        "Derry",
+        "Kilrea"
       ],
       "sourceUrl": "https://www.clubinfo.ie/crests/clubs_large/379.jpg",
       "sourcePage": "https://www.clubinfo.ie/county/derry/",
@@ -15039,7 +15315,8 @@
         "Magherafelt O'Donovan Rossa",
         "Magherafelt O'Donovan Rossa GFC Derry",
         "Magherafelt O'Donovan Rossa GFC Derry GAA",
-        "Derry"
+        "Derry",
+        "Magherafelt"
       ],
       "sourceUrl": "https://www.clubinfo.ie/crests/clubs_large/420.jpg",
       "sourcePage": "https://www.clubinfo.ie/county/derry/",
@@ -15072,7 +15349,8 @@
         "Newbridge Sean O' Laoghaire",
         "Newbridge Sean O' Laoghaire GFC Derry",
         "Newbridge Sean O' Laoghaire GFC Derry GAA",
-        "Derry"
+        "Derry",
+        "Newbridge"
       ],
       "sourceUrl": "https://www.clubinfo.ie/crests/clubs_large/478.jpg",
       "sourcePage": "https://www.clubinfo.ie/county/derry/",
@@ -15105,7 +15383,8 @@
         "Slaughtneil Emmets",
         "Slaughtneil Emmets GFC Derry",
         "Slaughtneil Emmets GFC Derry GAA",
-        "Derry"
+        "Derry",
+        "Slaughtneil"
       ],
       "sourceUrl": "https://www.clubinfo.ie/crests/clubs_large/566.jpg",
       "sourcePage": "https://www.clubinfo.ie/county/derry/",
@@ -15138,7 +15417,8 @@
         "St Colm's Ballinascreen",
         "St Colm's Ballinascreen GFC Derry",
         "St Colm's Ballinascreen GFC Derry GAA",
-        "Derry"
+        "Derry",
+        "Ballinascreen"
       ],
       "sourceUrl": "https://www.clubinfo.ie/crests/clubs_large/53.jpg",
       "sourcePage": "https://www.clubinfo.ie/county/derry/",
@@ -15171,7 +15451,8 @@
         "St Oliver Plunkett's Greenlough",
         "St Oliver Plunkett's Greenlough GFC Derry",
         "St Oliver Plunkett's Greenlough GFC Derry GAA",
-        "Derry"
+        "Derry",
+        "Greenlough"
       ],
       "sourceUrl": "https://www.clubinfo.ie/crests/clubs_large/924.jpg",
       "sourcePage": "https://www.clubinfo.ie/county/derry/",
@@ -15204,7 +15485,8 @@
         "Swatragh Davitts",
         "Swatragh Davitts GFC Derry",
         "Swatragh Davitts GFC Derry GAA",
-        "Derry"
+        "Derry",
+        "Swatragh"
       ],
       "sourceUrl": "https://www.clubinfo.ie/crests/clubs_large/657.jpg",
       "sourcePage": "https://www.clubinfo.ie/county/derry/",
@@ -15300,7 +15582,8 @@
       "aliases": [
         "Beart",
         "Beart Donegal",
-        "Beart Donegal GAA"
+        "Beart Donegal GAA",
+        "Burt"
       ],
       "sourceUrl": "https://donegalgaa.b-cdn.net/wp-content/uploads/2024/03/Burt-Background.jpg",
       "sourcePage": "https://donegalgaa.ie/clubs/beart/",
@@ -16297,7 +16580,8 @@
         "Setanta Iomána",
         "Setanta Iomána Donegal",
         "Setanta Iomána Donegal GAA",
-        "Setanta Hurling Club"
+        "Setanta Hurling Club",
+        "Setanta"
       ],
       "sourceUrl": "https://donegalgaa.b-cdn.net/wp-content/uploads/2024/03/Setanta.jpeg",
       "sourcePage": "https://donegalgaa.ie/clubs/setanta-hurling-club/",
@@ -16745,7 +17029,8 @@
       "aliases": [
         "Ballycran",
         "Ballycran Down",
-        "Ballycran Down GAA"
+        "Ballycran Down GAA",
+        "St Joseph Ballycran HC"
       ],
       "sourceUrl": "https://www.downgaa.net/wp-content/uploads/2025/05/Ballycran.jpg",
       "sourcePage": "https://www.downgaa.net/clubs/ballycran/",
@@ -16776,7 +17061,8 @@
       "aliases": [
         "Ballygalget",
         "Ballygalget Down",
-        "Ballygalget Down GAA"
+        "Ballygalget Down GAA",
+        "Ballygalget HC"
       ],
       "sourceUrl": "https://www.downgaa.net/wp-content/uploads/2025/05/Ballygalget.jpg",
       "sourcePage": "https://www.downgaa.net/clubs/ballygalget/",
@@ -17656,7 +17942,8 @@
       "aliases": [
         "Newry Mitchels",
         "Newry Mitchels Down",
-        "Newry Mitchels Down GAA"
+        "Newry Mitchels Down GAA",
+        "John Mitchel"
       ],
       "sourceUrl": "https://www.downgaa.net/wp-content/uploads/2025/05/Mitchels.jpg",
       "sourcePage": "https://www.downgaa.net/clubs/newry-mitchels/",
@@ -17718,7 +18005,8 @@
       "aliases": [
         "Portaferry",
         "Portaferry Down",
-        "Portaferry Down GAA"
+        "Portaferry Down GAA",
+        "St Patrick's Portaferry HC"
       ],
       "sourceUrl": "https://www.downgaa.net/wp-content/uploads/2025/05/Portaferry_GAC.jpg",
       "sourcePage": "https://www.downgaa.net/clubs/portaferry/",
@@ -17844,7 +18132,8 @@
       "aliases": [
         "St John Bosco",
         "St John Bosco Down",
-        "St John Bosco Down GAA"
+        "St John Bosco Down GAA",
+        "Newry Bosco"
       ],
       "sourceUrl": "https://www.downgaa.net/wp-content/uploads/2025/05/Stjohnbosco.jpg",
       "sourcePage": "https://www.downgaa.net/clubs/st-john-bosco/",
@@ -18034,7 +18323,8 @@
         "Warrenpoint Pheadair Naofa",
         "Warrenpoint Pheadair Naofa GFC Down",
         "Warrenpoint Pheadair Naofa GFC Down GAA",
-        "Down"
+        "Down",
+        "Warrenpoint"
       ],
       "sourceUrl": "https://www.clubinfo.ie/crests/clubs_large/694.jpg",
       "sourcePage": "https://www.clubinfo.ie/county/down/",
@@ -18067,7 +18357,8 @@
         "Ballinteer St. Johns Dublin",
         "Ballinteer St. Johns Dublin GAA",
         "Ballinteer St Johns",
-        "Ballinteer St Johns GFC"
+        "Ballinteer St Johns GFC",
+        "Ballinteer Saint Johns Dublin 16"
       ],
       "sourceUrl": "https://d1cnc2w242mbew.cloudfront.net/f/311724/300x300/8332645a14/ballinteer-st-johns-crest.png",
       "sourcePage": "https://www.dublingaa.ie/clubs/ballinteer-st-johns",
@@ -18542,7 +18833,9 @@
         "Craobh Chiaráin",
         "Craobh Chiaráin Dublin",
         "Craobh Chiaráin Dublin GAA",
-        "Craobh Chiarain"
+        "Craobh Chiarain",
+        "Craobh Ciaran",
+        "Craobh Ciaran HC"
       ],
       "sourceUrl": "https://d1cnc2w242mbew.cloudfront.net/f/311724/300x300/e2ed855d55/1611059550-craobh-ciarain.png",
       "sourcePage": "https://www.dublingaa.ie/clubs/craobh-chiarain",
@@ -18605,7 +18898,8 @@
       "aliases": [
         "Crumlin",
         "Crumlin Dublin",
-        "Crumlin Dublin GAA"
+        "Crumlin Dublin GAA",
+        "Crumlin HC"
       ],
       "sourceUrl": "https://d1cnc2w242mbew.cloudfront.net/f/311724/300x300/e952cfc999/crumlin.png",
       "sourcePage": "https://www.dublingaa.ie/clubs/crumlin",
@@ -18732,7 +19026,9 @@
         "Erins Isle",
         "Erins Isle GFC Dublin",
         "Erins Isle GFC Dublin GAA",
-        "Dublin"
+        "Dublin",
+        "Na Fianna GFC Dublin",
+        "St Brigids GFC Dublin"
       ],
       "sourceUrl": "https://www.clubinfo.ie/crests/clubs_large/285.jpg",
       "sourcePage": "https://www.clubinfo.ie/county/dublin/",
@@ -18763,7 +19059,8 @@
       "aliases": [
         "Faughs",
         "Faughs Dublin",
-        "Faughs Dublin GAA"
+        "Faughs Dublin GAA",
+        "Faughs HC"
       ],
       "sourceUrl": "https://d1cnc2w242mbew.cloudfront.net/f/311724/300x300/21ebcc3026/1611059672-faughs.png",
       "sourcePage": "https://www.dublingaa.ie/clubs/faughs",
@@ -19460,7 +19757,8 @@
         "O'Dwyers",
         "O'Dwyers Dublin",
         "O'Dwyers Dublin GAA",
-        "O Dwyers"
+        "O Dwyers",
+        "O'Dywers Balbriggan N. Co Dublin"
       ],
       "sourceUrl": "https://d1cnc2w242mbew.cloudfront.net/f/311724/300x300/7b57e112db/o-dwyers.png",
       "sourcePage": "https://www.dublingaa.ie/clubs/o-dwyers",
@@ -19807,7 +20105,8 @@
       "aliases": [
         "Setanta",
         "Setanta Dublin",
-        "Setanta Dublin GAA"
+        "Setanta Dublin GAA",
+        "Setanta HC"
       ],
       "sourceUrl": "https://d1cnc2w242mbew.cloudfront.net/f/311724/300x300/485e21c5d5/setanta.png",
       "sourcePage": "https://www.dublingaa.ie/clubs/setanta",
@@ -20160,7 +20459,8 @@
         "St. Joseph's O'Connell Boys",
         "St. Joseph's O'Connell Boys Dublin",
         "St. Joseph's O'Connell Boys Dublin GAA",
-        "St Joseph S O Connell Boys"
+        "St Joseph S O Connell Boys",
+        "St Joseph's/OCB Sherrif St-North Wall Dublin 1"
       ],
       "sourceUrl": "https://d1cnc2w242mbew.cloudfront.net/f/311724/300x300/2329a50e58/st-joseph-o-connell-boys.png",
       "sourcePage": "https://www.dublingaa.ie/clubs/st-joseph-s-o-connell-boys",
@@ -26745,7 +27045,8 @@
       "aliases": [
         "Abbeydorney",
         "Abbeydorney Kerry",
-        "Abbeydorney Kerry GAA"
+        "Abbeydorney Kerry GAA",
+        "Abbeydorney HC"
       ],
       "sourceUrl": "https://kerrygaa.b-cdn.net/wp-content/uploads/2024/05/abbeydorney.png",
       "sourcePage": "https://www.kerrygaa.ie/clubs/abbeydorney/",
@@ -26964,7 +27265,8 @@
       "aliases": [
         "Ballyduff",
         "Ballyduff Kerry",
-        "Ballyduff Kerry GAA"
+        "Ballyduff Kerry GAA",
+        "Ballyduff HC"
       ],
       "sourceUrl": "https://kerrygaa.b-cdn.net/wp-content/uploads/2020/09/ballyduff.jpg",
       "sourcePage": "https://www.kerrygaa.ie/clubs/ballyduff/",
@@ -26995,7 +27297,8 @@
       "aliases": [
         "Ballyheigue",
         "Ballyheigue Kerry",
-        "Ballyheigue Kerry GAA"
+        "Ballyheigue Kerry GAA",
+        "Ballyheigue HC"
       ],
       "sourceUrl": "https://kerrygaa.b-cdn.net/wp-content/uploads/2020/09/Ballyheigue.jpg",
       "sourcePage": "https://www.kerrygaa.ie/clubs/ballyheigue/",
@@ -27243,7 +27546,8 @@
       "aliases": [
         "Causeway",
         "Causeway Kerry",
-        "Causeway Kerry GAA"
+        "Causeway Kerry GAA",
+        "Causeway HC"
       ],
       "sourceUrl": "https://kerrygaa.b-cdn.net/wp-content/uploads/2020/09/antochar.gif",
       "sourcePage": "https://www.kerrygaa.ie/clubs/causeway/",
@@ -27398,7 +27702,8 @@
       "aliases": [
         "Crotta O Neills",
         "Crotta O Neills Kerry",
-        "Crotta O Neills Kerry GAA"
+        "Crotta O Neills Kerry GAA",
+        "Crotta O`Neill's HC"
       ],
       "sourceUrl": "https://kerrygaa.b-cdn.net/wp-content/uploads/2020/09/crotta.jpg",
       "sourcePage": "https://www.kerrygaa.ie/clubs/crotta-o-neills/",
@@ -27623,7 +27928,8 @@
         "Kerry",
         "Mid Kerry GFC",
         "South Kerry GFC",
-        "West Kerry GFC"
+        "West Kerry GFC",
+        "East Kerry GFC"
       ],
       "sourceUrl": "https://www.clubinfo.ie/crests/clubs_large/293.jpg",
       "sourcePage": "https://www.clubinfo.ie/county/kerry/",
@@ -28126,7 +28432,8 @@
       "aliases": [
         "Kilmoyley",
         "Kilmoyley Kerry",
-        "Kilmoyley Kerry GAA"
+        "Kilmoyley Kerry GAA",
+        "Kilmoyley HC"
       ],
       "sourceUrl": "https://kerrygaa.b-cdn.net/wp-content/uploads/2020/09/kilmoyley.jpg",
       "sourcePage": "https://www.kerrygaa.ie/clubs/kilmoyley/",
@@ -28345,7 +28652,8 @@
       "aliases": [
         "Lixnaw",
         "Lixnaw Kerry",
-        "Lixnaw Kerry GAA"
+        "Lixnaw Kerry GAA",
+        "Lixnaw HC"
       ],
       "sourceUrl": "https://kerrygaa.b-cdn.net/wp-content/uploads/2020/09/lixnaw.jpg",
       "sourcePage": "https://www.kerrygaa.ie/clubs/lixnaw/",
@@ -28822,7 +29130,8 @@
       "aliases": [
         "St Pats Blennerville",
         "St Pats Blennerville Kerry",
-        "St Pats Blennerville Kerry GAA"
+        "St Pats Blennerville Kerry GAA",
+        "St. Patrick's Blennerville"
       ],
       "sourceUrl": "https://kerrygaa.b-cdn.net/wp-content/uploads/2020/09/st_pats_blennerville.jpg",
       "sourcePage": "https://www.kerrygaa.ie/clubs/st-pats-blennerville/",
@@ -28855,7 +29164,8 @@
         "St Pat’s East Kerry Kerry",
         "St Pat’s East Kerry Kerry GAA",
         "St Pats East Kerry",
-        "East Kerry GFC"
+        "East Kerry GFC",
+        "St Patrick's"
       ],
       "sourceUrl": "https://kerrygaa.b-cdn.net/wp-content/uploads/2020/09/st_pats_east.jpg",
       "sourcePage": "https://www.kerrygaa.ie/clubs/st-pats-east-kerry/",
@@ -29131,7 +29441,8 @@
       "aliases": [
         "Ardclough",
         "Ardclough Kildare",
-        "Ardclough Kildare Camogie"
+        "Ardclough Kildare Camogie",
+        "Ardclough HC"
       ],
       "sourceUrl": "https://kildarecamogie.ie/wp-content/uploads/2024/11/Ardclough_GAA_crest-1.jpg",
       "sourcePage": "https://kildarecamogie.ie/clubs/ardclough/",
@@ -29319,7 +29630,8 @@
       "aliases": [
         "Coill Dubh",
         "Coill Dubh Kildare",
-        "Coill Dubh Kildare Camogie"
+        "Coill Dubh Kildare Camogie",
+        "Coill Dubh HC"
       ],
       "sourceUrl": "https://kildarecamogie.ie/wp-content/uploads/2024/11/Coill-Dubh.jpg",
       "sourcePage": "https://kildarecamogie.ie/clubs/coill-dubh/",
@@ -29383,7 +29695,8 @@
         "Éire Óg Corra Choill",
         "Éire Óg Corra Choill Kildare",
         "Éire Óg Corra Choill Kildare Camogie",
-        "Eire Og Corrachoill"
+        "Eire Og Corrachoill",
+        "Eire Og/Corrachoill HC"
       ],
       "sourceUrl": "https://kildarecamogie.ie/wp-content/uploads/2024/11/EOCC-Logo.png",
       "sourcePage": "https://kildarecamogie.ie/clubs/eire-og-corrachoill/",
@@ -30765,7 +31078,8 @@
       "aliases": [
         "Kildangan",
         "Kildangan Kildare",
-        "Kildangan Kildare GAA"
+        "Kildangan Kildare GAA",
+        "Cill Daingin"
       ],
       "sourceUrl": "https://kildaregaa.ie/wp-content/uploads/2016/11/CLG-Chill-Daingin.png",
       "sourcePage": "https://kildaregaa.ie/clubs/kildangan/",
@@ -34316,7 +34630,8 @@
       "aliases": [
         "Fenians",
         "Fenians Kilkenny",
-        "Fenians Kilkenny GAA"
+        "Fenians Kilkenny GAA",
+        "Fenians Johnstown"
       ],
       "sourceUrl": "https://kilkennygaa.ie/wp-content/uploads/2021/03/Fenians-e1619384248829.jpg",
       "sourcePage": "https://kilkennygaa.ie/clubs/fenians/",
@@ -35551,7 +35866,8 @@
       "aliases": [
         "Ballinakill",
         "Ballinakill Laois",
-        "Ballinakill Laois GAA"
+        "Ballinakill Laois GAA",
+        "Ballinakill HC"
       ],
       "sourceUrl": "https://laoisgaa.b-cdn.net/wp-content/uploads/2019/11/ballinakill.png",
       "sourcePage": "https://laoisgaa.ie/clubs/ballinakill/",
@@ -35741,7 +36057,8 @@
         "Borris-in-Ossory",
         "Borris-in-Ossory Laois",
         "Borris-in-Ossory Laois GAA",
-        "Borris In Ossory 2"
+        "Borris In Ossory 2",
+        "Borris in Ossory Kilcotton HC"
       ],
       "sourceUrl": "https://laoisgaa.b-cdn.net/wp-content/uploads/2019/11/images.jpg",
       "sourcePage": "https://laoisgaa.ie/clubs/borris-in-ossory-2/",
@@ -35805,7 +36122,8 @@
         "Camross",
         "Camross Laois",
         "Camross Laois GAA",
-        "Camross 2"
+        "Camross 2",
+        "Camross HC"
       ],
       "sourceUrl": "https://laoisgaa.b-cdn.net/wp-content/uploads/2019/11/images.png",
       "sourcePage": "https://laoisgaa.ie/clubs/camross-2/",
@@ -35837,7 +36155,8 @@
         "Castletown",
         "Castletown Laois",
         "Castletown Laois GAA",
-        "Castletown 2"
+        "Castletown 2",
+        "Castletown HC"
       ],
       "sourceUrl": "https://laoisgaa.b-cdn.net/wp-content/uploads/2019/11/RyVwOut__400x400.jpg",
       "sourcePage": "https://laoisgaa.ie/clubs/castletown-2/",
@@ -35934,7 +36253,8 @@
         "Clough Ballacolla",
         "Clough Ballacolla Laois",
         "Clough Ballacolla Laois GAA",
-        "Clough Ballacolla 2"
+        "Clough Ballacolla 2",
+        "Clough-Ballacolla HC"
       ],
       "sourceUrl": "https://laoisgaa.b-cdn.net/wp-content/uploads/2019/11/download-4.png",
       "sourcePage": "https://laoisgaa.ie/clubs/clough-ballacolla-2/",
@@ -36020,6 +36340,40 @@
       "postSha256": "0105045c031e8944085f80ed4f9f12a04b5cdac89be4f85fa070c320c0a1767a"
     },
     {
+      "id": "club:laois-gaa-colt-st-fintan-s-hc",
+      "kind": "club",
+      "county": "laois",
+      "code": "gaa",
+      "sourceId": "gaa-clubinfo",
+      "name": "Colt St Fintan's HC",
+      "aliases": [
+        "Colt St Fintan's HC",
+        "Colt St Fintan's",
+        "Colt St Fintan's HC Laois",
+        "Colt St Fintan's HC Laois GAA",
+        "Laois"
+      ],
+      "sourceUrl": "https://www.clubinfo.ie/crests/clubs_large/191.jpg",
+      "sourcePage": "https://www.clubinfo.ie/county/laois/",
+      "sourceLabel": "Clubinfo.ie Laois club crest directory",
+      "sourceFormat": "jpeg",
+      "sourceWidth": 110,
+      "sourceHeight": 110,
+      "sourceBytes": 4465,
+      "licence": "GAA club crest, used to identify the club (see source page)",
+      "retrievedAt": "2026-11-30T16:25:24.225Z",
+      "file": "/crests/clubs/laois-gaa-colt-st-fintan-s-hc.png",
+      "bytes": 18685,
+      "width": 108,
+      "height": 118,
+      "sha256": "d0f856828873b819c5c14b1193d52db15f1f39443498bd7b68c00cca0837dd40",
+      "postFile": "/crests/clubs/laois-gaa-colt-st-fintan-s-hc-post.png",
+      "postBytes": 20648,
+      "postWidth": 112,
+      "postHeight": 112,
+      "postSha256": "f9ca2013c256582f5698ce15e99a2266899bc52f78b47988f954cf1047172f18"
+    },
+    {
       "id": "club:laois-gaa-courtwood-2",
       "kind": "club",
       "county": "laois",
@@ -36083,6 +36437,40 @@
       "postWidth": 112,
       "postHeight": 112,
       "postSha256": "0e9773dbd83ab27504762c90dd71cd173f23362b51c2aee05fd3499defa3ccd5"
+    },
+    {
+      "id": "club:laois-gaa-durrow-harps-hc",
+      "kind": "club",
+      "county": "laois",
+      "code": "gaa",
+      "sourceId": "gaa-clubinfo",
+      "name": "Durrow Harps HC",
+      "aliases": [
+        "Durrow Harps HC",
+        "Durrow Harps",
+        "Durrow Harps HC Laois",
+        "Durrow Harps HC Laois GAA",
+        "Laois"
+      ],
+      "sourceUrl": "https://www.clubinfo.ie/crests/clubs_large/664.jpg",
+      "sourcePage": "https://www.clubinfo.ie/county/laois/",
+      "sourceLabel": "Clubinfo.ie Laois club crest directory",
+      "sourceFormat": "jpeg",
+      "sourceWidth": 110,
+      "sourceHeight": 110,
+      "sourceBytes": 3711,
+      "licence": "GAA club crest, used to identify the club (see source page)",
+      "retrievedAt": "2026-11-30T16:25:24.531Z",
+      "file": "/crests/clubs/laois-gaa-durrow-harps-hc.png",
+      "bytes": 15028,
+      "width": 120,
+      "height": 114,
+      "sha256": "ea39e57c8fc6e7b9e3645e9bdca5f147e0509677309aeff44b8be77ccd5ad3df",
+      "postFile": "/crests/clubs/laois-gaa-durrow-harps-hc-post.png",
+      "postBytes": 18377,
+      "postWidth": 112,
+      "postHeight": 112,
+      "postSha256": "14df3b54a90aef345d0ac6f733751c67215c40d76d865109b80288f265e7cf5f"
     },
     {
       "id": "club:laois-gaa-emo-2",
@@ -36158,7 +36546,8 @@
       "aliases": [
         "Errill",
         "Errill Laois",
-        "Errill Laois GAA"
+        "Errill Laois GAA",
+        "Rathdowney Errill HC"
       ],
       "sourceUrl": "https://laoisgaa.b-cdn.net/wp-content/uploads/2019/11/thumbnail_Errill.jpg",
       "sourcePage": "https://laoisgaa.ie/clubs/errill/",
@@ -36609,7 +36998,8 @@
       "aliases": [
         "Rosenallis",
         "Rosenallis Laois",
-        "Rosenallis Laois GAA"
+        "Rosenallis Laois GAA",
+        "Rosenallis HC"
       ],
       "sourceUrl": "https://laoisgaa.b-cdn.net/wp-content/uploads/2019/11/rosenallis.png",
       "sourcePage": "https://laoisgaa.ie/clubs/rosenallis/",
@@ -36737,7 +37127,8 @@
         "St Fintan’s Mountrath",
         "St Fintan’s Mountrath Laois",
         "St Fintan’s Mountrath Laois GAA",
-        "St Fintans Mountrath 2"
+        "St Fintans Mountrath 2",
+        "St Fintans Mountrath HC"
       ],
       "sourceUrl": "https://laoisgaa.b-cdn.net/wp-content/uploads/2019/11/download-20.jpg",
       "sourcePage": "https://laoisgaa.ie/clubs/st-fintans-mountrath-2/",
@@ -36802,7 +37193,9 @@
         "St Lazerian’s Abbeyleix",
         "St Lazerian’s Abbeyleix Laois",
         "St Lazerian’s Abbeyleix Laois GAA",
-        "St Lazerians Abbeyleix 2"
+        "St Lazerians Abbeyleix 2",
+        "Abbeyleix",
+        "Abbeyleix St Lazerians HC"
       ],
       "sourceUrl": "https://laoisgaa.b-cdn.net/wp-content/uploads/2019/11/download.png",
       "sourcePage": "https://laoisgaa.ie/clubs/st-lazerians-abbeyleix-2/",
@@ -38880,6 +39273,74 @@
       "postSha256": "9a0a16346144efc6dc7a62316a96b9de1895a515c91d308b0c87054616ccf757"
     },
     {
+      "id": "club:limerick-gaa-ahane-hc",
+      "kind": "club",
+      "county": "limerick",
+      "code": "gaa",
+      "sourceId": "gaa",
+      "name": "Ahane HC",
+      "aliases": [
+        "Ahane HC",
+        "Ahane",
+        "Ahane HC Limerick",
+        "Ahane HC Limerick GAA",
+        "Limerick"
+      ],
+      "sourceUrl": "https://www.clubinfo.ie/crests/clubs_large/11.jpg",
+      "sourcePage": "https://www.clubinfo.ie/county/limerick/",
+      "sourceLabel": "Clubinfo.ie Limerick club crest directory",
+      "sourceFormat": "jpeg",
+      "sourceWidth": 110,
+      "sourceHeight": 112,
+      "sourceBytes": 6540,
+      "licence": "GAA club crest, used to identify the club (see source page)",
+      "retrievedAt": "2026-11-30T16:24:49.664Z",
+      "file": "/crests/clubs/limerick-gaa-ahane-hc.png",
+      "bytes": 15556,
+      "width": 87,
+      "height": 116,
+      "sha256": "a94148be2fe99402f15b865212f6350319433b451b8dff5569fd68a5322b1f91",
+      "postFile": "/crests/clubs/limerick-gaa-ahane-hc-post.png",
+      "postBytes": 18853,
+      "postWidth": 112,
+      "postHeight": 112,
+      "postSha256": "6b7f8db76e3f3085cd1441a90e100c0c56b792577fbc38a49668aae112777db7"
+    },
+    {
+      "id": "club:limerick-gaa-ballybrown-hc",
+      "kind": "club",
+      "county": "limerick",
+      "code": "gaa",
+      "sourceId": "gaa",
+      "name": "Ballybrown HC",
+      "aliases": [
+        "Ballybrown HC",
+        "Ballybrown",
+        "Ballybrown HC Limerick",
+        "Ballybrown HC Limerick GAA",
+        "Limerick"
+      ],
+      "sourceUrl": "https://www.clubinfo.ie/crests/clubs_large/67.jpg",
+      "sourcePage": "https://www.clubinfo.ie/county/limerick/",
+      "sourceLabel": "Clubinfo.ie Limerick club crest directory",
+      "sourceFormat": "jpeg",
+      "sourceWidth": 110,
+      "sourceHeight": 110,
+      "sourceBytes": 7381,
+      "licence": "GAA club crest, used to identify the club (see source page)",
+      "retrievedAt": "2026-11-30T16:24:49.838Z",
+      "file": "/crests/clubs/limerick-gaa-ballybrown-hc.png",
+      "bytes": 17419,
+      "width": 105,
+      "height": 113,
+      "sha256": "ac948d2a73a9ac5a32d2aec21537db687e2825cdedd7c5792168be956de6ad8b",
+      "postFile": "/crests/clubs/limerick-gaa-ballybrown-hc-post.png",
+      "postBytes": 19863,
+      "postWidth": 112,
+      "postHeight": 112,
+      "postSha256": "137347688bc4a2009397dbce35b3bb0462b777a73130ca6ef42ea2f571cfaf40"
+    },
+    {
       "id": "club:limerick-gaa-ballylanders-gfc",
       "kind": "club",
       "county": "limerick",
@@ -38946,6 +39407,211 @@
       "postSha256": "502266fb10f1e64fae0735f8581b47272df6149327ae1ec21b6afcc887345c68"
     },
     {
+      "id": "club:limerick-gaa-blackrock-limerick-hc",
+      "kind": "club",
+      "county": "limerick",
+      "code": "gaa",
+      "sourceId": "gaa",
+      "name": "Blackrock Limerick HC",
+      "aliases": [
+        "Blackrock Limerick HC",
+        "Blackrock Limerick",
+        "Blackrock Limerick HC Limerick",
+        "Blackrock Limerick HC Limerick GAA",
+        "Limerick",
+        "Blackrock"
+      ],
+      "sourceUrl": "https://www.clubinfo.ie/crests/clubs_large/814.jpg",
+      "sourcePage": "https://www.clubinfo.ie/county/limerick/",
+      "sourceLabel": "Clubinfo.ie Limerick club crest directory",
+      "sourceFormat": "jpeg",
+      "sourceWidth": 110,
+      "sourceHeight": 110,
+      "sourceBytes": 3751,
+      "licence": "GAA club crest, used to identify the club (see source page)",
+      "retrievedAt": "2026-11-30T16:24:50.143Z",
+      "file": "/crests/clubs/limerick-gaa-blackrock-limerick-hc.png",
+      "bytes": 22767,
+      "width": 114,
+      "height": 114,
+      "sha256": "13b9ef7e8a340a2e00ad6b030497f49d0e218d919d52d9b8c7fcf00347f5cd2b",
+      "postFile": "/crests/clubs/limerick-gaa-blackrock-limerick-hc-post.png",
+      "postBytes": 19584,
+      "postWidth": 112,
+      "postHeight": 112,
+      "postSha256": "932ccf5e952cd1ba8a4d39498e6cb8c2ff4931a679aaf24fecfbdacebcbf4cb2"
+    },
+    {
+      "id": "club:limerick-gaa-bruff-hc",
+      "kind": "club",
+      "county": "limerick",
+      "code": "gaa",
+      "sourceId": "gaa",
+      "name": "Bruff HC",
+      "aliases": [
+        "Bruff HC",
+        "Bruff",
+        "Bruff HC Limerick",
+        "Bruff HC Limerick GAA",
+        "Limerick"
+      ],
+      "sourceUrl": "https://www.clubinfo.ie/crests/clubs_large/113.jpg",
+      "sourcePage": "https://www.clubinfo.ie/county/limerick/",
+      "sourceLabel": "Clubinfo.ie Limerick club crest directory",
+      "sourceFormat": "jpeg",
+      "sourceWidth": 110,
+      "sourceHeight": 110,
+      "sourceBytes": 6730,
+      "licence": "GAA club crest, used to identify the club (see source page)",
+      "retrievedAt": "2026-11-30T16:24:50.441Z",
+      "file": "/crests/clubs/limerick-gaa-bruff-hc.png",
+      "bytes": 20273,
+      "width": 114,
+      "height": 113,
+      "sha256": "41b5c6abf7319b3c2596b5c47fe73427cd3a51a221cbaef14f7ec3da6220866a",
+      "postFile": "/crests/clubs/limerick-gaa-bruff-hc-post.png",
+      "postBytes": 19825,
+      "postWidth": 112,
+      "postHeight": 112,
+      "postSha256": "8b072d1aff39d0446da2c61ed204b1a017f0f84e5ffdeac8b92ed140ab50e7a1"
+    },
+    {
+      "id": "club:limerick-gaa-bruree-hc",
+      "kind": "club",
+      "county": "limerick",
+      "code": "gaa",
+      "sourceId": "gaa",
+      "name": "Bruree HC",
+      "aliases": [
+        "Bruree HC",
+        "Bruree",
+        "Bruree HC Limerick",
+        "Bruree HC Limerick GAA",
+        "Limerick"
+      ],
+      "sourceUrl": "https://www.clubinfo.ie/crests/clubs_large/817.jpg",
+      "sourcePage": "https://www.clubinfo.ie/county/limerick/",
+      "sourceLabel": "Clubinfo.ie Limerick club crest directory",
+      "sourceFormat": "jpeg",
+      "sourceWidth": 110,
+      "sourceHeight": 110,
+      "sourceBytes": 4907,
+      "licence": "GAA club crest, used to identify the club (see source page)",
+      "retrievedAt": "2026-11-30T16:24:50.735Z",
+      "file": "/crests/clubs/limerick-gaa-bruree-hc.png",
+      "bytes": 24116,
+      "width": 106,
+      "height": 114,
+      "sha256": "59830d7474f41ec8ee87904b48efa499f574d667027fcccd3efd67a7f9e25752",
+      "postFile": "/crests/clubs/limerick-gaa-bruree-hc-post.png",
+      "postBytes": 24818,
+      "postWidth": 112,
+      "postHeight": 112,
+      "postSha256": "bddf4dc158c26e0b3cef17ad1c6af43e00b3be72ee6ba2602ecda69e84ccd4e8"
+    },
+    {
+      "id": "club:limerick-gaa-cappamore-hc",
+      "kind": "club",
+      "county": "limerick",
+      "code": "gaa",
+      "sourceId": "gaa",
+      "name": "Cappamore HC",
+      "aliases": [
+        "Cappamore HC",
+        "Cappamore",
+        "Cappamore HC Limerick",
+        "Cappamore HC Limerick GAA",
+        "Limerick"
+      ],
+      "sourceUrl": "https://www.clubinfo.ie/crests/clubs_large/815.jpg",
+      "sourcePage": "https://www.clubinfo.ie/county/limerick/",
+      "sourceLabel": "Clubinfo.ie Limerick club crest directory",
+      "sourceFormat": "jpeg",
+      "sourceWidth": 110,
+      "sourceHeight": 110,
+      "sourceBytes": 9192,
+      "licence": "GAA club crest, used to identify the club (see source page)",
+      "retrievedAt": "2026-11-30T16:24:51.026Z",
+      "file": "/crests/clubs/limerick-gaa-cappamore-hc.png",
+      "bytes": 26070,
+      "width": 112,
+      "height": 114,
+      "sha256": "a6fddd2cc2ebe8d04bc4d19af546b8e066c6656c4c0ae4068118c54812c3783e",
+      "postFile": "/crests/clubs/limerick-gaa-cappamore-hc-post.png",
+      "postBytes": 24298,
+      "postWidth": 112,
+      "postHeight": 112,
+      "postSha256": "94c156c859b400a9cc529d17af114ee8b076a5588405aeee29bde7140ad7002b"
+    },
+    {
+      "id": "club:limerick-gaa-croom-hc",
+      "kind": "club",
+      "county": "limerick",
+      "code": "gaa",
+      "sourceId": "gaa",
+      "name": "Croom HC",
+      "aliases": [
+        "Croom HC",
+        "Croom",
+        "Croom HC Limerick",
+        "Croom HC Limerick GAA",
+        "Limerick"
+      ],
+      "sourceUrl": "https://www.clubinfo.ie/crests/clubs_large/210.jpg",
+      "sourcePage": "https://www.clubinfo.ie/county/limerick/",
+      "sourceLabel": "Clubinfo.ie Limerick club crest directory",
+      "sourceFormat": "jpeg",
+      "sourceWidth": 110,
+      "sourceHeight": 111,
+      "sourceBytes": 9858,
+      "licence": "GAA club crest, used to identify the club (see source page)",
+      "retrievedAt": "2026-11-30T16:24:51.344Z",
+      "file": "/crests/clubs/limerick-gaa-croom-hc.png",
+      "bytes": 20001,
+      "width": 102,
+      "height": 115,
+      "sha256": "1cfbd053b51b4b5bc6b07c1835c754aaf65960b8a3807e0798820dd07e69177d",
+      "postFile": "/crests/clubs/limerick-gaa-croom-hc-post.png",
+      "postBytes": 21829,
+      "postWidth": 112,
+      "postHeight": 112,
+      "postSha256": "8ce4af628c79b3d863b0d483fae21a1e8ec21b5d9d2f0b56f59aab36548fa524"
+    },
+    {
+      "id": "club:limerick-gaa-doon-hc",
+      "kind": "club",
+      "county": "limerick",
+      "code": "gaa",
+      "sourceId": "gaa",
+      "name": "Doon HC",
+      "aliases": [
+        "Doon HC",
+        "Doon",
+        "Doon HC Limerick",
+        "Doon HC Limerick GAA",
+        "Limerick"
+      ],
+      "sourceUrl": "https://www.clubinfo.ie/crests/clubs_large/237.jpg",
+      "sourcePage": "https://www.clubinfo.ie/county/limerick/",
+      "sourceLabel": "Clubinfo.ie Limerick club crest directory",
+      "sourceFormat": "jpeg",
+      "sourceWidth": 85,
+      "sourceHeight": 110,
+      "sourceBytes": 6947,
+      "licence": "GAA club crest, used to identify the club (see source page)",
+      "retrievedAt": "2026-11-30T16:24:51.640Z",
+      "file": "/crests/clubs/limerick-gaa-doon-hc.png",
+      "bytes": 20136,
+      "width": 91,
+      "height": 116,
+      "sha256": "5f3a970a66d9a0e4c64cd90aa0cf9ec4349e0d0e825c04e06f974224ecb38741",
+      "postFile": "/crests/clubs/limerick-gaa-doon-hc-post.png",
+      "postBytes": 20180,
+      "postWidth": 112,
+      "postHeight": 112,
+      "postSha256": "e9e905028b08b3f4712b9297d37d5908e85946c0abb6c3ff5c12b2712e16fc40"
+    },
+    {
       "id": "club:limerick-gaa-dromcollogher-broadford-gfc",
       "kind": "club",
       "county": "limerick",
@@ -38977,6 +39643,74 @@
       "postWidth": 112,
       "postHeight": 112,
       "postSha256": "f73c0bf4107bf06b9fde7fc61cc3642ec0ce9eb59d744319e3ba3e10e152bd51"
+    },
+    {
+      "id": "club:limerick-gaa-effin-hc",
+      "kind": "club",
+      "county": "limerick",
+      "code": "gaa",
+      "sourceId": "gaa",
+      "name": "Effin HC",
+      "aliases": [
+        "Effin HC",
+        "Effin",
+        "Effin HC Limerick",
+        "Effin HC Limerick GAA",
+        "Limerick"
+      ],
+      "sourceUrl": "https://www.clubinfo.ie/crests/clubs_large/270.jpg",
+      "sourcePage": "https://www.clubinfo.ie/county/limerick/",
+      "sourceLabel": "Clubinfo.ie Limerick club crest directory",
+      "sourceFormat": "jpeg",
+      "sourceWidth": 86,
+      "sourceHeight": 110,
+      "sourceBytes": 3586,
+      "licence": "GAA club crest, used to identify the club (see source page)",
+      "retrievedAt": "2026-11-30T16:24:51.939Z",
+      "file": "/crests/clubs/limerick-gaa-effin-hc.png",
+      "bytes": 21660,
+      "width": 94,
+      "height": 118,
+      "sha256": "3b29def997c243ff6ebc5b9555a5d4a4f272f23a5f8980f8bdc4f4f2f92dc32b",
+      "postFile": "/crests/clubs/limerick-gaa-effin-hc-post.png",
+      "postBytes": 21678,
+      "postWidth": 112,
+      "postHeight": 112,
+      "postSha256": "c0edf07321660782618ad1ac694b4cc462f6ac1fbf8ff2539af53c2c09d0897f"
+    },
+    {
+      "id": "club:limerick-gaa-feohanagh-castlemahon-hc",
+      "kind": "club",
+      "county": "limerick",
+      "code": "gaa",
+      "sourceId": "gaa",
+      "name": "Feohanagh Castlemahon HC",
+      "aliases": [
+        "Feohanagh Castlemahon HC",
+        "Feohanagh Castlemahon",
+        "Feohanagh Castlemahon HC Limerick",
+        "Feohanagh Castlemahon HC Limerick GAA",
+        "Limerick"
+      ],
+      "sourceUrl": "https://www.clubinfo.ie/crests/clubs_large/816.jpg",
+      "sourcePage": "https://www.clubinfo.ie/county/limerick/",
+      "sourceLabel": "Clubinfo.ie Limerick club crest directory",
+      "sourceFormat": "jpeg",
+      "sourceWidth": 110,
+      "sourceHeight": 110,
+      "sourceBytes": 4812,
+      "licence": "GAA club crest, used to identify the club (see source page)",
+      "retrievedAt": "2026-11-30T16:24:52.237Z",
+      "file": "/crests/clubs/limerick-gaa-feohanagh-castlemahon-hc.png",
+      "bytes": 24847,
+      "width": 116,
+      "height": 115,
+      "sha256": "9ab25f19e3296a51d6480b716264a454dbfe5c5da9e3e07d62d475b80d5975fd",
+      "postFile": "/crests/clubs/limerick-gaa-feohanagh-castlemahon-hc-post.png",
+      "postBytes": 23132,
+      "postWidth": 112,
+      "postHeight": 112,
+      "postSha256": "39e779d354e234f629d56931ceac477f6e63f19f741f2e7f8b29ed605e367768"
     },
     {
       "id": "club:limerick-gaa-fr-casey-s-abbeyfeale-gfc",
@@ -39012,6 +39746,175 @@
       "postSha256": "235c5e2b8da4668580a2413286c0ca708573c7c1fbfc046f99c3eaf9aaf61f5d"
     },
     {
+      "id": "club:limerick-gaa-garryspillane-hc",
+      "kind": "club",
+      "county": "limerick",
+      "code": "gaa",
+      "sourceId": "gaa",
+      "name": "Garryspillane HC",
+      "aliases": [
+        "Garryspillane HC",
+        "Garryspillane",
+        "Garryspillane HC Limerick",
+        "Garryspillane HC Limerick GAA",
+        "Limerick"
+      ],
+      "sourceUrl": "https://www.clubinfo.ie/crests/clubs_large/813.jpg",
+      "sourcePage": "https://www.clubinfo.ie/county/limerick/",
+      "sourceLabel": "Clubinfo.ie Limerick club crest directory",
+      "sourceFormat": "jpeg",
+      "sourceWidth": 110,
+      "sourceHeight": 110,
+      "sourceBytes": 6636,
+      "licence": "GAA club crest, used to identify the club (see source page)",
+      "retrievedAt": "2026-11-30T16:24:52.534Z",
+      "file": "/crests/clubs/limerick-gaa-garryspillane-hc.png",
+      "bytes": 17930,
+      "width": 112,
+      "height": 106,
+      "sha256": "467e4dd54e1efc239b6bd929afb561732da013a24cd28bb90f1c5ba761cc59a6",
+      "postFile": "/crests/clubs/limerick-gaa-garryspillane-hc-post.png",
+      "postBytes": 19509,
+      "postWidth": 112,
+      "postHeight": 112,
+      "postSha256": "c576a0097aad176e1acd22f3ded50a1cdb4cb81e03c2e4d0be5d306d9f625fa9"
+    },
+    {
+      "id": "club:limerick-gaa-granagh-ballingarry-hc",
+      "kind": "club",
+      "county": "limerick",
+      "code": "gaa",
+      "sourceId": "gaa",
+      "name": "Granagh Ballingarry HC",
+      "aliases": [
+        "Granagh Ballingarry HC",
+        "Granagh Ballingarry",
+        "Granagh Ballingarry HC Limerick",
+        "Granagh Ballingarry HC Limerick GAA",
+        "Limerick"
+      ],
+      "sourceUrl": "https://www.clubinfo.ie/crests/clubs_large/811.jpg",
+      "sourcePage": "https://www.clubinfo.ie/county/limerick/",
+      "sourceLabel": "Clubinfo.ie Limerick club crest directory",
+      "sourceFormat": "jpeg",
+      "sourceWidth": 117,
+      "sourceHeight": 110,
+      "sourceBytes": 5560,
+      "licence": "GAA club crest, used to identify the club (see source page)",
+      "retrievedAt": "2026-11-30T16:24:52.829Z",
+      "file": "/crests/clubs/limerick-gaa-granagh-ballingarry-hc.png",
+      "bytes": 25184,
+      "width": 121,
+      "height": 114,
+      "sha256": "da47574f245a3387d686d85e365b9544a3156e169da0124791f202b2103960a3",
+      "postFile": "/crests/clubs/limerick-gaa-granagh-ballingarry-hc-post.png",
+      "postBytes": 23381,
+      "postWidth": 112,
+      "postHeight": 112,
+      "postSha256": "de5739d3815c457a745ec5ede3172df55da487c2e42fc0f137689ab714932da0"
+    },
+    {
+      "id": "club:limerick-gaa-kildimo-pallaskenry",
+      "kind": "club",
+      "county": "limerick",
+      "code": "gaa",
+      "sourceId": "gaa",
+      "name": "Kildimo Pallaskenry",
+      "aliases": [
+        "Kildimo Pallaskenry",
+        "Kildimo Pallaskenry Limerick",
+        "Kildimo Pallaskenry Limerick GAA",
+        "Limerick"
+      ],
+      "sourceUrl": "https://www.clubinfo.ie/crests/clubs_large/979.jpg",
+      "sourcePage": "https://www.clubinfo.ie/county/limerick/",
+      "sourceLabel": "Clubinfo.ie Limerick club crest directory",
+      "sourceFormat": "jpeg",
+      "sourceWidth": 110,
+      "sourceHeight": 111,
+      "sourceBytes": 82217,
+      "licence": "GAA club crest, used to identify the club (see source page)",
+      "retrievedAt": "2026-11-30T16:24:53.191Z",
+      "file": "/crests/clubs/limerick-gaa-kildimo-pallaskenry.png",
+      "bytes": 17124,
+      "width": 114,
+      "height": 115,
+      "sha256": "9e8a580b27de390f692d6cff12179e8799b65fe9dbf146e7ca82f35278abb377",
+      "postFile": "/crests/clubs/limerick-gaa-kildimo-pallaskenry-post.png",
+      "postBytes": 14607,
+      "postWidth": 112,
+      "postHeight": 112,
+      "postSha256": "461649fb9fa1876f842291c4ff1e8835e008ec43f003fbdf856acded00e04d11"
+    },
+    {
+      "id": "club:limerick-gaa-kilmallock-hc",
+      "kind": "club",
+      "county": "limerick",
+      "code": "gaa",
+      "sourceId": "gaa",
+      "name": "Kilmallock HC",
+      "aliases": [
+        "Kilmallock HC",
+        "Kilmallock",
+        "Kilmallock HC Limerick",
+        "Kilmallock HC Limerick GAA",
+        "Limerick"
+      ],
+      "sourceUrl": "https://www.clubinfo.ie/crests/clubs_large/375.jpg",
+      "sourcePage": "https://www.clubinfo.ie/county/limerick/",
+      "sourceLabel": "Clubinfo.ie Limerick club crest directory",
+      "sourceFormat": "jpeg",
+      "sourceWidth": 110,
+      "sourceHeight": 110,
+      "sourceBytes": 4386,
+      "licence": "GAA club crest, used to identify the club (see source page)",
+      "retrievedAt": "2026-11-30T16:24:53.433Z",
+      "file": "/crests/clubs/limerick-gaa-kilmallock-hc.png",
+      "bytes": 23340,
+      "width": 114,
+      "height": 114,
+      "sha256": "ceedc193366fef3789b4e115e846403022af44bd15852ad85e9fd3b25a6e3157",
+      "postFile": "/crests/clubs/limerick-gaa-kilmallock-hc-post.png",
+      "postBytes": 22584,
+      "postWidth": 112,
+      "postHeight": 112,
+      "postSha256": "08d76a2998d66c77e94fea6d8bf8ec7a2afea0874669acda59cf9aa9a9e77994"
+    },
+    {
+      "id": "club:limerick-gaa-knockainey-hc",
+      "kind": "club",
+      "county": "limerick",
+      "code": "gaa",
+      "sourceId": "gaa",
+      "name": "Knockainey HC",
+      "aliases": [
+        "Knockainey HC",
+        "Knockainey",
+        "Knockainey HC Limerick",
+        "Knockainey HC Limerick GAA",
+        "Limerick"
+      ],
+      "sourceUrl": "https://www.clubinfo.ie/crests/clubs_large/818.jpg",
+      "sourcePage": "https://www.clubinfo.ie/county/limerick/",
+      "sourceLabel": "Clubinfo.ie Limerick club crest directory",
+      "sourceFormat": "jpeg",
+      "sourceWidth": 110,
+      "sourceHeight": 110,
+      "sourceBytes": 4918,
+      "licence": "GAA club crest, used to identify the club (see source page)",
+      "retrievedAt": "2026-11-30T16:24:53.756Z",
+      "file": "/crests/clubs/limerick-gaa-knockainey-hc.png",
+      "bytes": 23571,
+      "width": 114,
+      "height": 114,
+      "sha256": "39357398469ddafe78133be33b1dc878c5e3622bf0a28eeb13c29e3bfdfc590a",
+      "postFile": "/crests/clubs/limerick-gaa-knockainey-hc-post.png",
+      "postBytes": 21799,
+      "postWidth": 112,
+      "postHeight": 112,
+      "postSha256": "bd54cf65071eb0832781828ed6c5960eac7c8ae7c14bcb30870d8c696e221aad"
+    },
+    {
       "id": "club:limerick-gaa-monaleen-gfc",
       "kind": "club",
       "county": "limerick",
@@ -39043,6 +39946,40 @@
       "postWidth": 112,
       "postHeight": 112,
       "postSha256": "95b26c0a2a15ed1005c12b532261cdf854cbf3943c53b75796832edcde859ed6"
+    },
+    {
+      "id": "club:limerick-gaa-murroe-boher-hc",
+      "kind": "club",
+      "county": "limerick",
+      "code": "gaa",
+      "sourceId": "gaa",
+      "name": "Murroe Boher HC",
+      "aliases": [
+        "Murroe Boher HC",
+        "Murroe Boher",
+        "Murroe Boher HC Limerick",
+        "Murroe Boher HC Limerick GAA",
+        "Limerick"
+      ],
+      "sourceUrl": "https://www.clubinfo.ie/crests/clubs_large/460.jpg",
+      "sourcePage": "https://www.clubinfo.ie/county/limerick/",
+      "sourceLabel": "Clubinfo.ie Limerick club crest directory",
+      "sourceFormat": "jpeg",
+      "sourceWidth": 110,
+      "sourceHeight": 110,
+      "sourceBytes": 5105,
+      "licence": "GAA club crest, used to identify the club (see source page)",
+      "retrievedAt": "2026-11-30T16:24:54.039Z",
+      "file": "/crests/clubs/limerick-gaa-murroe-boher-hc.png",
+      "bytes": 26190,
+      "width": 114,
+      "height": 114,
+      "sha256": "c36fc248af8e5c217882d6fdc7382a80053a089d267920d99b479e97d78cb0ec",
+      "postFile": "/crests/clubs/limerick-gaa-murroe-boher-hc-post.png",
+      "postBytes": 25817,
+      "postWidth": 112,
+      "postHeight": 112,
+      "postSha256": "e8ceeb078cdda2c2ef81037df2e5c025f9386bd334b496c9feb89620ed035a2c"
     },
     {
       "id": "club:limerick-gaa-na-piarsaigh-gfc-limerick",
@@ -39143,6 +40080,40 @@
       "postSha256": "af7c5c6ed77e0a14c309c4b4e9dbc597bc4b22a856487e3395871af2abbad53b"
     },
     {
+      "id": "club:limerick-gaa-patrickswell-hc",
+      "kind": "club",
+      "county": "limerick",
+      "code": "gaa",
+      "sourceId": "gaa",
+      "name": "Patrickswell HC",
+      "aliases": [
+        "Patrickswell HC",
+        "Patrickswell",
+        "Patrickswell HC Limerick",
+        "Patrickswell HC Limerick GAA",
+        "Limerick"
+      ],
+      "sourceUrl": "https://www.clubinfo.ie/crests/clubs_large/508.jpg",
+      "sourcePage": "https://www.clubinfo.ie/county/limerick/",
+      "sourceLabel": "Clubinfo.ie Limerick club crest directory",
+      "sourceFormat": "jpeg",
+      "sourceWidth": 110,
+      "sourceHeight": 110,
+      "sourceBytes": 4754,
+      "licence": "GAA club crest, used to identify the club (see source page)",
+      "retrievedAt": "2026-11-30T16:24:54.336Z",
+      "file": "/crests/clubs/limerick-gaa-patrickswell-hc.png",
+      "bytes": 26954,
+      "width": 114,
+      "height": 114,
+      "sha256": "04a389b82e3550c5629e60fd32f568f725c19af0d3143d77b261a2d6516be681",
+      "postFile": "/crests/clubs/limerick-gaa-patrickswell-hc-post.png",
+      "postBytes": 24207,
+      "postWidth": 112,
+      "postHeight": 112,
+      "postSha256": "d378768a67aa02cb74c467de91924de41dbee926e9b8f3de6718a148c9ac544b"
+    },
+    {
       "id": "club:limerick-gaa-rathkeale-gfc",
       "kind": "club",
       "county": "limerick",
@@ -39174,6 +40145,40 @@
       "postWidth": 112,
       "postHeight": 112,
       "postSha256": "dd9e9edbf041afd8325334d170346fc84e6d4a42881c3cab58c2eeaa40a58cd8"
+    },
+    {
+      "id": "club:limerick-gaa-south-liberties-hc",
+      "kind": "club",
+      "county": "limerick",
+      "code": "gaa",
+      "sourceId": "gaa",
+      "name": "South Liberties HC",
+      "aliases": [
+        "South Liberties HC",
+        "South Liberties",
+        "South Liberties HC Limerick",
+        "South Liberties HC Limerick GAA",
+        "Limerick"
+      ],
+      "sourceUrl": "https://www.clubinfo.ie/crests/clubs_large/568.jpg",
+      "sourcePage": "https://www.clubinfo.ie/county/limerick/",
+      "sourceLabel": "Clubinfo.ie Limerick club crest directory",
+      "sourceFormat": "jpeg",
+      "sourceWidth": 141,
+      "sourceHeight": 111,
+      "sourceBytes": 5126,
+      "licence": "GAA club crest, used to identify the club (see source page)",
+      "retrievedAt": "2026-11-30T16:24:54.647Z",
+      "file": "/crests/clubs/limerick-gaa-south-liberties-hc.png",
+      "bytes": 22856,
+      "width": 149,
+      "height": 119,
+      "sha256": "bc9e6153162745b0f1bf63b27743330d4c99a9c732573f9ccad689b4b884d87c",
+      "postFile": "/crests/clubs/limerick-gaa-south-liberties-hc-post.png",
+      "postBytes": 20172,
+      "postWidth": 112,
+      "postHeight": 112,
+      "postSha256": "2af8552a075665424a74b5528bc5f4e62c01a950d57d95f27f5e3427f52eecbd"
     },
     {
       "id": "club:limerick-gaa-st-kieran-s-gfc-limerick",
@@ -42254,7 +43259,8 @@
       "aliases": [
         "Boardsmill",
         "Boardsmill Meath",
-        "Boardsmill Meath GAA"
+        "Boardsmill Meath GAA",
+        "Boardsmill HC"
       ],
       "sourceUrl": "https://meath.gaa.ie/wp-content/uploads/2020/03/Boardsmill.png",
       "sourcePage": "https://meath.gaa.ie/clubs/boardsmill/",
@@ -42348,7 +43354,8 @@
         "Clann na nGael",
         "Clann na nGael Meath",
         "Clann na nGael Meath GAA",
-        "Clann Na Ngael"
+        "Clann Na Ngael",
+        "Clann na nGael Rathcairn/Athboy HC"
       ],
       "sourceUrl": "https://meath.gaa.ie/wp-content/uploads/2020/03/Clann-na-nGael.png",
       "sourcePage": "https://meath.gaa.ie/clubs/clann-na-ngael/",
@@ -42631,7 +43638,8 @@
       "aliases": [
         "Dunderry",
         "Dunderry Meath",
-        "Dunderry Meath GAA"
+        "Dunderry Meath GAA",
+        "Dunderry HC"
       ],
       "sourceUrl": "https://meath.gaa.ie/wp-content/uploads/2020/03/Dunderry.png",
       "sourcePage": "https://meath.gaa.ie/clubs/dunderry/",
@@ -42819,7 +43827,8 @@
       "aliases": [
         "Kildalkey",
         "Kildalkey Meath",
-        "Kildalkey Meath GAA"
+        "Kildalkey Meath GAA",
+        "Kildalkey HC"
       ],
       "sourceUrl": "https://meath.gaa.ie/wp-content/uploads/2020/03/Kildalkey.png",
       "sourcePage": "https://meath.gaa.ie/clubs/kildalkey/",
@@ -42850,7 +43859,8 @@
       "aliases": [
         "Killyon",
         "Killyon Meath",
-        "Killyon Meath GAA"
+        "Killyon Meath GAA",
+        "Killyon HC"
       ],
       "sourceUrl": "https://meath.gaa.ie/wp-content/uploads/2020/03/Killyon.png",
       "sourcePage": "https://meath.gaa.ie/clubs/killyon/",
@@ -42943,7 +43953,8 @@
       "aliases": [
         "Kilmessan",
         "Kilmessan Meath",
-        "Kilmessan Meath GAA"
+        "Kilmessan Meath GAA",
+        "Kilmessan HC"
       ],
       "sourceUrl": "https://meath.gaa.ie/wp-content/uploads/2020/03/Kilmessan.png",
       "sourcePage": "https://meath.gaa.ie/clubs/kilmessan/",
@@ -43005,7 +44016,8 @@
       "aliases": [
         "Kiltale",
         "Kiltale Meath",
-        "Kiltale Meath GAA"
+        "Kiltale Meath GAA",
+        "Kiltale HC"
       ],
       "sourceUrl": "https://meath.gaa.ie/wp-content/uploads/2020/03/Kiltale.png",
       "sourcePage": "https://meath.gaa.ie/clubs/kiltale/",
@@ -43036,7 +44048,8 @@
       "aliases": [
         "Longwood",
         "Longwood Meath",
-        "Longwood Meath GAA"
+        "Longwood Meath GAA",
+        "Longwood HC"
       ],
       "sourceUrl": "https://meath.gaa.ie/wp-content/uploads/2020/03/Longwood.png",
       "sourcePage": "https://meath.gaa.ie/clubs/longwood/",
@@ -43351,7 +44364,8 @@
       "aliases": [
         "Rathmolyon",
         "Rathmolyon Meath",
-        "Rathmolyon Meath GAA"
+        "Rathmolyon Meath GAA",
+        "Rathmolyon HC"
       ],
       "sourceUrl": "https://meath.gaa.ie/wp-content/uploads/2020/03/Rathmolyon-Hurling-Logo-COLOUR-WEB.jpg",
       "sourcePage": "https://meath.gaa.ie/clubs/rathmolyon/",
@@ -45987,7 +47001,8 @@
       "aliases": [
         "Corduff",
         "Corduff Monaghan",
-        "Corduff Monaghan GAA"
+        "Corduff Monaghan GAA",
+        "Corduff Gaels"
       ],
       "sourceUrl": "https://monaghangaa.b-cdn.net/wp-content/uploads/2010/05/Corduff.png",
       "sourcePage": "https://www.monaghangaa.ie/clubs/corduff/",
@@ -46018,7 +47033,8 @@
       "aliases": [
         "Cremartin",
         "Cremartin Monaghan",
-        "Cremartin Monaghan GAA"
+        "Cremartin Monaghan GAA",
+        "Cremartin Shamrocks"
       ],
       "sourceUrl": "https://monaghangaa.b-cdn.net/wp-content/uploads/2010/05/cremartin.monaghan.jpg",
       "sourcePage": "https://www.monaghangaa.ie/clubs/cremartin/",
@@ -46144,7 +47160,8 @@
       "aliases": [
         "Drumhowan",
         "Drumhowan Monaghan",
-        "Drumhowan Monaghan GAA"
+        "Drumhowan Monaghan GAA",
+        "Drumhowan Geraldines"
       ],
       "sourceUrl": "https://monaghangaa.b-cdn.net/wp-content/uploads/2018/09/Drumhowan.png",
       "sourcePage": "https://www.monaghangaa.ie/clubs/drumhowan/",
@@ -46270,7 +47287,8 @@
       "aliases": [
         "Killanny",
         "Killanny Monaghan",
-        "Killanny Monaghan GAA"
+        "Killanny Monaghan GAA",
+        "Killanny Geraldines"
       ],
       "sourceUrl": "https://monaghangaa.b-cdn.net/wp-content/uploads/2018/09/cill-eanna-gfc-updated.jpg",
       "sourcePage": "https://www.monaghangaa.ie/clubs/killanny/",
@@ -46303,7 +47321,8 @@
         "Killeevan Sarsfields",
         "Killeevan Sarsfields GAA Monaghan",
         "Killeevan Sarsfields GAA Monaghan GAA",
-        "Killeevan Sarsfields Cill Laobhain"
+        "Killeevan Sarsfields Cill Laobhain",
+        "Killeevan"
       ],
       "sourceUrl": "https://monaghangaa.b-cdn.net/wp-content/uploads/2024/08/KS-Club-Crest.jpg",
       "sourcePage": "https://www.monaghangaa.ie/clubs/killeevan-sarsfields-cill-laobhain/",
@@ -46871,7 +47890,8 @@
       "aliases": [
         "Ballinamere",
         "Ballinamere Offaly",
-        "Ballinamere Offaly GAA"
+        "Ballinamere Offaly GAA",
+        "Ballinamere HC"
       ],
       "sourceUrl": "https://offaly.gaa.ie/wp-content/uploads/2023/11/thumbnail_1000052010-removebg-preview-e1739294481685.png",
       "sourcePage": "https://offaly.gaa.ie/clubs/ballinamere/",
@@ -46997,7 +48017,8 @@
         "Ballyskenach / Killavilla",
         "Ballyskenach / Killavilla Offaly",
         "Ballyskenach / Killavilla Offaly GAA",
-        "Ballyskenach Killavilla"
+        "Ballyskenach Killavilla",
+        "Ballyskenagh"
       ],
       "sourceUrl": "https://offaly.gaa.ie/wp-content/uploads/2023/11/Ballyskenagh-Kilavilla-1.png",
       "sourcePage": "https://offaly.gaa.ie/clubs/ballyskenach-killavilla/",
@@ -47028,7 +48049,8 @@
       "aliases": [
         "Belmont",
         "Belmont Offaly",
-        "Belmont Offaly GAA"
+        "Belmont Offaly GAA",
+        "Belmont HC"
       ],
       "sourceUrl": "https://offaly.gaa.ie/wp-content/uploads/2023/11/Belmont-new-e1738358305699.png",
       "sourcePage": "https://offaly.gaa.ie/clubs/belmont/",
@@ -47111,6 +48133,40 @@
       "postWidth": 112,
       "postHeight": 112,
       "postSha256": "66d55690e52bd609160e04a368ca8f954473ab02f3a1e2d56527c01be841207a"
+    },
+    {
+      "id": "club:offaly-gaa-brosna-gaels-hc",
+      "kind": "club",
+      "county": "offaly",
+      "code": "gaa",
+      "sourceId": "gaa-clubinfo",
+      "name": "Brosna Gaels HC",
+      "aliases": [
+        "Brosna Gaels HC",
+        "Brosna Gaels",
+        "Brosna Gaels HC Offaly",
+        "Brosna Gaels HC Offaly GAA",
+        "Offaly"
+      ],
+      "sourceUrl": "https://www.clubinfo.ie/crests/clubs_large/112.jpg",
+      "sourcePage": "https://www.clubinfo.ie/county/offaly/",
+      "sourceLabel": "Clubinfo.ie Offaly club crest directory",
+      "sourceFormat": "jpeg",
+      "sourceWidth": 111,
+      "sourceHeight": 111,
+      "sourceBytes": 6353,
+      "licence": "GAA club crest, used to identify the club (see source page)",
+      "retrievedAt": "2026-11-30T16:25:24.834Z",
+      "file": "/crests/clubs/offaly-gaa-brosna-gaels-hc.png",
+      "bytes": 16647,
+      "width": 123,
+      "height": 123,
+      "sha256": "36244fdd14029c9bf65404cb692a86ad783d9771642ae5513828ce3bd10b8c0d",
+      "postFile": "/crests/clubs/offaly-gaa-brosna-gaels-hc-post.png",
+      "postBytes": 17111,
+      "postWidth": 112,
+      "postHeight": 112,
+      "postSha256": "1e63532d4d7a5bc3e0960dac37fe0a639da29a21e329f594492ab47dea12bfc0"
     },
     {
       "id": "club:offaly-gaa-cappincur",
@@ -47309,7 +48365,8 @@
       "aliases": [
         "Coolderry",
         "Coolderry Offaly",
-        "Coolderry Offaly GAA"
+        "Coolderry Offaly GAA",
+        "Coolderry HC"
       ],
       "sourceUrl": "https://offaly.gaa.ie/wp-content/uploads/2023/11/thumbnail_Coolderry-GAA-logo-on-white.jpg",
       "sourcePage": "https://offaly.gaa.ie/clubs/coolderry/",
@@ -47655,7 +48712,8 @@
         "Kilcormac / Killoughey",
         "Kilcormac / Killoughey Offaly",
         "Kilcormac / Killoughey Offaly GAA",
-        "Kilcormac Killoughey"
+        "Kilcormac Killoughey",
+        "Kilcormac-Killoughey HC"
       ],
       "sourceUrl": "https://offaly.gaa.ie/wp-content/uploads/2023/11/kilcormac-killougheygaa.jpeg",
       "sourcePage": "https://offaly.gaa.ie/clubs/kilcormac-killoughey/",
@@ -47686,7 +48744,8 @@
       "aliases": [
         "Kinnitty",
         "Kinnitty Offaly",
-        "Kinnitty Offaly GAA"
+        "Kinnitty Offaly GAA",
+        "Kinnitty HC"
       ],
       "sourceUrl": "https://offaly.gaa.ie/wp-content/uploads/2023/11/Kinnitty.png",
       "sourcePage": "https://offaly.gaa.ie/clubs/kinnitty/",
@@ -47811,7 +48870,9 @@
       "aliases": [
         "Seir Kieran",
         "Seir Kieran Offaly",
-        "Seir Kieran Offaly GAA"
+        "Seir Kieran Offaly GAA",
+        "Clareen",
+        "Seir Kieran HC"
       ],
       "sourceUrl": "https://offaly.gaa.ie/wp-content/uploads/2023/11/Seir-Kieran-New.jpg",
       "sourcePage": "https://offaly.gaa.ie/clubs/seir-kieran/",
@@ -47842,7 +48903,8 @@
       "aliases": [
         "Shamrocks",
         "Shamrocks Offaly",
-        "Shamrocks Offaly GAA"
+        "Shamrocks Offaly GAA",
+        "Shamrocks Offaly HC"
       ],
       "sourceUrl": "https://offaly.gaa.ie/wp-content/uploads/2023/11/Shamrocks.png",
       "sourcePage": "https://offaly.gaa.ie/clubs/shamrocks/",
@@ -47904,7 +48966,8 @@
       "aliases": [
         "Shinrone",
         "Shinrone Offaly",
-        "Shinrone Offaly GAA"
+        "Shinrone Offaly GAA",
+        "Shinrone HC"
       ],
       "sourceUrl": "https://offaly.gaa.ie/wp-content/uploads/2023/11/Shinrone-.png",
       "sourcePage": "https://offaly.gaa.ie/clubs/shinrone/",
@@ -50501,7 +51564,8 @@
         "Ballina",
         "Ballina Tipperary",
         "Ballina Tipperary GAA",
-        "Ballina 2"
+        "Ballina 2",
+        "Ballina HC"
       ],
       "sourceUrl": "https://tipperarygaa.b-cdn.net/wp-content/uploads/2023/08/clubCrest.png",
       "sourcePage": "https://tipperary.gaa.ie/clubs/ballina-2/",
@@ -50533,7 +51597,8 @@
         "Ballinahinch",
         "Ballinahinch Tipperary",
         "Ballinahinch Tipperary GAA",
-        "Ballinahinch 2"
+        "Ballinahinch 2",
+        "Ballinahinch HC"
       ],
       "sourceUrl": "https://tipperarygaa.b-cdn.net/wp-content/uploads/2023/08/images-1.jpg",
       "sourcePage": "https://tipperary.gaa.ie/clubs/ballinahinch-2/",
@@ -50565,7 +51630,8 @@
         "Ballingarry",
         "Ballingarry Tipperary",
         "Ballingarry Tipperary GAA",
-        "Ballingarry 2"
+        "Ballingarry 2",
+        "Ballingarry HC"
       ],
       "sourceUrl": "https://tipperarygaa.b-cdn.net/wp-content/uploads/2023/08/IMG_4487.jpeg",
       "sourcePage": "https://tipperary.gaa.ie/clubs/ballingarry-2/",
@@ -50597,7 +51663,8 @@
         "Ballybacon Grange GAA & Camogie Club",
         "Ballybacon Grange GAA & Camogie Club Tipperary",
         "Ballybacon Grange GAA & Camogie Club Tipperary GAA",
-        "Ballybacon Grange 2"
+        "Ballybacon Grange 2",
+        "Ballybacon Grange HC"
       ],
       "sourceUrl": "https://tipperarygaa.b-cdn.net/wp-content/uploads/2023/08/Screenshot_28-2-2026_212117_outlook.office.com_.jpeg",
       "sourcePage": "https://tipperary.gaa.ie/clubs/ballybacon-grange-2/",
@@ -50662,7 +51729,8 @@
         "Ballyporeen",
         "Ballyporeen Tipperary",
         "Ballyporeen Tipperary GAA",
-        "Ballyporeen 2"
+        "Ballyporeen 2",
+        "Ballyporeen GAA"
       ],
       "sourceUrl": "https://tipperarygaa.b-cdn.net/wp-content/uploads/2023/08/download-66.jpg",
       "sourcePage": "https://tipperary.gaa.ie/clubs/ballyporeen-2/",
@@ -50694,7 +51762,8 @@
         "Boherlahan/Dualla",
         "Boherlahan/Dualla Tipperary",
         "Boherlahan/Dualla Tipperary GAA",
-        "Boherlahan Dualla 2"
+        "Boherlahan Dualla 2",
+        "Boherlahan Dualla HC"
       ],
       "sourceUrl": "https://tipperarygaa.b-cdn.net/wp-content/uploads/2023/08/Boherlahan-Dualla-Crest.jpg",
       "sourcePage": "https://tipperary.gaa.ie/clubs/boherlahan-dualla-2/",
@@ -50726,7 +51795,8 @@
         "Borris-Ileigh",
         "Borris-Ileigh Tipperary",
         "Borris-Ileigh Tipperary GAA",
-        "Borris Ileigh 2"
+        "Borris Ileigh 2",
+        "Borris Ileigh HC"
       ],
       "sourceUrl": "https://tipperarygaa.b-cdn.net/wp-content/uploads/2023/08/download-44.jpg",
       "sourcePage": "https://tipperary.gaa.ie/clubs/borris-ileigh-2/",
@@ -50758,7 +51828,8 @@
         "Borrisokane",
         "Borrisokane Tipperary",
         "Borrisokane Tipperary GAA",
-        "Borrisokane 2"
+        "Borrisokane 2",
+        "Borrisokane HC"
       ],
       "sourceUrl": "https://tipperarygaa.b-cdn.net/wp-content/uploads/2023/08/122afec3-958a-43ef-8c62-f26bc8a14c05.png",
       "sourcePage": "https://tipperary.gaa.ie/clubs/borrisokane-2/",
@@ -50790,7 +51861,8 @@
         "Burgess",
         "Burgess Tipperary",
         "Burgess Tipperary GAA",
-        "Burgess 2"
+        "Burgess 2",
+        "Burgess HC"
       ],
       "sourceUrl": "https://tipperarygaa.b-cdn.net/wp-content/uploads/2023/08/download-17.png",
       "sourcePage": "https://tipperary.gaa.ie/clubs/burgess-2/",
@@ -50855,7 +51927,8 @@
         "Cappawhite",
         "Cappawhite Tipperary",
         "Cappawhite Tipperary GAA",
-        "Cappawhite 2"
+        "Cappawhite 2",
+        "Cappawhite HC"
       ],
       "sourceUrl": "https://tipperarygaa.b-cdn.net/wp-content/uploads/2023/08/Cappawhite-GAA-Crest.jpg",
       "sourcePage": "https://tipperary.gaa.ie/clubs/cappawhite-2/",
@@ -50887,7 +51960,8 @@
         "Carrick Davins",
         "Carrick Davins Tipperary",
         "Carrick Davins Tipperary GAA",
-        "Carrick Davins 2"
+        "Carrick Davins 2",
+        "Carrick Davins HC"
       ],
       "sourceUrl": "https://tipperarygaa.b-cdn.net/wp-content/uploads/2023/08/Carrick_Davins_Red_With_White_Clock.png",
       "sourcePage": "https://tipperary.gaa.ie/clubs/carrick-davins-2/",
@@ -50919,7 +51993,8 @@
         "Carrick Swan",
         "Carrick Swan Tipperary",
         "Carrick Swan Tipperary GAA",
-        "Carrick Swan 2"
+        "Carrick Swan 2",
+        "Carrick Swan HC"
       ],
       "sourceUrl": "https://tipperarygaa.b-cdn.net/wp-content/uploads/2023/08/CS_jepeg-white-background.jpeg",
       "sourcePage": "https://tipperary.gaa.ie/clubs/carrick-swan-2/",
@@ -50951,7 +52026,8 @@
         "Cashel King Cormacs",
         "Cashel King Cormacs Tipperary",
         "Cashel King Cormacs Tipperary GAA",
-        "Cashel King Cormacs 2"
+        "Cashel King Cormacs 2",
+        "Cashel King Cormacs HC"
       ],
       "sourceUrl": "https://tipperarygaa.b-cdn.net/wp-content/uploads/2023/08/cashel.jpg",
       "sourcePage": "https://tipperary.gaa.ie/clubs/cashel-king-cormacs-2/",
@@ -50983,7 +52059,9 @@
         "CJ Kickhams Mullinahone",
         "CJ Kickhams Mullinahone Tipperary",
         "CJ Kickhams Mullinahone Tipperary GAA",
-        "Cj Kickhams Mullinahone 2"
+        "Cj Kickhams Mullinahone 2",
+        "Mullinahone",
+        "Mullinahone HC"
       ],
       "sourceUrl": "https://tipperarygaa.b-cdn.net/wp-content/uploads/2023/08/CJK-Crest-New-1.jpg",
       "sourcePage": "https://tipperary.gaa.ie/clubs/cj-kickhams-mullinahone-2/",
@@ -51048,7 +52126,8 @@
         "Clonakenny",
         "Clonakenny Tipperary",
         "Clonakenny Tipperary GAA",
-        "Clonakenny 2"
+        "Clonakenny 2",
+        "Clonakenny HC"
       ],
       "sourceUrl": "https://tipperarygaa.b-cdn.net/wp-content/uploads/2023/08/IMG_8676.jpeg",
       "sourcePage": "https://tipperary.gaa.ie/clubs/clonakenny-2/",
@@ -51146,7 +52225,8 @@
         "Clonoulty-Rossmore",
         "Clonoulty-Rossmore Tipperary",
         "Clonoulty-Rossmore Tipperary GAA",
-        "Clonoulty Rossmore 2"
+        "Clonoulty Rossmore 2",
+        "Clonoulty Rossmore HC"
       ],
       "sourceUrl": "https://tipperarygaa.b-cdn.net/wp-content/uploads/2023/08/Club-Crest-1.jpg",
       "sourcePage": "https://tipperary.gaa.ie/clubs/clonoulty-rossmore-2/",
@@ -51276,7 +52356,9 @@
         "Eire Óg Annacarthy Donohill Tipperary",
         "Eire Óg Annacarthy Donohill Tipperary GAA",
         "Eire Og Annacarthy Donohill 2",
-        "Eire Og Annacarthy/Donohill GFC"
+        "Eire Og Annacarthy/Donohill GFC",
+        "Eire Og Annacarty",
+        "Eire Og Annacarty HC"
       ],
       "sourceUrl": "https://tipperarygaa.b-cdn.net/wp-content/uploads/2023/08/images.jpg",
       "sourcePage": "https://tipperary.gaa.ie/clubs/eire-og-annacarthy-donohill-2/",
@@ -51472,7 +52554,8 @@
         "Golden-Kilfeacle",
         "Golden-Kilfeacle Tipperary",
         "Golden-Kilfeacle Tipperary GAA",
-        "Golden Kilfeacle 2"
+        "Golden Kilfeacle 2",
+        "Golden Kilfeacle HC"
       ],
       "sourceUrl": "https://tipperarygaa.b-cdn.net/wp-content/uploads/2023/08/Golden-Logo.png",
       "sourcePage": "https://tipperary.gaa.ie/clubs/golden-kilfeacle-2/",
@@ -51504,7 +52587,8 @@
         "Gortnahoe-Glengoole",
         "Gortnahoe-Glengoole Tipperary",
         "Gortnahoe-Glengoole Tipperary GAA",
-        "Gortnahoe Glengoole 2"
+        "Gortnahoe Glengoole 2",
+        "Gortnahoe Glengoole HC"
       ],
       "sourceUrl": "https://tipperarygaa.b-cdn.net/wp-content/uploads/2023/08/IMG-20230820-WA0004.jpg",
       "sourcePage": "https://tipperary.gaa.ie/clubs/gortnahoe-glengoole-2/",
@@ -51569,7 +52653,8 @@
         "Holycross/Ballycahill",
         "Holycross/Ballycahill Tipperary",
         "Holycross/Ballycahill Tipperary GAA",
-        "Holycross Ballycahill 2"
+        "Holycross Ballycahill 2",
+        "Holycross Ballycahill HC"
       ],
       "sourceUrl": "https://tipperarygaa.b-cdn.net/wp-content/uploads/2023/08/IMG_2590.jpeg",
       "sourcePage": "https://tipperary.gaa.ie/clubs/holycross-ballycahill-2/",
@@ -51667,7 +52752,8 @@
         "Kiladangan",
         "Kiladangan Tipperary",
         "Kiladangan Tipperary GAA",
-        "Kiladangan 2"
+        "Kiladangan 2",
+        "Kiladangan HC"
       ],
       "sourceUrl": "https://tipperarygaa.b-cdn.net/wp-content/uploads/2023/08/download-92.jpg",
       "sourcePage": "https://tipperary.gaa.ie/clubs/kiladangan-2/",
@@ -51731,7 +52817,8 @@
         "Killenaule",
         "Killenaule Tipperary",
         "Killenaule Tipperary GAA",
-        "Killenaule 2"
+        "Killenaule 2",
+        "Killenaule HC"
       ],
       "sourceUrl": "https://tipperarygaa.b-cdn.net/wp-content/uploads/2023/08/images-14.jpg",
       "sourcePage": "https://tipperary.gaa.ie/clubs/killenaule-2/",
@@ -51763,7 +52850,8 @@
         "Kilruane MacDonaghs",
         "Kilruane MacDonaghs Tipperary",
         "Kilruane MacDonaghs Tipperary GAA",
-        "Kilruane Macdonaghs 2"
+        "Kilruane Macdonaghs 2",
+        "Kilruane MacDonaghs HC"
       ],
       "sourceUrl": "https://tipperarygaa.b-cdn.net/wp-content/uploads/2023/08/KILRUANE-LOGO-3.jpg",
       "sourcePage": "https://tipperary.gaa.ie/clubs/kilruane-macdonaghs-2/",
@@ -51860,7 +52948,8 @@
         "Knockavilla-Donaskeigh Kickhams",
         "Knockavilla-Donaskeigh Kickhams Tipperary",
         "Knockavilla-Donaskeigh Kickhams Tipperary GAA",
-        "Knockavilla Donaskeigh Kickhams 2"
+        "Knockavilla Donaskeigh Kickhams 2",
+        "Knockavilla Donaskeigh Kickhams HC"
       ],
       "sourceUrl": "https://tipperarygaa.b-cdn.net/wp-content/uploads/2023/08/thumbnail_kickham-crest-002-1.jpg",
       "sourcePage": "https://tipperary.gaa.ie/clubs/knockavilla-donaskeigh-kickhams-2/",
@@ -51925,7 +53014,8 @@
         "Lattin-Cullen",
         "Lattin-Cullen Tipperary",
         "Lattin-Cullen Tipperary GAA",
-        "Lattin Cullen 2"
+        "Lattin Cullen 2",
+        "Lattin Cullen Gaels HC"
       ],
       "sourceUrl": "https://tipperarygaa.b-cdn.net/wp-content/uploads/2023/08/download-55.jpg",
       "sourcePage": "https://tipperary.gaa.ie/clubs/lattin-cullen-2/",
@@ -51957,7 +53047,8 @@
         "Lorrha and Dorrha",
         "Lorrha and Dorrha Tipperary",
         "Lorrha and Dorrha Tipperary GAA",
-        "Lorrha And Dorrha 2"
+        "Lorrha And Dorrha 2",
+        "Lorrha-Dorrha HC"
       ],
       "sourceUrl": "https://tipperarygaa.b-cdn.net/wp-content/uploads/2023/08/download-16.png",
       "sourcePage": "https://tipperary.gaa.ie/clubs/lorrha-and-dorrha-2/",
@@ -52054,7 +53145,8 @@
         "Moneygall",
         "Moneygall Tipperary",
         "Moneygall Tipperary GAA",
-        "Moneygall 2"
+        "Moneygall 2",
+        "Moneygall HC"
       ],
       "sourceUrl": "https://tipperarygaa.b-cdn.net/wp-content/uploads/2023/08/Moneygall-Crest-400x332.jpg",
       "sourcePage": "https://tipperary.gaa.ie/clubs/moneygall-2/",
@@ -52185,7 +53277,8 @@
         "Nenagh Éire Óg",
         "Nenagh Éire Óg Tipperary",
         "Nenagh Éire Óg Tipperary GAA",
-        "Nenagh Eire Og 2"
+        "Nenagh Eire Og 2",
+        "Nenagh Eire Og HC"
       ],
       "sourceUrl": "https://tipperarygaa.b-cdn.net/wp-content/uploads/2023/08/download-53.jpg",
       "sourcePage": "https://tipperary.gaa.ie/clubs/nenagh-eire-og-2/",
@@ -52249,7 +53342,8 @@
         "Newport",
         "Newport Tipperary",
         "Newport Tipperary GAA",
-        "Newport 2"
+        "Newport 2",
+        "Newport Tulach Sheasta HC"
       ],
       "sourceUrl": "https://tipperarygaa.b-cdn.net/wp-content/uploads/2023/08/Crest-1.jpg",
       "sourcePage": "https://tipperary.gaa.ie/clubs/newport-2/",
@@ -52281,7 +53375,8 @@
         "Portroe",
         "Portroe Tipperary",
         "Portroe Tipperary GAA",
-        "Portroe 2"
+        "Portroe 2",
+        "Portroe HC"
       ],
       "sourceUrl": "https://tipperarygaa.b-cdn.net/wp-content/uploads/2023/08/Untitled-Facebook-Post-2.png",
       "sourcePage": "https://tipperary.gaa.ie/clubs/portroe-2/",
@@ -52313,7 +53408,8 @@
         "Rockwell Rovers",
         "Rockwell Rovers Tipperary",
         "Rockwell Rovers Tipperary GAA",
-        "Rockwell Rovers 2"
+        "Rockwell Rovers 2",
+        "Rockwell Rovers HC"
       ],
       "sourceUrl": "https://tipperarygaa.b-cdn.net/wp-content/uploads/2023/08/download-51.jpg",
       "sourcePage": "https://tipperary.gaa.ie/clubs/rockwell-rovers-2/",
@@ -52345,7 +53441,8 @@
         "Roscrea",
         "Roscrea Tipperary",
         "Roscrea Tipperary GAA",
-        "Roscrea 2"
+        "Roscrea 2",
+        "Roscrea HC"
       ],
       "sourceUrl": "https://tipperarygaa.b-cdn.net/wp-content/uploads/2023/08/Roscrea-HC-Crest.jpg",
       "sourcePage": "https://tipperary.gaa.ie/clubs/roscrea-2/",
@@ -52410,7 +53507,8 @@
         "Sean Treacy’s",
         "Sean Treacy’s Tipperary",
         "Sean Treacy’s Tipperary GAA",
-        "Sean Treacys 2"
+        "Sean Treacys 2",
+        "Sean Treacys HC"
       ],
       "sourceUrl": "https://tipperarygaa.b-cdn.net/wp-content/uploads/2023/08/seanuitreasaigh-47.webp",
       "sourcePage": "https://tipperary.gaa.ie/clubs/sean-treacys-2/",
@@ -52442,7 +53540,8 @@
         "Shannon Rovers",
         "Shannon Rovers Tipperary",
         "Shannon Rovers Tipperary GAA",
-        "Shannon Rovers 2"
+        "Shannon Rovers 2",
+        "Shannon Rovers HC"
       ],
       "sourceUrl": "https://tipperarygaa.b-cdn.net/wp-content/uploads/2023/08/Shannon-Rovers-Crest.jpg",
       "sourcePage": "https://tipperary.gaa.ie/clubs/shannon-rovers-2/",
@@ -52474,7 +53573,8 @@
         "Silvermines",
         "Silvermines Tipperary",
         "Silvermines Tipperary GAA",
-        "Silvermines 2"
+        "Silvermines 2",
+        "Silvermines HC"
       ],
       "sourceUrl": "https://tipperarygaa.b-cdn.net/wp-content/uploads/2023/08/silvermines.png",
       "sourcePage": "https://tipperary.gaa.ie/clubs/silvermines-2/",
@@ -52506,7 +53606,8 @@
         "Skeheenarinky",
         "Skeheenarinky Tipperary",
         "Skeheenarinky Tipperary GAA",
-        "Skeheenarinky 2"
+        "Skeheenarinky 2",
+        "Skeheenarinky HC"
       ],
       "sourceUrl": "https://tipperarygaa.b-cdn.net/wp-content/uploads/2023/08/Skeheenarinky-Club-Crest.jpg",
       "sourcePage": "https://tipperary.gaa.ie/clubs/skeheenarinky-2/",
@@ -52570,7 +53671,8 @@
         "St. Mary’s Clonmel",
         "St. Mary’s Clonmel Tipperary",
         "St. Mary’s Clonmel Tipperary GAA",
-        "St Marys Clonmel 2"
+        "St Marys Clonmel 2",
+        "St Mary's Clonmel HC"
       ],
       "sourceUrl": "https://tipperarygaa.b-cdn.net/wp-content/uploads/2023/08/thumbnail_Outlook-lw1ylswv.jpg",
       "sourcePage": "https://tipperary.gaa.ie/clubs/st-marys-clonmel-2/",
@@ -52634,7 +53736,9 @@
         "Templederry Kenyons",
         "Templederry Kenyons Tipperary",
         "Templederry Kenyons Tipperary GAA",
-        "Templederry Kenyons 2"
+        "Templederry Kenyons 2",
+        "Templederry",
+        "Templederry Kenyons HC"
       ],
       "sourceUrl": "https://tipperarygaa.b-cdn.net/wp-content/uploads/2023/08/templederrycrest-no-background.png",
       "sourcePage": "https://tipperary.gaa.ie/clubs/templederry-kenyons-2/",
@@ -52731,7 +53835,8 @@
         "Thurles Sarsfields",
         "Thurles Sarsfields Tipperary",
         "Thurles Sarsfields Tipperary GAA",
-        "Thurles Sarsfields 2"
+        "Thurles Sarsfields 2",
+        "Thurles Sarsfields HC"
       ],
       "sourceUrl": "https://tipperarygaa.b-cdn.net/wp-content/uploads/2023/08/Thurles-Sarsfields-Crest-v2.png",
       "sourcePage": "https://tipperary.gaa.ie/clubs/thurles-sarsfields-2/",
@@ -52763,7 +53868,8 @@
         "Toomevara",
         "Toomevara Tipperary",
         "Toomevara Tipperary GAA",
-        "Toomevara 2"
+        "Toomevara 2",
+        "Toomevara HC"
       ],
       "sourceUrl": "https://tipperarygaa.b-cdn.net/wp-content/uploads/2023/08/crest-1.png",
       "sourcePage": "https://tipperary.gaa.ie/clubs/toomevara-2/",
@@ -52795,7 +53901,8 @@
         "Upperchurch Drombane",
         "Upperchurch Drombane Tipperary",
         "Upperchurch Drombane Tipperary GAA",
-        "Upperchurch Drombane 2"
+        "Upperchurch Drombane 2",
+        "Upperchurch Drombane HC"
       ],
       "sourceUrl": "https://tipperarygaa.b-cdn.net/wp-content/uploads/2023/08/UpperchurchDrombaneGAACrest.jpg",
       "sourcePage": "https://tipperary.gaa.ie/clubs/upperchurch-drombane-2/",
@@ -52970,7 +54077,8 @@
       "aliases": [
         "Aghyaran Saint Davogs",
         "Aghyaran Saint Davogs Tyrone",
-        "Aghyaran Saint Davogs Tyrone GAA"
+        "Aghyaran Saint Davogs Tyrone GAA",
+        "Aghyaran St Davog's"
       ],
       "sourceUrl": "https://tyronegaa.b-cdn.net/wp-content/uploads/2022/12/Aghyaran.png",
       "sourcePage": "https://tyronegaa.ie/clubs/aghyaran-saint-davogs/",
@@ -53894,7 +55002,8 @@
       "aliases": [
         "Eskra Emmetts",
         "Eskra Emmetts Tyrone",
-        "Eskra Emmetts Tyrone GAA"
+        "Eskra Emmetts Tyrone GAA",
+        "Eskra Emmets"
       ],
       "sourceUrl": "https://tyronegaa.b-cdn.net/wp-content/uploads/2022/12/Eskra.png",
       "sourcePage": "https://tyronegaa.ie/clubs/eskra-emmetts/",
@@ -54712,7 +55821,8 @@
       "aliases": [
         "Abbeyside",
         "Abbeyside Waterford",
-        "Abbeyside Waterford GAA"
+        "Abbeyside Waterford GAA",
+        "Abbeyside HC"
       ],
       "sourceUrl": "https://sportlomo-userupload.s3.amazonaws.com/clubLogos/1982/Abbeyside%20Ballinacourty%20GAA%20Club%20Crest.jpg",
       "sourcePage": "https://www.waterfordgaa.ie/clubprofile/1982",
@@ -54806,7 +55916,9 @@
       "aliases": [
         "Affane/Cappoquin/Tourin",
         "Affane/Cappoquin/Tourin Waterford",
-        "Affane/Cappoquin/Tourin Waterford GAA"
+        "Affane/Cappoquin/Tourin Waterford GAA",
+        "Cappoquin HC",
+        "Tourin HC"
       ],
       "sourceUrl": "https://sportlomo-userupload.s3.amazonaws.com/clubLogos/90904/Affane%20Capp%20Tourin%20cropped.jpg",
       "sourcePage": "https://www.waterfordgaa.ie/clubprofile/90904",
@@ -54930,7 +56042,8 @@
       "aliases": [
         "An Rinn",
         "An Rinn Waterford",
-        "An Rinn Waterford GAA"
+        "An Rinn Waterford GAA",
+        "Rinn Ó gCuanach"
       ],
       "sourceUrl": "https://sportlomo-userupload.s3.amazonaws.com/clubLogos/6433/An%20Rinn%20Newer.png",
       "sourcePage": "https://www.waterfordgaa.ie/clubprofile/6433",
@@ -54963,7 +56076,10 @@
         "An Rinn",
         "An Rinn GFC Waterford",
         "An Rinn GFC Waterford GAA",
-        "Waterford"
+        "Waterford",
+        "Rinn Ó gCuanach",
+        "Stradbally Waterford GFC",
+        "Shamrocks West Waterford HC"
       ],
       "sourceUrl": "https://www.clubinfo.ie/crests/clubs_large/18.jpg",
       "sourcePage": "https://www.clubinfo.ie/county/waterford/",
@@ -55056,7 +56172,8 @@
       "aliases": [
         "Ballinameela",
         "Ballinameela Waterford",
-        "Ballinameela Waterford GAA"
+        "Ballinameela Waterford GAA",
+        "Ballinameela HC"
       ],
       "sourceUrl": "https://sportlomo-userupload.s3.amazonaws.com/clubLogos/6399/Ballinameela.png",
       "sourcePage": "https://www.waterfordgaa.ie/clubprofile/6399",
@@ -55118,7 +56235,8 @@
       "aliases": [
         "Ballyduff Upper",
         "Ballyduff Upper Waterford",
-        "Ballyduff Upper Waterford GAA"
+        "Ballyduff Upper Waterford GAA",
+        "Ballyduff Upper HC"
       ],
       "sourceUrl": "https://sportlomo-userupload.s3.amazonaws.com/clubLogos/6401/Ballyduff%20Upper.png",
       "sourcePage": "https://www.waterfordgaa.ie/clubprofile/6401",
@@ -55180,7 +56298,8 @@
       "aliases": [
         "Ballygunner",
         "Ballygunner Waterford",
-        "Ballygunner Waterford GAA"
+        "Ballygunner Waterford GAA",
+        "Ballygunner HC"
       ],
       "sourceUrl": "https://sportlomo-userupload.s3.amazonaws.com/clubLogos/6403/Ballygunner.png",
       "sourcePage": "https://www.waterfordgaa.ie/clubprofile/6403",
@@ -55211,7 +56330,8 @@
       "aliases": [
         "Ballysaggart",
         "Ballysaggart Waterford",
-        "Ballysaggart Waterford GAA"
+        "Ballysaggart Waterford GAA",
+        "Ballysaggart HC"
       ],
       "sourceUrl": "https://sportlomo-userupload.s3.amazonaws.com/clubLogos/6404/Ballysaggart.png",
       "sourcePage": "https://www.waterfordgaa.ie/clubprofile/6404",
@@ -55336,7 +56456,8 @@
       "aliases": [
         "Butlerstown",
         "Butlerstown Waterford",
-        "Butlerstown Waterford GAA"
+        "Butlerstown Waterford GAA",
+        "Butlerstown HC"
       ],
       "sourceUrl": "https://sportlomo-userupload.s3.amazonaws.com/clubLogos/6407/Butlerstown.png",
       "sourcePage": "https://www.waterfordgaa.ie/clubprofile/6407",
@@ -55429,7 +56550,8 @@
       "aliases": [
         "Cappoquin Affane",
         "Cappoquin Affane Waterford",
-        "Cappoquin Affane Waterford GAA"
+        "Cappoquin Affane Waterford GAA",
+        "Afane Cappoquin"
       ],
       "sourceUrl": "https://sportlomo-userupload.s3.amazonaws.com/clubLogos/27012/Affane%20Cappoquin.png",
       "sourcePage": "https://www.waterfordgaa.ie/clubprofile/27012",
@@ -55525,7 +56647,8 @@
       "aliases": [
         "Clonea",
         "Clonea Waterford",
-        "Clonea Waterford GAA"
+        "Clonea Waterford GAA",
+        "Clonea Power HC"
       ],
       "sourceUrl": "https://sportlomo-userupload.s3.amazonaws.com/clubLogos/6410/Clonea.png",
       "sourcePage": "https://www.waterfordgaa.ie/clubprofile/6410",
@@ -55680,7 +56803,8 @@
       "aliases": [
         "Colligan Emmetts",
         "Colligan Emmetts Waterford",
-        "Colligan Emmetts Waterford GAA"
+        "Colligan Emmetts Waterford GAA",
+        "Colligan–Emmets"
       ],
       "sourceUrl": "https://sportlomo-userupload.s3.amazonaws.com/clubLogos/37986/Colligan.png",
       "sourcePage": "https://www.waterfordgaa.ie/clubprofile/37986",
@@ -55775,7 +56899,8 @@
         "Deuglán Naofa",
         "Deuglán Naofa Waterford",
         "Deuglán Naofa Waterford GAA",
-        "Deuglan Naofa Ardmore GFC"
+        "Deuglan Naofa Ardmore GFC",
+        "Ardmore"
       ],
       "sourceUrl": "https://sportlomo-userupload.s3.amazonaws.com/clubLogos/47135/Ardmore.png",
       "sourcePage": "https://www.waterfordgaa.ie/clubprofile/47135",
@@ -55868,7 +56993,8 @@
       "aliases": [
         "Dungarvan",
         "Dungarvan Waterford",
-        "Dungarvan Waterford GAA"
+        "Dungarvan Waterford GAA",
+        "Dungarvan HC"
       ],
       "sourceUrl": "https://sportlomo-userupload.s3.amazonaws.com/clubLogos/6328/Dungarvan.png",
       "sourcePage": "https://www.waterfordgaa.ie/clubprofile/6328",
@@ -55899,7 +57025,8 @@
       "aliases": [
         "Dunhill",
         "Dunhill Waterford",
-        "Dunhill Waterford GAA"
+        "Dunhill Waterford GAA",
+        "Dunhill HC"
       ],
       "sourceUrl": "https://sportlomo-userupload.s3.amazonaws.com/clubLogos/6413/New%20Dunhill.jpg",
       "sourcePage": "https://www.waterfordgaa.ie/clubprofile/6413",
@@ -56023,7 +57150,8 @@
       "aliases": [
         "Erins Own Sacred Heart",
         "Erins Own Sacred Heart Waterford",
-        "Erins Own Sacred Heart Waterford GAA"
+        "Erins Own Sacred Heart Waterford GAA",
+        "Erins Own Sacred Heart HC"
       ],
       "sourceUrl": "https://sportlomo-userupload.s3.amazonaws.com/clubLogos/27028/Erins%20Own.png",
       "sourcePage": "https://www.waterfordgaa.ie/clubprofile/27028",
@@ -56085,7 +57213,8 @@
       "aliases": [
         "Ferrybank",
         "Ferrybank Waterford",
-        "Ferrybank Waterford GAA"
+        "Ferrybank Waterford GAA",
+        "Ferrybank HC"
       ],
       "sourceUrl": "https://sportlomo-userupload.s3.amazonaws.com/clubLogos/6330/Ferrybank.png",
       "sourcePage": "https://www.waterfordgaa.ie/clubprofile/6330",
@@ -56116,7 +57245,8 @@
       "aliases": [
         "Fourmilewater",
         "Fourmilewater Waterford",
-        "Fourmilewater Waterford GAA"
+        "Fourmilewater Waterford GAA",
+        "Fourmilewater HC"
       ],
       "sourceUrl": "https://sportlomo-userupload.s3.amazonaws.com/clubLogos/6416/Fourmilewater%20Hurling%20Club.png",
       "sourcePage": "https://www.waterfordgaa.ie/clubprofile/6416",
@@ -56459,7 +57589,8 @@
       "aliases": [
         "Lismore",
         "Lismore Waterford",
-        "Lismore Waterford GAA"
+        "Lismore Waterford GAA",
+        "Lismore HC"
       ],
       "sourceUrl": "https://sportlomo-userupload.s3.amazonaws.com/clubLogos/6424/Lismore.png",
       "sourcePage": "https://www.waterfordgaa.ie/clubprofile/6424",
@@ -56490,7 +57621,8 @@
       "aliases": [
         "Micheal MacCraith Tramore",
         "Micheal MacCraith Tramore Waterford",
-        "Micheal MacCraith Tramore Waterford GAA"
+        "Micheal MacCraith Tramore Waterford GAA",
+        "Tramore HC"
       ],
       "sourceUrl": "https://sportlomo-userupload.s3.amazonaws.com/clubLogos/27032/Micheal%20MacCraith%20Tramore.png",
       "sourcePage": "https://www.waterfordgaa.ie/clubprofile/27032",
@@ -56521,7 +57653,8 @@
       "aliases": [
         "Modeligo",
         "Modeligo Waterford",
-        "Modeligo Waterford GAA"
+        "Modeligo Waterford GAA",
+        "Modeligo HC"
       ],
       "sourceUrl": "https://sportlomo-userupload.s3.amazonaws.com/clubLogos/6425/Modeligo.png",
       "sourcePage": "https://www.waterfordgaa.ie/clubprofile/6425",
@@ -56552,7 +57685,8 @@
       "aliases": [
         "Mount Sion",
         "Mount Sion Waterford",
-        "Mount Sion Waterford GAA"
+        "Mount Sion Waterford GAA",
+        "Mount Sion HC"
       ],
       "sourceUrl": "https://sportlomo-userupload.s3.amazonaws.com/clubLogos/6326/mountsion.gif",
       "sourcePage": "https://www.waterfordgaa.ie/clubprofile/6326",
@@ -56584,7 +57718,8 @@
         "Mt Melleray",
         "Mt Melleray Waterford",
         "Mt Melleray Waterford GAA",
-        "Mt. Melleray"
+        "Mt. Melleray",
+        "Mount Melleray"
       ],
       "sourceUrl": "https://sportlomo-userupload.s3.amazonaws.com/clubLogos/6426/Mt.%20Melleray.png",
       "sourcePage": "https://www.waterfordgaa.ie/clubprofile/6426",
@@ -56956,7 +58091,8 @@
       "aliases": [
         "Passage",
         "Passage Waterford",
-        "Passage Waterford GAA"
+        "Passage Waterford GAA",
+        "Passage HC"
       ],
       "sourceUrl": "https://sportlomo-userupload.s3.amazonaws.com/clubLogos/6429/New%20Passage.jpg",
       "sourcePage": "https://www.waterfordgaa.ie/clubprofile/6429",
@@ -57018,7 +58154,8 @@
       "aliases": [
         "Portlaw",
         "Portlaw Waterford",
-        "Portlaw Waterford GAA"
+        "Portlaw Waterford GAA",
+        "Portlaw HC"
       ],
       "sourceUrl": "https://sportlomo-userupload.s3.amazonaws.com/clubLogos/6430/Portlaw.png",
       "sourcePage": "https://www.waterfordgaa.ie/clubprofile/6430",
@@ -57081,7 +58218,8 @@
       "aliases": [
         "Roanmore",
         "Roanmore Waterford",
-        "Roanmore Waterford GAA"
+        "Roanmore Waterford GAA",
+        "Roanmore HC"
       ],
       "sourceUrl": "https://sportlomo-userupload.s3.amazonaws.com/clubLogos/6432/Roanmore.png",
       "sourcePage": "https://www.waterfordgaa.ie/clubprofile/6432",
@@ -57455,7 +58593,8 @@
       "aliases": [
         "St Molleran's",
         "St Molleran's Waterford",
-        "St Molleran's Waterford GAA"
+        "St Molleran's Waterford GAA",
+        "St Mollerans HC"
       ],
       "sourceUrl": "https://sportlomo-userupload.s3.amazonaws.com/clubLogos/27040/St.%20Mollerans.png",
       "sourcePage": "https://www.waterfordgaa.ie/clubprofile/27040",
@@ -57799,7 +58938,8 @@
       "aliases": [
         "Tallow",
         "Tallow Waterford",
-        "Tallow Waterford GAA"
+        "Tallow Waterford GAA",
+        "Tallow HC"
       ],
       "sourceUrl": "https://sportlomo-userupload.s3.amazonaws.com/clubLogos/6441/hVEeyUn-_400x400.jpg",
       "sourcePage": "https://www.waterfordgaa.ie/clubprofile/6441",
@@ -58307,7 +59447,8 @@
         "Castlepollard",
         "Castlepollard Westmeath",
         "Castlepollard Westmeath GAA",
-        "Castlepollard Hurling Club"
+        "Castlepollard Hurling Club",
+        "Castlepollard HC"
       ],
       "sourceUrl": "https://westmeathgaa.ie/wp-content/uploads/2022/10/castlepollard.png",
       "sourcePage": "https://westmeathgaa.ie/clubs/castlepollard-hurling-club/",
@@ -58369,7 +59510,8 @@
       "aliases": [
         "Castletown Geoghegan",
         "Castletown Geoghegan Westmeath",
-        "Castletown Geoghegan Westmeath GAA"
+        "Castletown Geoghegan Westmeath GAA",
+        "Castletown Geoghegan HC"
       ],
       "sourceUrl": "https://westmeathgaa.ie/wp-content/uploads/2022/10/Castletown-Geoghegan.png",
       "sourcePage": "https://westmeathgaa.ie/clubs/castletown-geoghegan/",
@@ -58465,7 +59607,8 @@
       "aliases": [
         "Clonkill",
         "Clonkill Westmeath",
-        "Clonkill Westmeath GAA"
+        "Clonkill Westmeath GAA",
+        "Clonkill HC"
       ],
       "sourceUrl": "https://westmeathgaa.ie/wp-content/uploads/2022/10/Crest-High-Res.png",
       "sourcePage": "https://westmeathgaa.ie/clubs/clonkill/",
@@ -58593,7 +59736,8 @@
         "Delvin",
         "Delvin Westmeath",
         "Delvin Westmeath GAA",
-        "Delvin Fr Daltons"
+        "Delvin Fr Daltons",
+        "Delvin HC"
       ],
       "sourceUrl": "https://westmeathgaa.ie/wp-content/uploads/2022/10/Delvin1.png",
       "sourcePage": "https://westmeathgaa.ie/clubs/delvin-fr-daltons/",
@@ -58689,7 +59833,8 @@
         "Lough Lene Gaels",
         "Lough Lene Gaels Westmeath",
         "Lough Lene Gaels Westmeath GAA",
-        "Lough Lene Gaels Gaeil Locha Lein"
+        "Lough Lene Gaels Gaeil Locha Lein",
+        "Lough Lene Gaels HC"
       ],
       "sourceUrl": "https://westmeathgaa.ie/wp-content/uploads/2022/10/Lough-Lene-Gaels.png",
       "sourcePage": "https://westmeathgaa.ie/clubs/lough-lene-gaels-gaeil-locha-lein/",
@@ -58972,7 +60117,8 @@
         "Raharney",
         "Raharney Westmeath",
         "Raharney Westmeath GAA",
-        "Raharney Hurling Club"
+        "Raharney Hurling Club",
+        "Raharney HC"
       ],
       "sourceUrl": "https://westmeathgaa.ie/wp-content/uploads/2022/10/Raharney.png",
       "sourcePage": "https://westmeathgaa.ie/clubs/raharney-hurling-club/",
@@ -59130,7 +60276,8 @@
         "St. Brigids",
         "St. Brigids Westmeath",
         "St. Brigids Westmeath GAA",
-        "St Brigids"
+        "St Brigids",
+        "St Brigid's HC Westmeath"
       ],
       "sourceUrl": "https://westmeathgaa.ie/wp-content/uploads/2022/10/St-Brid.png",
       "sourcePage": "https://westmeathgaa.ie/clubs/st-brigids/",
@@ -59291,7 +60438,8 @@
         "St. Oliver Plunketts",
         "St. Oliver Plunketts Westmeath",
         "St. Oliver Plunketts Westmeath GAA",
-        "St O Plunketts"
+        "St O Plunketts",
+        "St Oliver Plunkett's Mullingar HC"
       ],
       "sourceUrl": "https://westmeathgaa.ie/wp-content/uploads/2022/10/St-OP.png",
       "sourcePage": "https://westmeathgaa.ie/clubs/st-o-plunketts/",
@@ -59635,7 +60783,8 @@
       "aliases": [
         "Buffers Alley Trans",
         "Buffers Alley Trans Wexford",
-        "Buffers Alley Trans Wexford GAA"
+        "Buffers Alley Trans Wexford GAA",
+        "Buffers Alley HC"
       ],
       "sourceUrl": "https://wexfordgaa.ie/wp-content/uploads/2022/09/Buffers-Alley-Trans.png",
       "sourcePage": "https://wexfordgaa.ie/clubs/",
@@ -59760,7 +60909,8 @@
       "aliases": [
         "Cloughbawn",
         "Cloughbawn Wexford",
-        "Cloughbawn Wexford GAA"
+        "Cloughbawn Wexford GAA",
+        "Cloughbawn HC"
       ],
       "sourceUrl": "https://wexfordgaa.ie/wp-content/uploads/2022/09/Cloughbawn.png",
       "sourcePage": "https://wexfordgaa.ie/clubs/",
@@ -59853,7 +61003,8 @@
       "aliases": [
         "Faythe Harriers",
         "Faythe Harriers Wexford",
-        "Faythe Harriers Wexford GAA"
+        "Faythe Harriers Wexford GAA",
+        "Faythe Harriers HC"
       ],
       "sourceUrl": "https://wexfordgaa.ie/wp-content/uploads/2022/09/Faythe-Harriers.png",
       "sourcePage": "https://wexfordgaa.ie/clubs/",
@@ -59884,7 +61035,8 @@
       "aliases": [
         "Ferns St. Aidans",
         "Ferns St. Aidans Wexford",
-        "Ferns St. Aidans Wexford GAA"
+        "Ferns St. Aidans Wexford GAA",
+        "Ferns St Aidans HC"
       ],
       "sourceUrl": "https://wexfordgaa.ie/wp-content/uploads/2022/09/Ferns-St.-Aidans.png",
       "sourcePage": "https://wexfordgaa.ie/clubs/",
@@ -59915,7 +61067,8 @@
       "aliases": [
         "Fr. ORegans Craanford",
         "Fr. ORegans Craanford Wexford",
-        "Fr. ORegans Craanford Wexford GAA"
+        "Fr. ORegans Craanford Wexford GAA",
+        "Craanford"
       ],
       "sourceUrl": "https://wexfordgaa.ie/wp-content/uploads/2022/09/Fr.-ORegans-Craanford.jpg",
       "sourcePage": "https://wexfordgaa.ie/clubs/",
@@ -59946,7 +61099,8 @@
       "aliases": [
         "Geraldine OHanarahans",
         "Geraldine OHanarahans Wexford",
-        "Geraldine OHanarahans Wexford GAA"
+        "Geraldine OHanarahans Wexford GAA",
+        "Geraldine O'Hanrahans"
       ],
       "sourceUrl": "https://wexfordgaa.ie/wp-content/uploads/2022/09/Geraldine-OHanarahans.png",
       "sourcePage": "https://wexfordgaa.ie/clubs/",
@@ -60010,7 +61164,8 @@
         "Gusserane",
         "Gusserane Wexford",
         "Gusserane Wexford GAA",
-        "Gusserane-O Rahillys GFC"
+        "Gusserane-O Rahillys GFC",
+        "Gusserane O'Rahilly's"
       ],
       "sourceUrl": "https://wexfordgaa.ie/wp-content/uploads/2022/09/gusserane.png",
       "sourcePage": "https://wexfordgaa.ie/clubs/",
@@ -60104,7 +61259,8 @@
       "aliases": [
         "Killanerin Ballyfad",
         "Killanerin Ballyfad Wexford",
-        "Killanerin Ballyfad Wexford GAA"
+        "Killanerin Ballyfad Wexford GAA",
+        "Ballyfad"
       ],
       "sourceUrl": "https://wexfordgaa.ie/wp-content/uploads/2022/09/Killanerin-Ballyfad.jpg",
       "sourcePage": "https://wexfordgaa.ie/clubs/",
@@ -60228,7 +61384,8 @@
       "aliases": [
         "Naomh Eanna",
         "Naomh Eanna Wexford",
-        "Naomh Eanna Wexford GAA"
+        "Naomh Eanna Wexford GAA",
+        "Naomh Eanna Gorey HC"
       ],
       "sourceUrl": "https://wexfordgaa.ie/wp-content/uploads/jet-form-builder/36e131af7d4e74aed508a7b6c625f2de/2023/03/Naomh-Eanna.png",
       "sourcePage": "https://wexfordgaa.ie/clubs/",
@@ -60259,7 +61416,8 @@
       "aliases": [
         "Oulart The Ballagh",
         "Oulart The Ballagh Wexford",
-        "Oulart The Ballagh Wexford GAA"
+        "Oulart The Ballagh Wexford GAA",
+        "Oulart the Ballagh HC"
       ],
       "sourceUrl": "https://wexfordgaa.ie/wp-content/uploads/2022/09/Oulart-The-Ballagh.png",
       "sourcePage": "https://wexfordgaa.ie/clubs/",
@@ -60386,7 +61544,8 @@
       "aliases": [
         "Rapparees Starlights",
         "Rapparees Starlights Wexford",
-        "Rapparees Starlights Wexford GAA"
+        "Rapparees Starlights Wexford GAA",
+        "Rapparees Starlights HC"
       ],
       "sourceUrl": "https://wexfordgaa.ie/wp-content/uploads/2023/02/Rapparees-Starlights.png",
       "sourcePage": "https://wexfordgaa.ie/clubs/",
@@ -60448,7 +61607,8 @@
       "aliases": [
         "Rathnure St. Annes",
         "Rathnure St. Annes Wexford",
-        "Rathnure St. Annes Wexford GAA"
+        "Rathnure St. Annes Wexford GAA",
+        "Rathnure HC"
       ],
       "sourceUrl": "https://wexfordgaa.ie/wp-content/uploads/2022/09/Rathnure-St.-Annes.png",
       "sourcePage": "https://wexfordgaa.ie/clubs/",
@@ -60480,7 +61640,8 @@
         "Sarsfields Trans",
         "Sarsfields Trans Wexford",
         "Sarsfields Trans Wexford GAA",
-        "Sarsfields GFC Wexford"
+        "Sarsfields GFC Wexford",
+        "Sarsfields"
       ],
       "sourceUrl": "https://wexfordgaa.ie/wp-content/uploads/2022/09/Sarsfields-Trans.png",
       "sourcePage": "https://wexfordgaa.ie/clubs/",
@@ -60511,7 +61672,8 @@
       "aliases": [
         "Shamrocks",
         "Shamrocks Wexford",
-        "Shamrocks Wexford GAA"
+        "Shamrocks Wexford GAA",
+        "Shamrocks Enniscorthy HC"
       ],
       "sourceUrl": "https://wexfordgaa.ie/wp-content/uploads/2022/09/Shamrocks.jpeg",
       "sourcePage": "https://wexfordgaa.ie/clubs/",
@@ -60575,7 +61737,8 @@
         "St. Abbans Adamstown",
         "St. Abbans Adamstown Wexford",
         "St. Abbans Adamstown Wexford GAA",
-        "St Abbans Adamstown GFC"
+        "St Abbans Adamstown GFC",
+        "Adamstown"
       ],
       "sourceUrl": "https://wexfordgaa.ie/wp-content/uploads/2023/02/St.-Abbans-Adamstown.png",
       "sourcePage": "https://wexfordgaa.ie/clubs/",
@@ -61977,7 +63140,8 @@
         "Newtown GAA Wicklow",
         "Newtown GAA Wicklow GAA",
         "Newtown Gaa",
-        "Newtown GFC"
+        "Newtown GFC",
+        "Newtownmountkennedy"
       ],
       "sourceUrl": "https://officialwicklowgaa.ie/wp-content/uploads/2018/08/newtown.png",
       "sourcePage": "https://officialwicklowgaa.ie/clubs/newtown-gaa/",
@@ -62010,7 +63174,8 @@
         "North District",
         "North District GFC Wicklow",
         "North District GFC Wicklow GAA",
-        "Wicklow"
+        "Wicklow",
+        "St Patricks GFC Wicklow"
       ],
       "sourceUrl": "https://www.clubinfo.ie/crests/clubs_large/487.jpg",
       "sourcePage": "https://www.clubinfo.ie/county/wicklow/",
@@ -62076,7 +63241,8 @@
         "Shillelagh-Coolboy",
         "Shillelagh-Coolboy GAA Wicklow",
         "Shillelagh-Coolboy GAA Wicklow GAA",
-        "Shillelagh Coolboy Gaa"
+        "Shillelagh Coolboy Gaa",
+        "Shillelagh"
       ],
       "sourceUrl": "https://officialwicklowgaa.ie/wp-content/uploads/2019/07/Shillelagh-Coolboy.jpg",
       "sourcePage": "https://officialwicklowgaa.ie/clubs/shillelagh-coolboy-gaa/",
