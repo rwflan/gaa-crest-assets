@@ -6,7 +6,6 @@ import {
   coverageJson,
   coverageMarkdown,
   namesMatch,
-  normaliseName,
   reportsRoot,
   rosterFile,
   STANDARDS,
@@ -83,7 +82,27 @@ export const computeCoverage = async (registry, discovery = {}) => {
     for (const code of CODES) {
       const source = county.sources[code];
       const registered = map.get(`${county.slug}/${code}`) ?? [];
-      const captured = discovery[`${county.slug}/${code}`];
+      // A code can be read from its directory and from a mirror archive;
+      // both discoveries count.
+      const capturedList = Object.entries(discovery)
+        .filter(
+          ([key]) =>
+            key === `${county.slug}/${code}` ||
+            key.startsWith(`${county.slug}/${code}-`),
+        )
+        .map(([, value]) => value);
+      const captured = capturedList.length
+        ? {
+            names: [
+              ...new Set(capturedList.flatMap((entry) => entry.names ?? [])),
+            ],
+            capturedAt: capturedList
+              .map((entry) => entry.capturedAt)
+              .filter(Boolean)
+              .sort()
+              .at(-1),
+          }
+        : undefined;
       const roster =
         source?.status === "imported"
           ? []
@@ -100,9 +119,8 @@ export const computeCoverage = async (registry, discovery = {}) => {
           !rosterMatched(name, registeredNames) &&
           !rosterMatched(name, countyNames),
       );
-      const discoveredSet = new Set(discoveredNames.map(normaliseName));
       const extra = registered
-        .filter((asset) => !discoveredSet.has(normaliseName(asset.name)))
+        .filter((asset) => !namesMatch(asset.name, discoveredNames))
         .map((asset) => asset.name);
       codes[code] = {
         status: source?.status ?? "pending",

@@ -1,5 +1,10 @@
 import { load } from "cheerio";
-import { absoluteUrl, cleanName, stripSizeSuffix } from "./util.mjs";
+import {
+  absoluteUrl,
+  cleanName,
+  confidentMatch,
+  stripSizeSuffix,
+} from "./util.mjs";
 
 const NOISE =
   /\b(sponsor|sponsors|tickets?|shop|store|newsletter|health|wellbeing|safeguarding|logo|app|partners?|gallery|facebook|twitter|instagram|youtube|fixtures|results|contact|about|home|login|register|membership|lottery|club kildare|county board|executive|officers|development|coaching|referees?|policies|documents?|forms?)\b/i;
@@ -34,13 +39,18 @@ const imageFrom = ($, element) => {
   return src;
 };
 
-const titleName = (value) =>
-  cleanName(
+const titleName = (value) => {
+  const name = cleanName(
     String(value ?? "")
       .replace(/[_-]+/g, " ")
       .replace(/\s*\d+$/, "")
       .replace(/\s+/g, " "),
   );
+  // Directory titles sometimes append "_logo" to the file-derived name; drop
+  // it when a multi-word club name remains ("Site Logo" stays noise).
+  const stripped = name.replace(/\s+logo$/i, "");
+  return stripped.includes(" ") ? stripped : name;
+};
 
 const nameFromImageUrl = (url) => {
   const file = decodeURIComponent(url.split("/").pop() ?? "").split("?")[0];
@@ -284,19 +294,63 @@ const flipBoxCrests = (html, { pageUrl, countyName }) => {
   return list;
 };
 
+/** Third-level sides sometimes share the archive; they are not clubs. */
+const COLLEGE_SIDES =
+  /^(CIT|UCC|UCD|UCG|NUIG|QUB|UU|DCU|TUD|DIT|MTU|SETU|ATU|TUS|MIC|TCD|RCSI)\b/i;
+
 /** Clubinfo.ie's county pages carry crest thumbnails with club names in alt text. */
 const clubinfoCrests = (html, { pageUrl, countyName }) => {
   const $ = load(html);
   const list = [];
   const seen = new Set();
-  $('img[src*="/crests/clubs_large/"]').each((_, element) => {
-    const image = $(element);
-    const src = imageFrom($, image);
-    const name = cleanName(image.attr("alt"));
+  const push = (src, name) => {
+    if (!name || COLLEGE_SIDES.test(name)) return;
     pushCandidate(
       list,
       seen,
       { name, url: absoluteUrl(src, pageUrl), pageUrl },
+      countyName,
+    );
+  };
+  const largeNames = [];
+  $("img").each((_, element) => {
+    const image = $(element);
+    const src = imageFrom($, image);
+    if (!src.includes("/crests/clubs_large/")) return;
+    const name = cleanName(image.attr("alt"));
+    if (name && !COLLEGE_SIDES.test(name)) largeNames.push(name);
+    push(src, name);
+  });
+  // Smaller hurling-section crests, for clubs without a large crest of their
+  // own in the same archive. The archive usually keeps a large variant of a
+  // small crest under the same id, so prefer it and fall back to the small
+  // file (recent small uploads are thumbnails below the size standard).
+  $("img").each((_, element) => {
+    const image = $(element);
+    const src = imageFrom($, image);
+    if (!src.includes("/crests/clubs/")) return;
+    const name = cleanName(image.attr("alt"));
+    if (
+      largeNames.some(
+        (large) =>
+          large.toLowerCase() === name.toLowerCase() ||
+          confidentMatch(name, [large]),
+      )
+    )
+      return;
+    if (!name || COLLEGE_SIDES.test(name)) return;
+    pushCandidate(
+      list,
+      seen,
+      {
+        name,
+        url: absoluteUrl(
+          src.replace("/crests/clubs/", "/crests/clubs_large/"),
+          pageUrl,
+        ),
+        fallbackUrl: absoluteUrl(src, pageUrl),
+        pageUrl,
+      },
       countyName,
     );
   });

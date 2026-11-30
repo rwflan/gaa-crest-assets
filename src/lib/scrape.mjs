@@ -5,6 +5,7 @@ import {
   countyBySlug,
   counties,
 } from "../../sources/counties.mjs";
+import { curatedAliasesFor } from "../../sources/aliases.mjs";
 import { extractCandidates } from "./extract.mjs";
 import { fetchBuffer, fetchText } from "./http.mjs";
 import { normaliseCrest, UnusableImageError } from "./image.mjs";
@@ -130,6 +131,7 @@ const storeCandidate = async ({ registry, candidate, source, slug, force }) => {
     kind: "club",
     county: county.slug,
     code,
+    sourceId: source.id ?? code,
     name: candidate.name,
     aliases: [
       ...new Set(
@@ -137,6 +139,7 @@ const storeCandidate = async ({ registry, candidate, source, slug, force }) => {
           ...aliasesFor(candidate.name, county.name, code),
           aliasFromSlug(candidate.pageUrl ?? candidate.slugHint),
           ...(candidate.aliases ?? []),
+          ...curatedAliasesFor(county.slug, code, candidate.name),
         ].filter(Boolean),
       ),
     ],
@@ -288,7 +291,7 @@ export const scrape = async ({
       log(`  failed to read directory: ${error.message}`);
       continue;
     }
-    discovery[`${county.slug}/${code}`] = {
+    discovery[`${county.slug}/${source.id ?? code}`] = {
       status: "ready",
       source: source.url,
       sourceId: source.id ?? source.code,
@@ -333,7 +336,15 @@ export const scrape = async ({
         );
         if (duplicate) {
           duplicate.aliases = [
-            ...new Set([...(duplicate.aliases ?? []), candidate.name]),
+            ...new Set([
+              ...(duplicate.aliases ?? []),
+              candidate.name,
+              ...curatedAliasesFor(
+                duplicate.county,
+                duplicate.code,
+                duplicate.name,
+              ),
+            ]),
           ];
           keep.add(duplicate.id);
           sourceSkipped += 1;
@@ -348,6 +359,7 @@ export const scrape = async ({
               ...aliasesFor(candidate.name, county.name, code),
               aliasFromSlug(candidate.pageUrl ?? candidate.slugHint),
               ...(candidate.aliases ?? []),
+              ...curatedAliasesFor(county.slug, code, candidate.name),
             ].filter(Boolean),
           ),
         ];
@@ -393,12 +405,14 @@ export const scrape = async ({
       !source.skipDuplicates &&
       failures.every((entry) => !entry.startsWith(`${county.slug}/${code}`))
     ) {
+      const runningId = source.id ?? code;
       const removed = removeAssets(
         registry,
         (asset) =>
           asset.kind === "club" &&
           asset.county === county.slug &&
           asset.code === code &&
+          assetSourceId(asset, county.sources[code]) === runningId &&
           !keep.has(asset.id),
       );
       for (const asset of removed)
@@ -449,6 +463,22 @@ export const scrape = async ({
     return { written, skipped, failures, registry };
   }
   return { written, skipped, failures, registry };
+};
+
+/**
+ * Which source owns an asset for pruning. Mirror sources (the Clubinfo.ie
+ * archives) are additive: a rescan of the main directory must never delete
+ * their assets, and a mirror rescan must never delete the main directory's.
+ * Assets stored before source IDs existed are attributed by their source
+ * page: a Clubinfo.ie page under a non-Clubinfo main source is a mirror
+ * asset.
+ */
+export const assetSourceId = (asset, mainSource) => {
+  if (asset.sourceId) return asset.sourceId;
+  if (mainSource?.adapter === "clubinfo-crests") return asset.code;
+  if (/clubinfo\.ie/i.test(asset.sourcePage ?? ""))
+    return `${asset.code}-clubinfo`;
+  return asset.code;
 };
 
 export const countySlugs = counties.map((county) => county.slug);
