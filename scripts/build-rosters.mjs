@@ -47,7 +47,15 @@ $("section").each((_, element) => {
     .find("div.div-col li")
     .map((__, item) => stripCode($(item).text()))
     .get()
-    .filter((name) => name && !/defunct|amalgamation/i.test(name));
+    .filter(
+      (name) =>
+        name &&
+        !/defunct|amalgamation|camogie|ladies|divisional|district/i.test(
+          name,
+        ) &&
+        !name.includes(",") &&
+        !/\(.*\)/.test(name),
+    );
   if (names.length) byCounty.set(county.slug, names);
 });
 
