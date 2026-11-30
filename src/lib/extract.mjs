@@ -246,6 +246,63 @@ const wordpressImageFilenames = (html, { pageUrl, countyName, source }) => {
   return list;
 };
 
+/** Crests published as CSS background images in WPBakery flip boxes. */
+const flipBoxCrests = (html, { pageUrl, countyName }) => {
+  const $ = load(html);
+  const list = [];
+  const seen = new Set();
+  $(".ts-flip-back-title").each((_, title) => {
+    const element = $(title).closest(".flip-container-main");
+    const name = cleanName($(title).text());
+    if (!name) return;
+    let url = "";
+    const image = $(element)
+      .find("img.ts-font-icon, img")
+      .filter((_, node) =>
+        /wp-content\/uploads/i.test(String($(node).attr("src") ?? "")),
+      )
+      .first();
+    if (image.length) url = String(image.attr("src"));
+    if (!url)
+      $(element)
+        .find("[style]")
+        .each((__, node) => {
+          const style = String($(node).attr("style") ?? "");
+          const match = style.match(/url\(["']?([^"')]+)["']?\)/i);
+          if (match && /wp-content\/uploads/i.test(match[1])) {
+            url = match[1];
+            return false;
+          }
+        });
+    pushCandidate(
+      list,
+      seen,
+      { name, url: absoluteUrl(url, pageUrl), pageUrl },
+      countyName,
+    );
+  });
+  return list;
+};
+
+/** Clubinfo.ie's county pages carry crest thumbnails with club names in alt text. */
+const clubinfoCrests = (html, { pageUrl, countyName }) => {
+  const $ = load(html);
+  const list = [];
+  const seen = new Set();
+  $('img[src*="/crests/clubs_large/"]').each((_, element) => {
+    const image = $(element);
+    const src = imageFrom($, image);
+    const name = cleanName(image.attr("alt"));
+    pushCandidate(
+      list,
+      seen,
+      { name, url: absoluteUrl(src, pageUrl), pageUrl },
+      countyName,
+    );
+  });
+  return list;
+};
+
 const nextClubCards = (html, { pageUrl, countyName }) => {
   const $ = load(html);
   const list = [];
@@ -295,6 +352,8 @@ export const ADAPTERS = {
   "antrim-assets": antrimAssets,
   "next-club-cards": nextClubCards,
   "wp-image-filenames": wordpressImageFilenames,
+  "flip-box-crests": flipBoxCrests,
+  "clubinfo-crests": clubinfoCrests,
   manual,
 };
 

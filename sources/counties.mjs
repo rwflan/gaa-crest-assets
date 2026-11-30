@@ -71,8 +71,11 @@ export const counties = [
         "https://carlowgaa.ie/clubs/",
         "Carlow GAA club directory",
         {
-          partial: true,
-          note: "Only clubs that publish artwork on the county page are listed; the remaining clubs still need an artwork source.",
+          pages: [
+            "https://carlowgaa.ie/clubs/page/2/?et_blog",
+            "https://carlowgaa.ie/clubs/page/3/?et_blog",
+            "https://carlowgaa.ie/clubs/page/4/?et_blog",
+          ],
         },
       ),
       lgfa: pending("Official Carlow LGFA domain not yet identified."),
@@ -134,7 +137,14 @@ export const counties = [
     province: "Ulster",
     legacyPrefix: "derry",
     sources: {
-      gaa: pending("Derry GAA club directory URL not yet identified."),
+      gaa: source(
+        "clubinfo-crests",
+        "https://www.clubinfo.ie/county/derry/",
+        "Clubinfo.ie Derry club crest directory",
+        {
+          note: "Third-party crest archive; each asset records its exact source image.",
+        },
+      ),
       lgfa: pending("Official Derry LGFA domain not yet identified."),
       camogie: pending("Official Derry camogie domain not yet identified."),
     },
@@ -318,8 +328,13 @@ export const counties = [
     province: "Munster",
     legacyPrefix: "limerick",
     sources: {
-      gaa: pending(
-        "Limerick GAA club directory does not publish crest artwork.",
+      gaa: source(
+        "clubinfo-crests",
+        "https://www.clubinfo.ie/county/limerick/",
+        "Clubinfo.ie Limerick club crest directory",
+        {
+          note: "Third-party crest archive; each asset records its exact source image.",
+        },
       ),
       lgfa: pending("Official Limerick LGFA domain not yet identified."),
       camogie: pending("Official Limerick camogie domain not yet identified."),
@@ -332,8 +347,10 @@ export const counties = [
     province: "Leinster",
     legacyPrefix: "longford",
     sources: {
-      gaa: pending(
-        "Longford GAA club directory does not publish crest artwork.",
+      gaa: source(
+        "flip-box-crests",
+        "https://longfordgaa.ie/longford-clubs/",
+        "Longford GAA club directory",
       ),
       lgfa: source(
         "wp-image-filenames",
@@ -351,7 +368,14 @@ export const counties = [
     province: "Leinster",
     legacyPrefix: "louth",
     sources: {
-      gaa: pending("Louth GAA club directory URL not yet identified."),
+      gaa: source(
+        "clubinfo-crests",
+        "https://www.clubinfo.ie/county/louth/",
+        "Clubinfo.ie Louth club crest directory",
+        {
+          note: "Third-party crest archive; each asset records its exact source image.",
+        },
+      ),
       lgfa: pending("Official Louth LGFA domain not yet identified."),
       camogie: pending("Official Louth camogie domain not yet identified."),
     },
@@ -625,13 +649,63 @@ export const counties = [
   },
 ];
 
+const clubinfoMirrorSlugs = [
+  "antrim",
+  "armagh",
+  "carlow",
+  "cavan",
+  "clare",
+  "cork",
+  "donegal",
+  "down",
+  "dublin",
+  "fermanagh",
+  "kildare",
+  "kerry",
+  "laois",
+  "meath",
+  "monaghan",
+  "offaly",
+  "tipperary",
+  "tyrone",
+  "waterford",
+  "wexford",
+  "westmeath",
+  "wicklow",
+];
+
+for (const county of counties) {
+  if (!clubinfoMirrorSlugs.includes(county.slug)) continue;
+  county.mirrors = [
+    {
+      code: "gaa",
+      id: "gaa-clubinfo",
+      mirror: true,
+      mirror: true,
+      ...source(
+        "clubinfo-crests",
+        `https://www.clubinfo.ie/county/${county.slug}/`,
+        `Clubinfo.ie ${county.name} club crest directory`,
+        {
+          skipDuplicates: true,
+          note: "Third-party crest archive; duplicates of register entries are skipped.",
+        },
+      ),
+    },
+  ];
+}
+
 export const countyBySlug = new Map(
   counties.map((county) => [county.slug, county]),
 );
 
-export const configuredSources = () =>
-  counties.flatMap((county) =>
+export const configuredSources = () => [
+  ...counties.flatMap((county) =>
     Object.entries(county.sources)
       .filter(([, entry]) => entry?.status === "ready")
-      .map(([code, entry]) => ({ ...entry, county, code })),
-  );
+      .map(([code, entry]) => ({ ...entry, county, code, id: code })),
+  ),
+  ...counties.flatMap((county) =>
+    (county.mirrors ?? []).map((entry) => ({ ...entry, county })),
+  ),
+];

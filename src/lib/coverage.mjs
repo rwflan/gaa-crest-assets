@@ -5,58 +5,14 @@ import {
   CODES,
   coverageJson,
   coverageMarkdown,
+  namesMatch,
+  normaliseName,
   reportsRoot,
   rosterFile,
   STANDARDS,
 } from "./util.mjs";
 
-const normaliseName = (value) =>
-  String(value ?? "")
-    .toLowerCase()
-    .replace(/['’`]/g, "")
-    .normalize("NFKD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .replace(/[^a-z0-9]+/g, " ")
-    .trim();
-
-const CLUB_SUFFIXES = new Set([
-  "gaa",
-  "gac",
-  "clg",
-  "gfc",
-  "hc",
-  "lgfa",
-  "lgfc",
-  "camogie",
-  "club",
-]);
-
-const tokensFor = (value) =>
-  normaliseName(value)
-    .split(" ")
-    .filter((token) => token.length > 1 && !CLUB_SUFFIXES.has(token))
-    // "St Mary's" and "St Marys" are the same club in fixture feeds.
-    .map((token) =>
-      token.length > 2 && !token.endsWith("ss")
-        ? token.replace(/s$/, "")
-        : token,
-    );
-
-/** Match an external roster name against registered names and aliases. */
-const rosterMatched = (name, registered) => {
-  const left = tokensFor(name);
-  if (!left.length) return true;
-  return registered.some((candidate) => {
-    const right = tokensFor(candidate);
-    if (right.length < 2 || left.length < 2) {
-      return normaliseName(name) === normaliseName(candidate);
-    }
-    return (
-      left.every((token) => right.includes(token)) ||
-      right.every((token) => left.includes(token))
-    );
-  });
-};
+const rosterMatched = namesMatch;
 
 const loadRosters = async () => {
   try {

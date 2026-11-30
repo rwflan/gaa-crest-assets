@@ -37,6 +37,7 @@ pnpm test
 | `dist/crests/README.md`     | generated standards, coverage and source summary               |
 | `sources/counties.mjs`      | the county/code source register and adapters                   |
 | `sources/rosters.json`      | external club names used to report gaps                        |
+| `sources/counties.mjs`      | also lists duplicate-checked third-party mirror directories    |
 | `src/lib/`                  | fetch, extract, normalise, register, coverage and validation   |
 | `reports/coverage.md`       | generated county-by-code coverage report                       |
 | `PLAN.md`                   | the rollout plan this pipeline implements                      |

@@ -3,6 +3,7 @@ import { test } from "node:test";
 import sharp from "sharp";
 import { extractCandidates, isNoiseName } from "../src/lib/extract.mjs";
 import { normaliseCrest } from "../src/lib/image.mjs";
+import { confidentMatch } from "../src/lib/util.mjs";
 import {
   aliasFromSlug,
   aliasesFor,
@@ -228,4 +229,48 @@ test("upload images without alt text yield a readable club name", () => {
     candidates[0].url,
     "https://longfordlgfa.ie/wp-content/uploads/2025/01/ballymore-lgfa.jpg",
   );
+});
+
+test("Clubinfo county pages pair crest thumbnails with club names", () => {
+  const html = `<img src="/crests/clubs_large/197.jpg" alt="Cooley Kickhams GFC" />`;
+  const candidates = extractCandidates(
+    {
+      adapter: "clubinfo-crests",
+      url: "https://www.clubinfo.ie/county/louth/",
+      countyName: "Louth",
+    },
+    html,
+  );
+  assert.equal(candidates.length, 1);
+  assert.equal(candidates[0].name, "Cooley Kickhams GFC");
+  assert.equal(
+    candidates[0].url,
+    "https://www.clubinfo.ie/crests/clubs_large/197.jpg",
+  );
+});
+
+test("flip boxes expose a crest image and a club heading", () => {
+  const html = `
+    <div class="flip-container-main">
+      <img src="https://longfordgaa.ie/wp-content/uploads/Abbeylara.png" class="ts-font-icon" />
+      <h2 class="ts-flip-back-title">Abbeylara</h2>
+    </div>`;
+  const candidates = extractCandidates(
+    {
+      adapter: "flip-box-crests",
+      url: "https://longfordgaa.ie/longford-clubs/",
+      countyName: "Longford",
+    },
+    html,
+  );
+  assert.deepEqual(
+    candidates.map((entry) => entry.name),
+    ["Abbeylara"],
+  );
+  assert.match(candidates[0].url, /Abbeylara\.png$/);
+});
+
+test("a longer external name is recognised as the same club", () => {
+  assert.ok(confidentMatch("Ballybay Pearse Brothers GFC", ["Ballybay"]));
+  assert.ok(!confidentMatch("Newtown Blues", ["St Mary's"]));
 });
