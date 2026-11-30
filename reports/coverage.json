@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T14:47:24.408Z",
+  "generatedAt": "2026-11-30T15:36:27.091Z",
   "standards": {
     "crestMaxPixels": 192,
     "postCanvasPixels": 112,
@@ -20,7 +20,7 @@
     },
     "readySources": 34,
     "pendingSources": 59,
-    "gaps": 324,
+    "gaps": 291,
     "unscopedClubs": 0
   },
   "counties": [
@@ -35,7 +35,7 @@
           "source": "https://antrim.gaa.ie/clubs/",
           "adapter": "antrim-assets",
           "registered": 52,
-          "discovered": 71,
+          "discovered": 59,
           "missing": [
             "Cardinal O'Donnell's",
             "Ballymoney",
@@ -47,16 +47,13 @@
             "McQuillan's",
             "Michael Dwyer's",
             "Na Fuiseoige",
-            "Naomh Mhuire, Aghagallon",
             "Oisín Glenariff",
             "Sean Martin's",
             "Sean McDermott's",
             "Sean Stinson's",
-            "Shane O'Neill's, Glenarm",
-            "St Enda's",
-            "Wolfe Tones GAC, Greencastle"
+            "St Enda's"
           ],
-          "rosterCount": 57,
+          "rosterCount": 45,
           "extra": [
             "All Saints GAC",
             "Ardoyne Kickhams GAC",
@@ -143,18 +140,13 @@
           "source": "https://armaghgaa.net/clubs/",
           "adapter": "wp-image-title",
           "registered": 51,
-          "discovered": 99,
+          "discovered": 68,
           "missing": [
-            "Annaghmore Pearses Gaelic Football Club (GFC)",
             "Ballyhegan Davitts",
-            "St Brenda's Camogie Club, Ballymacnab",
-            "St Patrick's, Carrickcruppen",
             "Clady Sean South's",
-            "Shane O'Neill's, Camloch",
             "Clonmore Robert Emmet's",
             "Collegeland O'Rahilly's",
             "Crosmaglen Rangers",
-            "Derrymacash St Enda's Camogie Club",
             "Derrynoose St Mochua's",
             "Dorsey Emmet's",
             "Dromintee St Patrick's",
@@ -162,16 +154,13 @@
             "Granemore St Mary's",
             "Keady Michael Dwyer's",
             "Lurgan Clan na Gael",
-            "St Joseph's Camogie Club, Madden",
             "Maghery Sean MacDermott's GAC",
-            "Middletown Eoghan Ruadh (football), Na Fianna (hurling), St John's (camogie)",
             "Mullaghbawn Cuchullian's",
             "Mullabrack O'Donovan Rossa",
             "Poyntzpass Redmond O'Hanlon's",
             "Silverbridge Harps",
             "Tullysaran O'Connell's",
             "Bessbrook Geraldines",
-            "William O'Brien's, Camloch",
             "Carnally William Orr's",
             "CBS Armagh Past Pupils Union",
             "Clonalig Dillons",
@@ -183,18 +172,10 @@
             "Culloville Sons of O'Connell",
             "Culloville William O'Brien's",
             "Crossmaglen Plunketts",
-            "Kevin Barry's, Cullyhanna",
-            "Michael Davitts, Lurgan",
             "Jonesboro Border Rangers",
-            "Mobane",
-            "O'Donnell's, Armagh",
-            "Phelim Brady's, Darkley",
-            "Red Hands, Armagh",
-            "Red Hands, Crossmaglen",
-            "Tom Williams GFC, Cullyhanna-Dorsey",
-            "Young Ireland, Armagh"
+            "Mobane"
           ],
-          "rosterCount": 78,
+          "rosterCount": 47,
           "extra": [
             "An Port Mor",
             "Annaghmore",
@@ -230,6 +211,7 @@
             "SILVERBRIDGE bg",
             "St Malachys HC",
             "St Michael's Killean (2)",
+            "St Michaels Newtownhamilton",
             "St Patrick's Cullyhannan",
             "St Pauls",
             "St Peters",
@@ -377,14 +359,12 @@
           "source": "https://clare.gaa.ie/clubs/",
           "adapter": "wordpress-cards",
           "registered": 54,
-          "discovered": 68,
+          "discovered": 56,
           "missing": [
             "Ballyvaughan-Fanore",
-            "Kilkee-Bealaha",
-            "O'Curry's, Doonaha",
-            "Wolfe Tones, Shannon"
+            "Kilkee-Bealaha"
           ],
-          "rosterCount": 52,
+          "rosterCount": 40,
           "extra": [
             "Ballyvaughan",
             "Éire Óg Inis",
@@ -396,6 +376,9 @@
             "Shannon Gaels",
             "Smith O’Briens",
             "St. Breckan’s",
+            "St Josephs Miltown Malbay",
+            "St Josephs Doora Barefield",
+            "St Senans Kilkee",
             "The Banner",
             "Wolfe Tones na Sionna"
           ],
@@ -589,20 +572,20 @@
           "source": "https://donegalgaa.ie/clubs/",
           "adapter": "wordpress-cards",
           "registered": 40,
-          "discovered": 57,
+          "discovered": 47,
           "missing": [
-            "Red Hughs, Killygordon",
             "Seán Mac Cumhaill's",
             "Setanta",
             "Burt",
-            "Naomh Pádraig, Muff",
             "Naomh Colmcille"
           ],
-          "rosterCount": 40,
+          "rosterCount": 30,
           "extra": [
             "Ard An Ratha",
+            "Aodh Ruadh Ballyshannon",
             "Beart",
             "Buncranncha",
+            "Realt na Mara Bundoran",
             "Carndomhnaigh",
             "Na Dúnaibh",
             "Gaeil Fhanada",
@@ -618,6 +601,7 @@
             "Naomh Padraig Uisce Chaoin",
             "Naomh Colmchille",
             "Naomh Muire Íochtar Na Rosann",
+            "Naomh Padraig Lifford",
             "Paite Gabha",
             "Red Hughs Killygordan",
             "Roibéard Eiméid",
@@ -665,7 +649,7 @@
           "source": "https://downgaa.net/clubs/",
           "adapter": "wordpress-cards",
           "registered": 49,
-          "discovered": 66,
+          "discovered": 65,
           "missing": [
             "Killyleagh",
             "John Mitchel",
@@ -673,7 +657,7 @@
             "Newry Bosco",
             "Warrenpoint"
           ],
-          "rosterCount": 50,
+          "rosterCount": 49,
           "extra": [
             "Achadh Líos Na Finne CLG",
             "Burren",
@@ -718,17 +702,16 @@
           "source": "https://www.dublingaa.ie/mens-football/all-clubs",
           "adapter": "next-club-cards",
           "registered": 96,
-          "discovered": 120,
+          "discovered": 86,
           "missing": [
             "Ballinteer Saint Johns Dublin 16",
             "Ballyfermot de la Salle Dublin 10",
             "O'Dywers Balbriggan N. Co Dublin",
             "Parnells Coolock Dublin 5",
             "Réalt Dearg Drimnagh /Long Mile Road",
-            "St Finnian's (Newcastle) S. Co Dublin",
             "St Joseph's/OCB Sherrif St-North Wall Dublin 1"
           ],
-          "rosterCount": 87,
+          "rosterCount": 53,
           "extra": [
             "Ballinteer St. Johns",
             "Ballyboden St. Endas",
@@ -851,9 +834,9 @@
           "source": "https://fermanagh.gaa.ie/clubs/",
           "adapter": "wordpress-cards",
           "registered": 25,
-          "discovered": 34,
+          "discovered": 33,
           "missing": [],
-          "rosterCount": 23,
+          "rosterCount": 22,
           "extra": [
             "Aghadrumsee St. Macartan’s CLG",
             "Erne Gaels",
@@ -931,18 +914,14 @@
           "source": "https://kerrygaa.ie/clubs/",
           "adapter": "wordpress-cards",
           "registered": 75,
-          "discovered": 100,
+          "discovered": 88,
           "missing": [
-            "St Kieran's (divisional team)",
             "Crotta O'Neill's",
             "St Patrick's",
-            "Derrynane (Now Sneem-Derrynane)",
             "Renard",
-            "Sneem (Now Sneem-Derrynane)",
-            "Tralee (divisional team)",
             "St. Patrick's Blennerville"
           ],
-          "rosterCount": 80,
+          "rosterCount": 68,
           "extra": [
             "Crotta O Neills",
             "Derrynane",
@@ -1052,12 +1031,12 @@
           "source": "https://kilkennygaa.ie/clubs/",
           "adapter": "wordpress-cards",
           "registered": 41,
-          "discovered": 41,
+          "discovered": 40,
           "missing": [
             "Fenians Johnstown",
             "Rower–Inistiogue"
           ],
-          "rosterCount": 41,
+          "rosterCount": 40,
           "extra": [
             "Shamrocks Ballyhale",
             "Blacks and Whites",
@@ -1102,18 +1081,18 @@
           "source": "https://laoisgaa.ie/clubs/",
           "adapter": "wordpress-cards",
           "registered": 49,
-          "discovered": 64,
+          "discovered": 62,
           "missing": [
             "Abbeyleix",
-            "St Fintan's, Colt",
             "Tinnahinch"
           ],
-          "rosterCount": 47,
+          "rosterCount": 45,
           "extra": [
             "Borris-in-Ossory-Kilcotton",
             "Colt",
             "Colt Shanahoe",
             "Park Ratheniska-Timahoe",
+            "St Fintan’s Mountrath",
             "St Lazerian’s Abbeyleix"
           ],
           "capturedAt": "2026-11-30T14:46:59.033Z"
@@ -1191,7 +1170,7 @@
           "source": "https://www.clubinfo.ie/county/limerick/",
           "adapter": "clubinfo-crests",
           "registered": 12,
-          "discovered": 80,
+          "discovered": 78,
           "missing": [
             "Abbey Sarsfields",
             "Ballinacurra Gaels",
@@ -1202,7 +1181,6 @@
             "Mungret/St Paul's",
             "Old Christians",
             "Patrickswell",
-            "Treaty Gaels Camogie Club",
             "Ahane",
             "Ballybricken",
             "Caherconlish",
@@ -1250,7 +1228,7 @@
             "Templeglantine",
             "Tournafulla"
           ],
-          "rosterCount": 68,
+          "rosterCount": 66,
           "extra": [],
           "capturedAt": "2026-11-30T14:43:00.577Z"
         },
@@ -1329,7 +1307,7 @@
           "source": "https://www.clubinfo.ie/county/louth/",
           "adapter": "clubinfo-crests",
           "registered": 14,
-          "discovered": 55,
+          "discovered": 54,
           "missing": [
             "Annaghminnon Rovers",
             "Na Piarsaigh/Blackrock",
@@ -1360,7 +1338,7 @@
             "Westerns",
             "Wolfe Tones"
           ],
-          "rosterCount": 41,
+          "rosterCount": 40,
           "extra": [],
           "capturedAt": "2026-11-30T14:43:04.507Z"
         },
@@ -1434,13 +1412,14 @@
           "source": "https://meath.gaa.ie/clubs/",
           "adapter": "wordpress-cards",
           "registered": 60,
-          "discovered": 79,
+          "discovered": 78,
           "missing": [],
-          "rosterCount": 60,
+          "rosterCount": 59,
           "extra": [
             "Drumbaragh Emmets",
             "Eastern Gaels",
-            "O’Mahony’s"
+            "O’Mahony’s",
+            "St. Peter’s Dunboyne"
           ],
           "capturedAt": "2026-11-30T14:46:59.633Z"
         },
@@ -1733,11 +1712,10 @@
           "source": "https://tyronegaa.ie/clubs/",
           "adapter": "wordpress-cards",
           "registered": 56,
-          "discovered": 88,
+          "discovered": 83,
           "missing": [
             "Aghaloo O'Neill's",
             "Aghyaran St Davog's",
-            "Badoney Ladies GFC",
             "Camowen Gaels HC",
             "Dromore Naomh Eoin HC",
             "Eskra Emmets",
@@ -1754,11 +1732,10 @@
             "Knocknagor CC",
             "Moy Phelim Roe GAC",
             "Newtownstewart St Eugene's",
-            "Pearse Óg GAC, Leckpatrick",
             "Trillick MacDonagh's GFC",
             "Trillick Red Hands GFC"
           ],
-          "rosterCount": 69,
+          "rosterCount": 64,
           "extra": [
             "Aghaloo Ó Neills",
             "Aghyaran Saint Davogs",
@@ -1775,6 +1752,7 @@
             "Loughmacroy St Teresas",
             "Naomh Columcille",
             "Naomh Eoghan",
+            "Owen Roe O’Neills Leckpatrick",
             "Strabane Shamrocks"
           ],
           "capturedAt": "2026-11-30T14:47:00.231Z"
@@ -1971,7 +1949,7 @@
           "source": "https://wexfordgaa.ie/clubs/",
           "adapter": "wp-image-filenames",
           "registered": 47,
-          "discovered": 60,
+          "discovered": 57,
           "missing": [
             "Adamstown",
             "Ballyfad",
@@ -1989,7 +1967,7 @@
             "Sarsfields",
             "St Mary's Maudlintown"
           ],
-          "rosterCount": 47,
+          "rosterCount": 44,
           "extra": [
             "Buffers Alley Trans",
             "Fr. ORegans Craanford",
@@ -2004,9 +1982,11 @@
             "Rathgarogue Cushinstown",
             "Sarsfields Trans",
             "St. Abbans Adamstown",
+            "St. Annes Rathangan",
             "St. Johns Volunteers",
             "St Martins New Trans",
             "St. Marys Maudlinstown",
+            "St. Mogues Fethard",
             "St. Patricks"
           ],
           "capturedAt": "2026-11-30T14:47:03.242Z"
@@ -2044,14 +2024,13 @@
           "source": "https://officialwicklowgaa.ie/clubs/",
           "adapter": "wordpress-cards",
           "registered": 39,
-          "discovered": 54,
+          "discovered": 53,
           "missing": [
-            "Arklow Geraldines, Ballmoney",
             "Lacken",
             "Newtownmountkennedy",
             "Shillelagh"
           ],
-          "rosterCount": 39,
+          "rosterCount": 38,
           "extra": [
             "An Tóchar GAA",
             "Annacurra GAA",
