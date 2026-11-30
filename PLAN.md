@@ -66,10 +66,16 @@ the second added a further 550 from 11 more sources (Clare, Dublin,
 Fermanagh, Meath, Offaly, Waterford, Wexford and Wicklow GAA, plus Antrim,
 Longford and Meath LGFA). The library now holds 1,873 club crests.
 
+A third pass added a further 139 crests: Carlow's remaining directory pages
+(18), Longford's CSS crest tiles (22), and Clubinfo.ie crest archives for
+Louth, Derry, Limerick and 23 other counties with duplicate checking (99).
+The library now holds 2,012 club crests.
+
 `reports/coverage.md` is generated from both the source register and
 `sources/rosters.json`, an external list of affiliated clubs used only to
-name gaps. It lists 412 clubs still without a crest, including 18 in Carlow,
-19 in Antrim and the 41 Derry clubs whose board publishes no artwork.
+name gaps. It lists 324 clubs still without a crest, mostly clubs whose board
+publishes no artwork or whose name in the external roster differs from the
+name used by the county directory.
 
 Counties that share the same county-board platform are handled by one adapter,
 which is why the Leinster and Ulster phases move quickly: the WordPress club

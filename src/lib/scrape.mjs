@@ -17,10 +17,12 @@ import {
   writeDocs,
 } from "./registry.mjs";
 import {
+  absoluteUrl,
   aliasFromSlug,
   aliasesFor,
   clubsRoot,
   codeLabel,
+  confidentMatch,
   CODES,
   reportsRoot,
   sha256,
@@ -174,6 +176,32 @@ const readDiscovery = async () => {
   }
 };
 
+/** WordPress club directories put later clubs on /page/2/, /page/3/ etc. */
+const discoverPages = (html, page, limit) => {
+  const origin = new URL(page).origin;
+  const basePath = new URL(page).pathname.replace(/\/?$/, "");
+  const found = new Set();
+  for (const match of html.matchAll(
+    /href=["']([^"']*\/page\/\d+\/?(?:[?#][^"']*)?)["']/gi,
+  )) {
+    const url = absoluteUrl(match[1], page);
+    try {
+      const parsed = new URL(url);
+      if (parsed.origin !== origin) continue;
+      if (!parsed.pathname.startsWith(`${basePath}/page/`)) continue;
+      found.add(url);
+    } catch {
+      // Ignore malformed hrefs.
+    }
+  }
+  return [...found]
+    .sort((left, right) => {
+      const number = (value) => Number(value.match(/\/page\/(\d+)/)?.[1] ?? 0);
+      return number(left) - number(right);
+    })
+    .slice(0, limit);
+};
+
 export const scrape = async ({
   countySlugs = [],
   codes = [],
@@ -190,12 +218,16 @@ export const scrape = async ({
   for (const slug of wantedCounties)
     if (!countyBySlug.has(slug)) throw new Error(`unknown county "${slug}"`);
   for (const code of wantedCodes)
-    if (!CODES.includes(code)) throw new Error(`unknown code "${code}"`);
+    if (![...CODES, "gaa-clubinfo"].includes(code))
+      throw new Error(`unknown code "${code}"`);
 
   const sources = configuredSources().filter(
     (source) =>
       (wantedCounties.size === 0 || wantedCounties.has(source.county.slug)) &&
-      (wantedCodes.size === 0 || wantedCodes.has(source.code)),
+      (wantedCodes.size === 0 ||
+        wantedCodes.has(source.code) ||
+        wantedCodes.has(source.id)) &&
+      (!source.mirror || wantedCodes.size === 0 || wantedCodes.has(source.id)),
   );
   if (!sources.length)
     throw new Error(
@@ -221,11 +253,29 @@ export const scrape = async ({
       `\n${county.name} ${codeLabel(code)} — ${source.label}\n  ${source.url}`,
     );
     let candidates;
+    let pages = [source.url];
     try {
-      const html = await fetchText(source.url, { force });
+      pages = [source.url, ...(source.pages ?? [])];
+      const discovered = [];
+      const visited = new Set();
+      const maxPages = source.maxPages ?? 12;
+      for (
+        let index = 0;
+        index < pages.length && visited.size < maxPages;
+        index += 1
+      ) {
+        const page = pages[index];
+        if (visited.has(page)) continue;
+        visited.add(page);
+        const html = await fetchText(page, { force });
+        discovered.push(...extractCandidates({ ...source, url: page }, html));
+        for (const next of discoverPages(html, source.url, maxPages)) {
+          if (!visited.has(next) && !pages.includes(next)) pages.push(next);
+        }
+      }
       candidates = dedupeCandidates(
         [
-          ...extractCandidates(source, html),
+          ...discovered,
           ...(source.extraClubs ?? []).map((club) => ({
             ...club,
             pageUrl: club.pageUrl ?? source.url,
@@ -241,6 +291,8 @@ export const scrape = async ({
     discovery[`${county.slug}/${code}`] = {
       status: "ready",
       source: source.url,
+      sourceId: source.id ?? source.code,
+      pages,
       capturedAt: new Date().toISOString(),
       names: candidates.map((candidate) => candidate.name).sort(),
     };
@@ -269,6 +321,25 @@ export const scrape = async ({
           asset.code === code &&
           asset.name.toLowerCase() === candidate.name.toLowerCase(),
       );
+      if (!existing && source.skipDuplicates) {
+        const duplicate = registry.assets.find(
+          (asset) =>
+            asset.kind === "club" &&
+            asset.county === county.slug &&
+            confidentMatch(candidate.name, [
+              asset.name,
+              ...(asset.aliases ?? []),
+            ]),
+        );
+        if (duplicate) {
+          duplicate.aliases = [
+            ...new Set([...(duplicate.aliases ?? []), candidate.name]),
+          ];
+          keep.add(duplicate.id);
+          sourceSkipped += 1;
+          continue;
+        }
+      }
       if (existing && !force) {
         existing.aliases = [
           ...new Set(
@@ -319,6 +390,7 @@ export const scrape = async ({
     // must never delete a crest that is still valid.
     if (
       !limit &&
+      !source.skipDuplicates &&
       failures.every((entry) => !entry.startsWith(`${county.slug}/${code}`))
     ) {
       const removed = removeAssets(

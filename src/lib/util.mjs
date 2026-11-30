@@ -133,3 +133,68 @@ export const absoluteUrl = (value, base) => {
 };
 
 export const isHttpUrl = (value) => /^https?:\/\//i.test(value ?? "");
+
+export const normaliseName = (value) =>
+  String(value ?? "")
+    .toLowerCase()
+    .replace(/['’`]/g, "")
+    .normalize("NFKD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/[^a-z0-9]+/g, " ")
+    .trim();
+
+const CLUB_SUFFIXES = new Set([
+  "gaa",
+  "gac",
+  "clg",
+  "gfc",
+  "hc",
+  "lgfa",
+  "lgfc",
+  "camogie",
+  "club",
+]);
+
+const tokensFor = (value) =>
+  normaliseName(value)
+    .split(" ")
+    .filter((token) => token.length > 1 && !CLUB_SUFFIXES.has(token))
+    .map((token) =>
+      token.length > 2 && !token.endsWith("ss")
+        ? token.replace(/s$/, "")
+        : token,
+    );
+
+/** Loose name match used to compare an external roster with the register. */
+export const namesMatch = (name, candidates) => {
+  const left = tokensFor(name);
+  if (!left.length) return true;
+  return candidates.some((candidate) => {
+    const right = tokensFor(candidate);
+    if (right.length < 2 || left.length < 2)
+      return normaliseName(name) === normaliseName(candidate);
+    return (
+      left.every((token) => right.includes(token)) ||
+      right.every((token) => left.includes(token))
+    );
+  });
+};
+
+/**
+ * A stricter match for adding a second source's crest: one side must be
+ * contained in the other and share a distinctive (five letter) token.
+ */
+export const confidentMatch = (name, candidates) => {
+  const left = tokensFor(name);
+  return candidates.some((candidate) => {
+    const right = tokensFor(candidate);
+    if (!left.length || !right.length) return false;
+    const contained =
+      left.every((token) => right.includes(token)) ||
+      right.every((token) => left.includes(token));
+    const distinctive = left.some(
+      (token) => token.length >= 5 && right.includes(token),
+    );
+    return contained && distinctive;
+  });
+};
