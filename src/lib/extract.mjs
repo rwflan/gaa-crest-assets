@@ -18,6 +18,7 @@ export const isNoiseName = (name, countyName) => {
   )
     return true;
   if (lower === "gaa" || lower === "clg" || lower === "lgfa") return true;
+  if (lower === `${county} camogie`) return true;
   return false;
 };
 
@@ -43,7 +44,17 @@ const titleName = (value) =>
 
 const nameFromImageUrl = (url) => {
   const file = decodeURIComponent(url.split("/").pop() ?? "").split("?")[0];
-  return titleName(file.replace(/\.(png|jpe?g|gif|webp|svg)$/i, ""));
+  let name = titleName(
+    file
+      .replace(/\.(png|jpe?g|gif|webp|svg)$/i, "")
+      .replace(/-[a-z]\d{8,}$/i, ""),
+  );
+  if (name && name === name.toLowerCase())
+    name = name
+      .split(" ")
+      .map((word) => word.charAt(0).toUpperCase() + word.slice(1))
+      .join(" ");
+  return name;
 };
 
 const pushCandidate = (list, seen, candidate, countyName) => {
@@ -156,7 +167,7 @@ const sportlomoGrid = (html, { pageUrl, countyName }) => {
     if (!image.length) return;
     const src = imageFrom($, image);
     const name = cleanName(
-      $(element).find(".title a").first().text() ||
+      $(element).find(".title a, a:has(h2), a:has(h3)").first().text() ||
         image.attr("alt") ||
         nameFromImageUrl(src),
     );
@@ -197,6 +208,76 @@ const antrimAssets = (html, { pageUrl, countyName }) => {
   return list;
 };
 
+/**
+ * Dublin GAA publishes a single Next.js all-clubs page. Each club is an
+ * <article> with a cloudfront crest and a heading linking to its club page.
+ * The source image is the asset before the /m/ transformation path.
+ */
+/**
+ * Some WordPress directories publish crest files without alt text. The
+ * filename is the club name; `pathIncludes` narrows the adapter to the club
+ * upload folder so sponsor and site artwork is not picked up.
+ */
+const wordpressImageFilenames = (html, { pageUrl, countyName, source }) => {
+  const $ = load(html);
+  const list = [];
+  const seen = new Set();
+  const pathIncludes = source?.pathIncludes ?? "";
+  $("img").each((_, element) => {
+    const image = $(element);
+    const src = imageFrom($, image);
+    if (!src) return;
+    if (!/wp-content\/uploads/i.test(src)) return;
+    if (pathIncludes && !src.includes(pathIncludes)) return;
+    if (!/wp-image-\d+/.test(String(image.attr("class") ?? ""))) return;
+    const name = nameFromImageUrl(stripSizeSuffix(src));
+    pushCandidate(
+      list,
+      seen,
+      {
+        name,
+        url: absoluteUrl(stripSizeSuffix(src), pageUrl),
+        fallbackUrl: absoluteUrl(src, pageUrl),
+        pageUrl,
+      },
+      countyName,
+    );
+  });
+  return list;
+};
+
+const nextClubCards = (html, { pageUrl, countyName }) => {
+  const $ = load(html);
+  const list = [];
+  const seen = new Set();
+  $("article").each((_, element) => {
+    const image = $(element)
+      .find("img")
+      .filter((_, img) =>
+        /cloudfront\.net\/f\//i.test(
+          `${$(img).attr("src") ?? ""} ${$(img).attr("data-src") ?? ""}`,
+        ),
+      )
+      .first();
+    const link = $(element).find("h2 a, h3 a").first();
+    if (!image.length || !link.length) return;
+    const src = imageFrom($, image);
+    const name = cleanName(link.text());
+    pushCandidate(
+      list,
+      seen,
+      {
+        name,
+        url: src.split("/m/")[0],
+        pageUrl: absoluteUrl(link.attr("href") ?? "", pageUrl),
+        slugHint: new URL(link.attr("href") ?? pageUrl, pageUrl).pathname,
+      },
+      countyName,
+    );
+  });
+  return list;
+};
+
 const manual = (html, { source }) =>
   (source.clubs ?? []).map((club) => ({
     name: club.name,
@@ -212,6 +293,8 @@ export const ADAPTERS = {
   "wp-alt-images": wordpressAltImages,
   "sportlomo-grid": sportlomoGrid,
   "antrim-assets": antrimAssets,
+  "next-club-cards": nextClubCards,
+  "wp-image-filenames": wordpressImageFilenames,
   manual,
 };
 

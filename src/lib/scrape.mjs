@@ -223,7 +223,16 @@ export const scrape = async ({
     let candidates;
     try {
       const html = await fetchText(source.url, { force });
-      candidates = dedupeCandidates(extractCandidates(source, html), source);
+      candidates = dedupeCandidates(
+        [
+          ...extractCandidates(source, html),
+          ...(source.extraClubs ?? []).map((club) => ({
+            ...club,
+            pageUrl: club.pageUrl ?? source.url,
+          })),
+        ],
+        source,
+      );
     } catch (error) {
       failures.push(`${county.slug}/${code}: ${error.message}`);
       log(`  failed to read directory: ${error.message}`);

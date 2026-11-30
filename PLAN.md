@@ -61,9 +61,15 @@ when its directory source is identified; otherwise it is recorded as a gap.
 | 5     | Britain and overseas: London, Lancashire, Warwickshire, New York                                                | pending                           |
 | 6     | Second passes: missing artwork, amalgamations, Irish aliases                                                    | pending                           |
 
-The first implementation pass added 927 crests: 19 county/code sources are
-now configured and scraped, bringing the library to 1,323 club crests. The
-remaining codes are visible as `pending` in `reports/coverage.md`.
+The first implementation pass added 927 crests from 19 county/code sources;
+the second added a further 550 from 11 more sources (Clare, Dublin,
+Fermanagh, Meath, Offaly, Waterford, Wexford and Wicklow GAA, plus Antrim,
+Longford and Meath LGFA). The library now holds 1,873 club crests.
+
+`reports/coverage.md` is generated from both the source register and
+`sources/rosters.json`, an external list of affiliated clubs used only to
+name gaps. It lists 412 clubs still without a crest, including 18 in Carlow,
+19 in Antrim and the 41 Derry clubs whose board publishes no artwork.
 
 Counties that share the same county-board platform are handled by one adapter,
 which is why the Leinster and Ulster phases move quickly: the WordPress club

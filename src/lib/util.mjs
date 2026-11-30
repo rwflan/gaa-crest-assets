@@ -18,6 +18,7 @@ export const indexPath = join(distRoot, "index.html");
 export const reportsRoot = join(repoRoot, "reports");
 export const coverageJson = join(reportsRoot, "coverage.json");
 export const coverageMarkdown = join(reportsRoot, "coverage.md");
+export const rosterFile = join(repoRoot, "sources", "rosters.json");
 export const cacheRoot = join(repoRoot, ".cache");
 export const downloadCache = join(cacheRoot, "downloads");
 
@@ -101,6 +102,12 @@ export const aliasFromSlug = (href) => {
   const last = parts[parts.length - 1] ?? "";
   const slug = last.replace(/\.(?:html?|php|aspx?)$/i, "");
   if (!/^[a-z0-9-]+$/i.test(slug) || /^\d+$/.test(slug)) return "";
+  if (
+    /^(clubs?|club-list|all-clubs|club-directory|club-information|clubs-list)$/i.test(
+      slug,
+    )
+  )
+    return "";
   return slug
     .split("-")
     .filter(Boolean)

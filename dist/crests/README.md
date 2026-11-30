@@ -9,7 +9,7 @@ https://raw.githubusercontent.com/rwflan/gaa-crest-assets/main/dist
 
 ## What is here
 
-- `crests/clubs/<slug>.png` - 1323 club crests, each
+- `crests/clubs/<slug>.png` - 1873 club crests, each
   alongside the 112px square `<slug>-post.png` derivative that ProBoards
   posts embed.
 - `crests/counties/<slug>.png` - 36 county boards,
@@ -37,38 +37,38 @@ no usable directory has been identified yet.
 
 | County | Province | GAA | LGFA | Camogie |
 | ------ | -------- | --- | ---- | ------- |
-| Antrim | Ulster | 47/47 | pending | pending |
-| Armagh | Ulster | 47/47 | pending | pending |
-| Carlow | Leinster | 8/8 | pending | pending |
-| Cavan | Ulster | 41/41 | pending | pending |
-| Clare | Munster | pending | pending | pending |
-| Cork | Munster | 169/169 | pending | pending |
+| Antrim | Ulster | 47/104 (19 gap) | 35/35 | pending |
+| Armagh | Ulster | 47/122 (56 gap) | pending | pending |
+| Carlow | Leinster | 8/28 (18 gap) | pending | pending |
+| Cavan | Ulster | 41/48 (3 gap) | pending | pending |
+| Clare | Munster | 52/74 (4 gap) | pending | pending |
+| Cork | Munster | 169/204 (16 gap) | pending | pending |
 | Derry | Ulster | pending | pending | pending |
-| Donegal | Ulster | 40/40 | pending | pending |
-| Down | Ulster | 48/48 | pending | pending |
-| Dublin | Leinster | pending | pending | pending |
-| Fermanagh | Ulster | pending | pending | pending |
+| Donegal | Ulster | 40/74 (6 gap) | pending | pending |
+| Down | Ulster | 48/60 (7 gap) | pending | pending |
+| Dublin | Leinster | 87/172 (7 gap) | pending | pending |
+| Fermanagh | Ulster | 23/40 | pending | pending |
 | Galway | Connacht | 85 imported | 41 imported | 35 imported |
-| Kerry | Munster | 70/70 | pending | pending |
-| Kildare | Leinster | 48/48 | 40/40 | 26/26 |
-| Kilkenny | Leinster | 41/41 | pending | 34/34 |
-| Laois | Leinster | 48/48 | 19/19 | pending |
+| Kerry | Munster | 70/94 (16 gap) | pending | pending |
+| Kildare | Leinster | 48/59 (9 gap) | 40/40 | 26/26 |
+| Kilkenny | Leinster | 41/52 (2 gap) | pending | 34/34 |
+| Laois | Leinster | 48/61 (3 gap) | 19/19 | pending |
 | Leitrim | Connacht | 25 imported | 19 imported | 0 imported |
 | Limerick | Munster | pending | pending | pending |
-| Longford | Leinster | pending | pending | pending |
+| Longford | Leinster | pending | 16/16 | pending |
 | Louth | Leinster | pending | pending | pending |
 | Mayo | Connacht | 60 imported | 35 imported | 4 imported |
-| Meath | Leinster | pending | pending | pending |
-| Monaghan | Ulster | 32/32 | pending | pending |
-| Offaly | Leinster | pending | pending | pending |
+| Meath | Leinster | 60/74 | 51/51 | pending |
+| Monaghan | Ulster | 32/47 (14 gap) | pending | pending |
+| Offaly | Leinster | 41/51 (6 gap) | pending | pending |
 | Roscommon | Connacht | 32 imported | 7 imported | 6 imported |
 | Sligo | Connacht | 26 imported | 21 imported | 0 imported |
-| Tipperary | Munster | 71/71 | pending | pending |
-| Tyrone | Ulster | 52/52 | pending | pending |
-| Waterford | Munster | pending | pending | pending |
-| Westmeath | Leinster | 46/46 | pending | pending |
-| Wexford | Leinster | pending | pending | pending |
-| Wicklow | Leinster | pending | pending | pending |
+| Tipperary | Munster | 71/106 (10 gap) | pending | pending |
+| Tyrone | Ulster | 52/108 (24 gap) | pending | pending |
+| Waterford | Munster | 103/118 (11 gap) | pending | pending |
+| Westmeath | Leinster | 46/60 (1 gap) | pending | pending |
+| Wexford | Leinster | 44/79 (15 gap) | pending | pending |
+| Wicklow | Leinster | 38/76 (4 gap) | pending | pending |
 | London | Britain and overseas | pending | pending | pending |
 | New York | Britain and overseas | pending | pending | pending |
 | Lancashire | Britain and overseas | pending | pending | pending |

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T14:03:58.443Z",
+  "generatedAt": "2026-11-30T14:22:34.563Z",
   "standards": {
     "crestMaxPixels": 192,
     "postCanvasPixels": 112,
@@ -10,17 +10,17 @@
     "format": "png"
   },
   "totals": {
-    "clubs": 1323,
+    "clubs": 1873,
     "counties": 36,
     "fallback": 1,
     "byCode": {
-      "gaa": 1036,
-      "lgfa": 182,
+      "gaa": 1484,
+      "lgfa": 284,
       "camogie": 105
     },
-    "readySources": 19,
-    "pendingSources": 74,
-    "gaps": 0,
+    "readySources": 30,
+    "pendingSources": 63,
+    "gaps": 412,
     "unscopedClubs": 0
   },
   "counties": [
@@ -35,19 +35,43 @@
           "source": "https://antrim.gaa.ie/clubs/",
           "adapter": "antrim-assets",
           "registered": 47,
-          "discovered": 47,
-          "missing": [],
+          "discovered": 104,
+          "missing": [
+            "Cardinal O'Donnell's",
+            "Ballymoney",
+            "Cushendun Emmets",
+            "Dunloy Cuchullain's",
+            "Glenshesk",
+            "Henry Joy McCracken's",
+            "Lagmore Gaels",
+            "McQuillan's",
+            "Michael Dwyer's",
+            "Na Fuiseoige",
+            "Naomh Eoin",
+            "Naomh Mhuire, Aghagallon",
+            "Oisín Glenariff",
+            "Sean Martin's",
+            "Sean McDermott's",
+            "Sean Stinson's",
+            "Shane O'Neill's, Glenarm",
+            "St Enda's",
+            "Wolfe Tones GAC, Greencastle"
+          ],
+          "rosterCount": 57,
           "extra": [],
           "capturedAt": "2026-11-30T13:48:56.216Z"
         },
         "lgfa": {
-          "status": "pending",
-          "note": "Official Antrim LGFA domain not yet identified.",
+          "status": "ready",
           "partial": false,
-          "registered": 0,
-          "discovered": 0,
+          "source": "https://antrimlgfa.ie/clubs/",
+          "adapter": "antrim-assets",
+          "registered": 35,
+          "discovered": 35,
           "missing": [],
-          "extra": []
+          "rosterCount": 0,
+          "extra": [],
+          "capturedAt": "2026-11-30T14:16:50.520Z"
         },
         "camogie": {
           "status": "pending",
@@ -56,6 +80,7 @@
           "registered": 0,
           "discovered": 0,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         }
       }
@@ -71,8 +96,66 @@
           "source": "https://armaghgaa.net/clubs/",
           "adapter": "wp-image-title",
           "registered": 47,
-          "discovered": 47,
-          "missing": [],
+          "discovered": 122,
+          "missing": [
+            "Annaghmore Pearses Gaelic Football Club (GFC)",
+            "Ballyhegan Davitts",
+            "St Brenda's Camogie Club, Ballymacnab",
+            "St Patrick's, Carrickcruppen",
+            "Clady Sean South's",
+            "Shane O'Neill's, Camloch",
+            "Clonmore Robert Emmet's",
+            "Collegeland O'Rahilly's",
+            "Crosmaglen Rangers",
+            "Derrymacash St Enda's Camogie Club",
+            "Derrynoose St Mochua's",
+            "Dorsey Emmet's",
+            "Dromintee St Patrick's",
+            "Forkhill Peadar Ó Doirnín",
+            "Granemore St Mary's",
+            "Grange St Colmcille's",
+            "High Moss Sarsfields",
+            "Keady Michael Dwyer's",
+            "Killeavy St Moninna's",
+            "Lurgan Clan na Gael",
+            "Madden Raparees",
+            "St Joseph's Camogie Club, Madden",
+            "Maghery Sean MacDermott's GAC",
+            "Middletown Eoghan Ruadh (football), Na Fianna (hurling), St John's (camogie)",
+            "Mullaghbawn Cuchullian's",
+            "Mullabrack O'Donovan Rossa",
+            "St Patrick's, Cullyhanna",
+            "Portadown Tír na nÓg",
+            "Poyntzpass Redmond O'Hanlon's",
+            "Silverbridge Harps",
+            "Tullysaran O'Connell's",
+            "Whitecross St. Killian's",
+            "Bessbrook Geraldines",
+            "William O'Brien's, Camloch",
+            "Carnally William Orr's",
+            "CBS Armagh Past Pupils Union",
+            "Clonalig Dillons",
+            "Corlis Mitchels",
+            "Creggan Red Hands",
+            "Creggan Rovers",
+            "Crievekiernan Harps",
+            "Crossmaglen Geraldines",
+            "Culloville Sons of O'Connell",
+            "Culloville William O'Brien's",
+            "Crossmaglen Plunketts",
+            "Kevin Barry's, Cullyhanna",
+            "Michael Davitts, Lurgan",
+            "Jonesboro Border Rangers",
+            "Mobane",
+            "O'Donnell's, Armagh",
+            "Phelim Brady's, Darkley",
+            "Red Hands, Armagh",
+            "Red Hands, Crossmaglen",
+            "Tir na nÓg, Armagh",
+            "Tom Williams GFC, Cullyhanna-Dorsey",
+            "Young Ireland, Armagh"
+          ],
+          "rosterCount": 78,
           "extra": [],
           "capturedAt": "2026-11-30T13:48:56.235Z"
         },
@@ -83,6 +166,7 @@
           "registered": 0,
           "discovered": 0,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         },
         "camogie": {
@@ -92,6 +176,7 @@
           "registered": 0,
           "discovered": 0,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         }
       }
@@ -108,8 +193,28 @@
           "source": "https://carlowgaa.ie/clubs/",
           "adapter": "wp-alt-images",
           "registered": 8,
-          "discovered": 8,
-          "missing": [],
+          "discovered": 28,
+          "missing": [
+            "Asca",
+            "Bagenalstown Gaels",
+            "Ballinabranna",
+            "Ballon",
+            "Ballinkillen",
+            "Burren Rangers",
+            "Carlow Town HC",
+            "Clonmore",
+            "Éire Óg",
+            "Fenagh",
+            "Fighting Cocks",
+            "Naomh Eoin",
+            "Palatine",
+            "Rathvilly",
+            "St Mullin's",
+            "Setanta",
+            "St Patrick's",
+            "Tinryland"
+          ],
+          "rosterCount": 26,
           "extra": [],
           "capturedAt": "2026-11-30T13:48:56.242Z"
         },
@@ -120,6 +225,7 @@
           "registered": 0,
           "discovered": 0,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         },
         "camogie": {
@@ -129,6 +235,7 @@
           "registered": 0,
           "discovered": 0,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         }
       }
@@ -144,8 +251,13 @@
           "source": "https://cavangaa.ie/clubs/",
           "adapter": "wordpress-cards",
           "registered": 41,
-          "discovered": 41,
-          "missing": [],
+          "discovered": 48,
+          "missing": [
+            "Drumgoon",
+            "Mullahoran Dreadnoughts",
+            "Pearse Óg Hurling Club"
+          ],
+          "rosterCount": 42,
           "extra": [],
           "capturedAt": "2026-11-30T13:48:56.259Z"
         },
@@ -156,6 +268,7 @@
           "registered": 0,
           "discovered": 0,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         },
         "camogie": {
@@ -165,6 +278,7 @@
           "registered": 0,
           "discovered": 0,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         }
       }
@@ -175,13 +289,21 @@
       "province": "Munster",
       "codes": {
         "gaa": {
-          "status": "pending",
-          "note": "Clare GAA club directory does not publish crest artwork.",
+          "status": "ready",
           "partial": false,
-          "registered": 0,
-          "discovered": 0,
-          "missing": [],
-          "extra": []
+          "source": "https://clare.gaa.ie/clubs/",
+          "adapter": "wordpress-cards",
+          "registered": 52,
+          "discovered": 74,
+          "missing": [
+            "Ballyvaughan-Fanore",
+            "Kilkee-Bealaha",
+            "O'Curry's, Doonaha",
+            "Wolfe Tones, Shannon"
+          ],
+          "rosterCount": 52,
+          "extra": [],
+          "capturedAt": "2026-11-30T14:09:52.469Z"
         },
         "lgfa": {
           "status": "pending",
@@ -190,6 +312,7 @@
           "registered": 0,
           "discovered": 0,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         },
         "camogie": {
@@ -199,6 +322,7 @@
           "registered": 0,
           "discovered": 0,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         }
       }
@@ -214,8 +338,26 @@
           "source": "https://corkgaa.ie/clubs/",
           "adapter": "sportlomo-grid",
           "registered": 169,
-          "discovered": 169,
-          "missing": [],
+          "discovered": 204,
+          "missing": [
+            "Abbey Rovers",
+            "Awbeg Rangers",
+            "Glengarriff",
+            "Kilmeen",
+            "O'Donovan Rossa",
+            "Tadhg MacCarthaigh",
+            "Carrignavar",
+            "Fr. O'Neills",
+            "Glenbower Rovers",
+            "Kilnamartyra",
+            "Ballinure",
+            "CIT",
+            "Delaney Rovers",
+            "Laochra Aeracha",
+            "Rochestown",
+            "St Nicholas'"
+          ],
+          "rosterCount": 163,
           "extra": [],
           "capturedAt": "2026-11-30T13:48:56.288Z"
         },
@@ -226,6 +368,7 @@
           "registered": 0,
           "discovered": 0,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         },
         "camogie": {
@@ -235,6 +378,7 @@
           "registered": 0,
           "discovered": 0,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         }
       }
@@ -249,8 +393,51 @@
           "note": "Derry GAA club directory URL not yet identified.",
           "partial": false,
           "registered": 0,
-          "discovered": 0,
-          "missing": [],
+          "discovered": 41,
+          "missing": [
+            "Ardmore",
+            "Ballerin",
+            "Ballinascreen",
+            "Ballinderry",
+            "Ballymaguigan",
+            "Banagher",
+            "Bellaghy",
+            "Castledawson",
+            "Claudy",
+            "Craigbane",
+            "Culmore Cu Chulainns",
+            "Desertmartin",
+            "Doire Colmcille",
+            "Doire Trasna",
+            "Drum",
+            "Drumsurn",
+            "Dungiven",
+            "Eoghan Rua",
+            "Faughanvale",
+            "Foreglen",
+            "Glack",
+            "Glen",
+            "Glenullin",
+            "Greenlough",
+            "Kevin Lynch's Hurling Club",
+            "Kilrea",
+            "Lavey",
+            "Limavady",
+            "Lissan",
+            "Loup",
+            "Magherafelt",
+            "Magilligan",
+            "Moneymore",
+            "Na Magha",
+            "Newbridge",
+            "Ógra Colmcille",
+            "Seán Dolans",
+            "Slaughtmanus",
+            "Slaughtneil",
+            "Steelstown",
+            "Swatragh"
+          ],
+          "rosterCount": 41,
           "extra": []
         },
         "lgfa": {
@@ -260,6 +447,7 @@
           "registered": 0,
           "discovered": 0,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         },
         "camogie": {
@@ -269,6 +457,7 @@
           "registered": 0,
           "discovered": 0,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         }
       }
@@ -284,8 +473,16 @@
           "source": "https://donegalgaa.ie/clubs/",
           "adapter": "wordpress-cards",
           "registered": 40,
-          "discovered": 40,
-          "missing": [],
+          "discovered": 74,
+          "missing": [
+            "Red Hughs, Killygordon",
+            "Seán Mac Cumhaill's",
+            "Setanta",
+            "Burt",
+            "Naomh Pádraig, Muff",
+            "Naomh Colmcille"
+          ],
+          "rosterCount": 40,
           "extra": [],
           "capturedAt": "2026-11-30T13:48:56.303Z"
         },
@@ -296,6 +493,7 @@
           "registered": 0,
           "discovered": 0,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         },
         "camogie": {
@@ -305,6 +503,7 @@
           "registered": 0,
           "discovered": 0,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         }
       }
@@ -320,8 +519,17 @@
           "source": "https://downgaa.net/clubs/",
           "adapter": "wordpress-cards",
           "registered": 48,
-          "discovered": 48,
-          "missing": [],
+          "discovered": 60,
+          "missing": [
+            "St Mary's Burren",
+            "Killyleagh",
+            "John Mitchel",
+            "Mourne HC",
+            "Newry Bosco",
+            "Russell Gaelic Union, Downpatrick",
+            "Warrenpoint"
+          ],
+          "rosterCount": 50,
           "extra": [],
           "capturedAt": "2026-11-30T13:48:56.317Z"
         },
@@ -332,6 +540,7 @@
           "registered": 0,
           "discovered": 0,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         },
         "camogie": {
@@ -341,6 +550,7 @@
           "registered": 0,
           "discovered": 0,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         }
       }
@@ -351,30 +561,43 @@
       "province": "Leinster",
       "codes": {
         "gaa": {
-          "status": "pending",
-          "note": "Dublin GAA club directory URL not yet identified.",
+          "status": "ready",
           "partial": false,
-          "registered": 0,
-          "discovered": 0,
-          "missing": [],
-          "extra": []
+          "source": "https://www.dublingaa.ie/mens-football/all-clubs",
+          "adapter": "next-club-cards",
+          "registered": 87,
+          "discovered": 172,
+          "missing": [
+            "Ballinteer Saint Johns Dublin 16",
+            "Ballyfermot de la Salle Dublin 10",
+            "O'Dywers Balbriggan N. Co Dublin",
+            "Parnells Coolock Dublin 5",
+            "Réalt Dearg Drimnagh /Long Mile Road",
+            "St Finnian's (Newcastle) S. Co Dublin",
+            "St Joseph's/OCB Sherrif St-North Wall Dublin 1"
+          ],
+          "rosterCount": 87,
+          "extra": [],
+          "capturedAt": "2026-11-30T14:10:08.156Z"
         },
         "lgfa": {
           "status": "pending",
-          "note": "Official Dublin LGFA directory not yet identified.",
+          "note": "Dublin LGFA clubs share the GAA crest directory indexed under dublin-gaa.",
           "partial": false,
           "registered": 0,
           "discovered": 0,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         },
         "camogie": {
           "status": "pending",
-          "note": "Official Dublin camogie directory not yet identified.",
+          "note": "Dublin camogie clubs share the GAA crest directory indexed under dublin-gaa.",
           "partial": false,
           "registered": 0,
           "discovered": 0,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         }
       }
@@ -385,13 +608,16 @@
       "province": "Ulster",
       "codes": {
         "gaa": {
-          "status": "pending",
-          "note": "Fermanagh GAA club directory URL not yet identified.",
+          "status": "ready",
           "partial": false,
-          "registered": 0,
-          "discovered": 0,
+          "source": "https://fermanagh.gaa.ie/clubs/",
+          "adapter": "wordpress-cards",
+          "registered": 23,
+          "discovered": 40,
           "missing": [],
-          "extra": []
+          "rosterCount": 23,
+          "extra": [],
+          "capturedAt": "2026-11-30T14:10:37.526Z"
         },
         "lgfa": {
           "status": "pending",
@@ -400,6 +626,7 @@
           "registered": 0,
           "discovered": 0,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         },
         "camogie": {
@@ -409,6 +636,7 @@
           "registered": 0,
           "discovered": 0,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         }
       }
@@ -425,6 +653,7 @@
           "registered": 85,
           "discovered": 85,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         },
         "lgfa": {
@@ -434,6 +663,7 @@
           "registered": 41,
           "discovered": 41,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         },
         "camogie": {
@@ -443,6 +673,7 @@
           "registered": 35,
           "discovered": 35,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         }
       }
@@ -458,8 +689,26 @@
           "source": "https://kerrygaa.ie/clubs/",
           "adapter": "wordpress-cards",
           "registered": 70,
-          "discovered": 70,
-          "missing": [],
+          "discovered": 94,
+          "missing": [
+            "Feale Rangers (divisional team)",
+            "Shannon Rangers (divisional team)",
+            "St Kieran's (divisional team)",
+            "Crotta O'Neill's",
+            "West Kerry (divisional team)",
+            "Mid Kerry (divisional team)",
+            "East Kerry (divisional team)",
+            "St Patrick's",
+            "South Kerry (divisional team)",
+            "Derrynane (Now Sneem-Derrynane)",
+            "Renard",
+            "Sneem (Now Sneem-Derrynane)",
+            "Kenmare District Team (divisional team)",
+            "Tralee (divisional team)",
+            "Kerins O'Rahilly's",
+            "St. Patrick's Blennerville"
+          ],
+          "rosterCount": 80,
           "extra": [],
           "capturedAt": "2026-11-30T13:48:56.341Z"
         },
@@ -470,6 +719,7 @@
           "registered": 0,
           "discovered": 0,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         },
         "camogie": {
@@ -479,6 +729,7 @@
           "registered": 0,
           "discovered": 0,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         }
       }
@@ -494,8 +745,19 @@
           "source": "https://kildaregaa.ie/clubs/",
           "adapter": "wordpress-cards",
           "registered": 48,
-          "discovered": 48,
-          "missing": [],
+          "discovered": 59,
+          "missing": [
+            "Capagh",
+            "Cill Daingin",
+            "Curragh Camp",
+            "Grangeolvin",
+            "Military College",
+            "Monasterevin",
+            "Raheen",
+            "St Edward's",
+            "Twomilehouse"
+          ],
+          "rosterCount": 49,
           "extra": [],
           "capturedAt": "2026-11-30T13:48:56.364Z"
         },
@@ -507,6 +769,7 @@
           "registered": 40,
           "discovered": 40,
           "missing": [],
+          "rosterCount": 0,
           "extra": [],
           "capturedAt": "2026-11-30T14:02:59.842Z"
         },
@@ -518,6 +781,7 @@
           "registered": 26,
           "discovered": 26,
           "missing": [],
+          "rosterCount": 0,
           "extra": [],
           "capturedAt": "2026-11-30T14:03:33.911Z"
         }
@@ -534,8 +798,12 @@
           "source": "https://kilkennygaa.ie/clubs/",
           "adapter": "wordpress-cards",
           "registered": 41,
-          "discovered": 41,
-          "missing": [],
+          "discovered": 52,
+          "missing": [
+            "Fenians Johnstown",
+            "Rower–Inistiogue"
+          ],
+          "rosterCount": 41,
           "extra": [],
           "capturedAt": "2026-11-30T13:48:56.373Z"
         },
@@ -546,6 +814,7 @@
           "registered": 0,
           "discovered": 0,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         },
         "camogie": {
@@ -556,6 +825,7 @@
           "registered": 34,
           "discovered": 34,
           "missing": [],
+          "rosterCount": 0,
           "extra": [],
           "capturedAt": "2026-11-30T14:03:41.891Z"
         }
@@ -572,8 +842,13 @@
           "source": "https://laoisgaa.ie/clubs/",
           "adapter": "wordpress-cards",
           "registered": 48,
-          "discovered": 48,
-          "missing": [],
+          "discovered": 61,
+          "missing": [
+            "Abbeyleix",
+            "St Fintan's, Colt",
+            "Tinnahinch"
+          ],
+          "rosterCount": 47,
           "extra": [],
           "capturedAt": "2026-11-30T13:48:56.382Z"
         },
@@ -585,6 +860,7 @@
           "registered": 19,
           "discovered": 19,
           "missing": [],
+          "rosterCount": 0,
           "extra": [],
           "capturedAt": "2026-11-30T14:03:12.415Z"
         },
@@ -595,6 +871,7 @@
           "registered": 0,
           "discovered": 0,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         }
       }
@@ -611,6 +888,7 @@
           "registered": 25,
           "discovered": 25,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         },
         "lgfa": {
@@ -620,6 +898,7 @@
           "registered": 19,
           "discovered": 19,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         },
         "camogie": {
@@ -629,6 +908,7 @@
           "registered": 0,
           "discovered": 0,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         }
       }
@@ -643,8 +923,78 @@
           "note": "Limerick GAA club directory does not publish crest artwork.",
           "partial": false,
           "registered": 0,
-          "discovered": 0,
-          "missing": [],
+          "discovered": 68,
+          "missing": [
+            "Abbey Sarsfields",
+            "Ballinacurra Gaels",
+            "Ballybrown",
+            "Claughaun",
+            "Crecora/Manister",
+            "Kildimo/Pallaskenry",
+            "Monaleen",
+            "Mungret/St Paul's",
+            "Na Piarsaigh",
+            "Old Christians",
+            "Patrickswell",
+            "St. Patrick's",
+            "Treaty Gaels Camogie Club",
+            "Ahane",
+            "Ballybricken",
+            "Caherconlish",
+            "Caherline",
+            "Cappamore",
+            "Doon",
+            "Fedamore",
+            "Kilteely-Dromkeen",
+            "Knockane",
+            "Murroe/Boher",
+            "Oola",
+            "Pallasgreen",
+            "South Liberties",
+            "Ballylanders",
+            "Banogue",
+            "Blackrock",
+            "Bruff",
+            "Bruree",
+            "Camogue Rovers",
+            "Castletown/Ballyagran",
+            "Croom",
+            "Dromin/Athlacca",
+            "Effin",
+            "Garryspillane",
+            "Galbally",
+            "Galtee Gaels",
+            "Glenroe",
+            "Hospital/Herbertstown",
+            "Kilmallock",
+            "Knockainey",
+            "Staker Wallace",
+            "Adare",
+            "Askeaton",
+            "Athea",
+            "Ballysteen",
+            "Cappagh",
+            "Croagh-Kilfinny",
+            "Dromcollogher/Broadford",
+            "Fr Casey's (Abbeyfeale)",
+            "Feenagh/Kilmeedy",
+            "Feoghanagh/Castlemahon",
+            "Gerald Griffins",
+            "Glin",
+            "Granagh/Ballingarry",
+            "Kilcornan",
+            "Killeedy",
+            "Knockaderry",
+            "Monagea",
+            "Mountcollins",
+            "Newcastle West",
+            "Rathkeale",
+            "St Kierans",
+            "St. Senan's",
+            "Templeglantine",
+            "Tournafulla"
+          ],
+          "rosterCount": 68,
           "extra": []
         },
         "lgfa": {
@@ -654,6 +1004,7 @@
           "registered": 0,
           "discovered": 0,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         },
         "camogie": {
@@ -663,6 +1014,7 @@
           "registered": 0,
           "discovered": 0,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         }
       }
@@ -677,18 +1029,34 @@
           "note": "Longford GAA club directory does not publish crest artwork.",
           "partial": false,
           "registered": 0,
-          "discovered": 0,
-          "missing": [],
+          "discovered": 22,
+          "missing": [
+            "Abbeylara",
+            "Ardagh Moydow",
+            "Ballymahon",
+            "Cashel",
+            "Killoe Young Emmets",
+            "Fr. Manning Gaels",
+            "Kenagh",
+            "Legan Sarsfields",
+            "Mullinalaghta St Columbas",
+            "St. Munis Forgney",
+            "Young Grattans"
+          ],
+          "rosterCount": 22,
           "extra": []
         },
         "lgfa": {
-          "status": "pending",
-          "note": "Official Longford LGFA domain not yet identified.",
+          "status": "ready",
           "partial": false,
-          "registered": 0,
-          "discovered": 0,
+          "source": "https://longfordlgfa.ie/our-clubs/",
+          "adapter": "wp-image-filenames",
+          "registered": 16,
+          "discovered": 16,
           "missing": [],
-          "extra": []
+          "rosterCount": 0,
+          "extra": [],
+          "capturedAt": "2026-11-30T14:17:01.148Z"
         },
         "camogie": {
           "status": "pending",
@@ -697,6 +1065,7 @@
           "registered": 0,
           "discovered": 0,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         }
       }
@@ -711,8 +1080,51 @@
           "note": "Louth GAA club directory URL not yet identified.",
           "partial": false,
           "registered": 0,
-          "discovered": 0,
-          "missing": [],
+          "discovered": 41,
+          "missing": [
+            "Annaghminnon Rovers",
+            "Na Piarsaigh/Blackrock",
+            "Clan na Gael",
+            "Cooley Kickhams",
+            "Cúchulainn Gaels",
+            "Dreadnots",
+            "Dowdallshill",
+            "Dundalk Gaels",
+            "Dundalk Young Irelands",
+            "Geraldines",
+            "Glen Emmets",
+            "Glyde Rangers",
+            "Hunterstown Rovers",
+            "John Mitchells",
+            "Kilkerly Emmets",
+            "Knockbridge",
+            "Lann Léire",
+            "Mattock Rangers",
+            "Naomh Fhionnbarra",
+            "Naomh Máirtín",
+            "Naomh Malachi",
+            "Naomh Moninne",
+            "Newtown Blues",
+            "O'Connells",
+            "Oliver Plunketts",
+            "O'Raghallaighs",
+            "Pearse Óg",
+            "Roche Emmets",
+            "Seán McDermott's",
+            "Seán O'Mahony's",
+            "Stabannon Parnells",
+            "St Bride's",
+            "St Fechin's",
+            "St. Joseph's",
+            "St. Kevin's",
+            "St Mary's, Ardee",
+            "St Mochta's",
+            "St.Nicholas",
+            "St Patrick's",
+            "Westerns",
+            "Wolfe Tones"
+          ],
+          "rosterCount": 41,
           "extra": []
         },
         "lgfa": {
@@ -722,6 +1134,7 @@
           "registered": 0,
           "discovered": 0,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         },
         "camogie": {
@@ -731,6 +1144,7 @@
           "registered": 0,
           "discovered": 0,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         }
       }
@@ -747,6 +1161,7 @@
           "registered": 60,
           "discovered": 60,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         },
         "lgfa": {
@@ -756,6 +1171,7 @@
           "registered": 35,
           "discovered": 35,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         },
         "camogie": {
@@ -765,6 +1181,7 @@
           "registered": 4,
           "discovered": 4,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         }
       }
@@ -775,22 +1192,28 @@
       "province": "Leinster",
       "codes": {
         "gaa": {
-          "status": "pending",
-          "note": "Meath GAA club directory URL not yet identified.",
+          "status": "ready",
           "partial": false,
-          "registered": 0,
-          "discovered": 0,
+          "source": "https://meath.gaa.ie/clubs/",
+          "adapter": "wordpress-cards",
+          "registered": 60,
+          "discovered": 74,
           "missing": [],
-          "extra": []
+          "rosterCount": 60,
+          "extra": [],
+          "capturedAt": "2026-11-30T14:10:45.014Z"
         },
         "lgfa": {
-          "status": "pending",
-          "note": "Official Meath LGFA domain not yet identified.",
+          "status": "ready",
           "partial": false,
-          "registered": 0,
-          "discovered": 0,
+          "source": "https://meathlgfa.ie/clubloc/",
+          "adapter": "sportlomo-grid",
+          "registered": 51,
+          "discovered": 51,
           "missing": [],
-          "extra": []
+          "rosterCount": 0,
+          "extra": [],
+          "capturedAt": "2026-11-30T14:17:06.054Z"
         },
         "camogie": {
           "status": "pending",
@@ -799,6 +1222,7 @@
           "registered": 0,
           "discovered": 0,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         }
       }
@@ -814,8 +1238,24 @@
           "source": "https://monaghangaa.ie/clubs/",
           "adapter": "wordpress-cards",
           "registered": 32,
-          "discovered": 32,
-          "missing": [],
+          "discovered": 47,
+          "missing": [
+            "Ballybay Brothers Pearses",
+            "Carrickmacross Emmets",
+            "Castleblayney Faughs",
+            "Clontibret O'Neills",
+            "Corduff Gaels",
+            "Cremartin Shamrocks",
+            "Doohamlet O'Neills",
+            "Drumhowan Geraldines",
+            "Fergal O'Hanlon's",
+            "Killanny Geraldines",
+            "Killeevan",
+            "Latton O'Rahilly's",
+            "Magheracloone Mitchells",
+            "Truagh Gaels"
+          ],
+          "rosterCount": 31,
           "extra": [],
           "capturedAt": "2026-11-30T13:48:56.393Z"
         },
@@ -826,6 +1266,7 @@
           "registered": 0,
           "discovered": 0,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         },
         "camogie": {
@@ -835,6 +1276,7 @@
           "registered": 0,
           "discovered": 0,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         }
       }
@@ -845,13 +1287,23 @@
       "province": "Leinster",
       "codes": {
         "gaa": {
-          "status": "pending",
-          "note": "Offaly GAA club directory URL not yet identified.",
+          "status": "ready",
           "partial": false,
-          "registered": 0,
-          "discovered": 0,
-          "missing": [],
-          "extra": []
+          "source": "https://offaly.gaa.ie/clubs/",
+          "adapter": "wordpress-cards",
+          "registered": 41,
+          "discovered": 51,
+          "missing": [
+            "Ballyskenagh",
+            "Brosna Gaels",
+            "Clareen",
+            "Killeigh",
+            "Kilurin",
+            "St Carthage"
+          ],
+          "rosterCount": 40,
+          "extra": [],
+          "capturedAt": "2026-11-30T14:14:44.059Z"
         },
         "lgfa": {
           "status": "pending",
@@ -860,6 +1312,7 @@
           "registered": 0,
           "discovered": 0,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         },
         "camogie": {
@@ -869,6 +1322,7 @@
           "registered": 0,
           "discovered": 0,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         }
       }
@@ -885,6 +1339,7 @@
           "registered": 32,
           "discovered": 32,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         },
         "lgfa": {
@@ -894,6 +1349,7 @@
           "registered": 7,
           "discovered": 7,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         },
         "camogie": {
@@ -903,6 +1359,7 @@
           "registered": 6,
           "discovered": 6,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         }
       }
@@ -919,6 +1376,7 @@
           "registered": 26,
           "discovered": 26,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         },
         "lgfa": {
@@ -928,6 +1386,7 @@
           "registered": 21,
           "discovered": 21,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         },
         "camogie": {
@@ -937,6 +1396,7 @@
           "registered": 0,
           "discovered": 0,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         }
       }
@@ -952,8 +1412,20 @@
           "source": "https://tipperary.gaa.ie/clubs/",
           "adapter": "wordpress-cards",
           "registered": 71,
-          "discovered": 71,
-          "missing": [],
+          "discovered": 106,
+          "missing": [
+            "Ballyneale",
+            "Éire Óg Annacarty",
+            "Glengar",
+            "Golden–Kilfeakle",
+            "Grangemockler",
+            "Inane Rovers",
+            "Kildangan",
+            "Mullinahone",
+            "Templederry",
+            "Thomas MacDonagh's"
+          ],
+          "rosterCount": 75,
           "extra": [],
           "capturedAt": "2026-11-30T13:48:56.407Z"
         },
@@ -964,6 +1436,7 @@
           "registered": 0,
           "discovered": 0,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         },
         "camogie": {
@@ -973,6 +1446,7 @@
           "registered": 0,
           "discovered": 0,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         }
       }
@@ -988,8 +1462,34 @@
           "source": "https://tyronegaa.ie/clubs/",
           "adapter": "wordpress-cards",
           "registered": 52,
-          "discovered": 52,
-          "missing": [],
+          "discovered": 108,
+          "missing": [
+            "Aghaloo O'Neill's",
+            "Aghyaran St Davog's",
+            "Ardboe O'Donovan Rossa",
+            "Badoney Ladies GFC",
+            "Camowen Gaels HC",
+            "Clonoe O'Rahilly's",
+            "Dromore Naomh Eoin HC",
+            "Eskra Emmets",
+            "Fintona Setanta HC",
+            "Loughmacrory St Teresa's",
+            "Naomh Colum Cille HC & CC",
+            "Sperrin Óg",
+            "Benburb Eoghan Ruadh GAC",
+            "Coa HC",
+            "Dregish Pearse Og",
+            "Dunamanagh GAC",
+            "Glassmullagh St Colmcille's HC",
+            "Golan GAC",
+            "Knocknagor CC",
+            "Moy Phelim Roe GAC",
+            "Newtownstewart St Eugene's",
+            "Pearse Óg GAC, Leckpatrick",
+            "Trillick MacDonagh's GFC",
+            "Trillick Red Hands GFC"
+          ],
+          "rosterCount": 69,
           "extra": [],
           "capturedAt": "2026-11-30T13:48:56.419Z"
         },
@@ -1000,6 +1500,7 @@
           "registered": 0,
           "discovered": 0,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         },
         "camogie": {
@@ -1009,6 +1510,7 @@
           "registered": 0,
           "discovered": 0,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         }
       }
@@ -1019,13 +1521,28 @@
       "province": "Munster",
       "codes": {
         "gaa": {
-          "status": "pending",
-          "note": "Waterford GAA club directory URL not yet identified.",
+          "status": "ready",
           "partial": false,
-          "registered": 0,
-          "discovered": 0,
-          "missing": [],
-          "extra": []
+          "source": "https://www.waterfordgaa.ie/club-map/",
+          "adapter": "sportlomo-grid",
+          "registered": 103,
+          "discovered": 118,
+          "missing": [
+            "Afane Cappoquin",
+            "Ardmore",
+            "Colligan–Emmets",
+            "Clonea Power–Rathgormack",
+            "Erins Hope Dungarvan",
+            "Gaultier",
+            "Mount Melleray",
+            "The Nire–Fourmilewater",
+            "Rinn Ó gCuanach",
+            "Shandon Rovers",
+            "St Paul's"
+          ],
+          "rosterCount": 48,
+          "extra": [],
+          "capturedAt": "2026-11-30T14:11:04.652Z"
         },
         "lgfa": {
           "status": "pending",
@@ -1034,6 +1551,7 @@
           "registered": 0,
           "discovered": 0,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         },
         "camogie": {
@@ -1043,6 +1561,7 @@
           "registered": 0,
           "discovered": 0,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         }
       }
@@ -1058,8 +1577,11 @@
           "source": "https://westmeathgaa.ie/clubs/",
           "adapter": "wordpress-cards",
           "registered": 46,
-          "discovered": 46,
-          "missing": [],
+          "discovered": 60,
+          "missing": [
+            "Na Piarsaigh Westmeath"
+          ],
+          "rosterCount": 47,
           "extra": [],
           "capturedAt": "2026-11-30T13:48:56.433Z"
         },
@@ -1070,6 +1592,7 @@
           "registered": 0,
           "discovered": 0,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         },
         "camogie": {
@@ -1079,6 +1602,7 @@
           "registered": 0,
           "discovered": 0,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         }
       }
@@ -1089,13 +1613,32 @@
       "province": "Leinster",
       "codes": {
         "gaa": {
-          "status": "pending",
-          "note": "Wexford GAA club directory URL not yet identified.",
+          "status": "ready",
           "partial": false,
-          "registered": 0,
-          "discovered": 0,
-          "missing": [],
-          "extra": []
+          "source": "https://wexfordgaa.ie/clubs/",
+          "adapter": "wp-image-filenames",
+          "registered": 44,
+          "discovered": 79,
+          "missing": [
+            "Adamstown",
+            "Ballyfad",
+            "Blackwater St Brigid's",
+            "Clonard",
+            "Craanford",
+            "Davidstown–Courtnacuddy",
+            "Geraldine O'Hanrahans",
+            "Gusserane O'Rahilly's",
+            "Kilanerin–Ballyfad",
+            "Kilmore",
+            "Marshalstown-Castledockrell",
+            "Ratharogue–Cushinstown",
+            "Réalt Na Mara–Ballygarrett",
+            "Sarsfields",
+            "St Mary's Maudlintown"
+          ],
+          "rosterCount": 47,
+          "extra": [],
+          "capturedAt": "2026-11-30T14:14:57.491Z"
         },
         "lgfa": {
           "status": "pending",
@@ -1104,6 +1647,7 @@
           "registered": 0,
           "discovered": 0,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         },
         "camogie": {
@@ -1113,6 +1657,7 @@
           "registered": 0,
           "discovered": 0,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         }
       }
@@ -1123,13 +1668,21 @@
       "province": "Leinster",
       "codes": {
         "gaa": {
-          "status": "pending",
-          "note": "Wicklow GAA club directory URL not yet identified.",
+          "status": "ready",
           "partial": false,
-          "registered": 0,
-          "discovered": 0,
-          "missing": [],
-          "extra": []
+          "source": "https://officialwicklowgaa.ie/clubs/",
+          "adapter": "wordpress-cards",
+          "registered": 38,
+          "discovered": 76,
+          "missing": [
+            "Arklow Geraldines, Ballmoney",
+            "Lacken",
+            "Newtownmountkennedy",
+            "Shillelagh"
+          ],
+          "rosterCount": 39,
+          "extra": [],
+          "capturedAt": "2026-11-30T14:15:11.113Z"
         },
         "lgfa": {
           "status": "pending",
@@ -1138,6 +1691,7 @@
           "registered": 0,
           "discovered": 0,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         },
         "camogie": {
@@ -1147,6 +1701,7 @@
           "registered": 0,
           "discovered": 0,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         }
       }
@@ -1163,6 +1718,7 @@
           "registered": 0,
           "discovered": 0,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         },
         "lgfa": {
@@ -1172,6 +1728,7 @@
           "registered": 0,
           "discovered": 0,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         },
         "camogie": {
@@ -1181,6 +1738,7 @@
           "registered": 0,
           "discovered": 0,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         }
       }
@@ -1197,6 +1755,7 @@
           "registered": 0,
           "discovered": 0,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         },
         "lgfa": {
@@ -1206,6 +1765,7 @@
           "registered": 0,
           "discovered": 0,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         },
         "camogie": {
@@ -1215,6 +1775,7 @@
           "registered": 0,
           "discovered": 0,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         }
       }
@@ -1231,6 +1792,7 @@
           "registered": 0,
           "discovered": 0,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         },
         "lgfa": {
@@ -1240,6 +1802,7 @@
           "registered": 0,
           "discovered": 0,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         },
         "camogie": {
@@ -1249,6 +1812,7 @@
           "registered": 0,
           "discovered": 0,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         }
       }
@@ -1265,6 +1829,7 @@
           "registered": 0,
           "discovered": 0,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         },
         "lgfa": {
@@ -1274,6 +1839,7 @@
           "registered": 0,
           "discovered": 0,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         },
         "camogie": {
@@ -1283,6 +1849,7 @@
           "registered": 0,
           "discovered": 0,
           "missing": [],
+          "rosterCount": 0,
           "extra": []
         }
       }

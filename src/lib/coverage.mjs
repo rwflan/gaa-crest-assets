@@ -1,4 +1,4 @@
-import { mkdir, writeFile } from "node:fs/promises";
+import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { counties } from "../../sources/counties.mjs";
 import {
   codeLabel,
@@ -6,14 +6,66 @@ import {
   coverageJson,
   coverageMarkdown,
   reportsRoot,
+  rosterFile,
   STANDARDS,
 } from "./util.mjs";
 
 const normaliseName = (value) =>
   String(value ?? "")
     .toLowerCase()
+    .replace(/['’`]/g, "")
+    .normalize("NFKD")
+    .replace(/[\u0300-\u036f]/g, "")
     .replace(/[^a-z0-9]+/g, " ")
     .trim();
+
+const CLUB_SUFFIXES = new Set([
+  "gaa",
+  "gac",
+  "clg",
+  "gfc",
+  "hc",
+  "lgfa",
+  "lgfc",
+  "camogie",
+  "club",
+]);
+
+const tokensFor = (value) =>
+  normaliseName(value)
+    .split(" ")
+    .filter((token) => token.length > 1 && !CLUB_SUFFIXES.has(token))
+    // "St Mary's" and "St Marys" are the same club in fixture feeds.
+    .map((token) =>
+      token.length > 2 && !token.endsWith("ss")
+        ? token.replace(/s$/, "")
+        : token,
+    );
+
+/** Match an external roster name against registered names and aliases. */
+const rosterMatched = (name, registered) => {
+  const left = tokensFor(name);
+  if (!left.length) return true;
+  return registered.some((candidate) => {
+    const right = tokensFor(candidate);
+    if (right.length < 2 || left.length < 2) {
+      return normaliseName(name) === normaliseName(candidate);
+    }
+    return (
+      left.every((token) => right.includes(token)) ||
+      right.every((token) => left.includes(token))
+    );
+  });
+};
+
+const loadRosters = async () => {
+  try {
+    const payload = JSON.parse(await readFile(rosterFile, "utf8"));
+    return payload.rosters ?? {};
+  } catch {
+    return {};
+  }
+};
 
 const codeFromWords = (value) => {
   if (/camogie/i.test(value)) return "camogie";
@@ -63,18 +115,34 @@ const registeredByScope = (registry) => {
 
 export const computeCoverage = async (registry, discovery = {}) => {
   const { map, unscoped } = registeredByScope(registry);
+  const rosters = await loadRosters();
   const rows = counties.map((county) => {
+    const countyNames = (map.get(`${county.slug}/gaa`) ?? [])
+      .concat(
+        map.get(`${county.slug}/lgfa`) ?? [],
+        map.get(`${county.slug}/camogie`) ?? [],
+      )
+      .flatMap((asset) => [asset.name, ...(asset.aliases ?? [])]);
     const codes = {};
     for (const code of CODES) {
       const source = county.sources[code];
       const registered = map.get(`${county.slug}/${code}`) ?? [];
       const captured = discovery[`${county.slug}/${code}`];
-      const discoveredNames = captured?.names ?? [];
-      const registeredNames = new Set(
-        registered.map((asset) => normaliseName(asset.name)),
-      );
+      const roster =
+        source?.status === "imported"
+          ? []
+          : (rosters[`${county.slug}/${code}`] ?? []);
+      const discoveredNames = [
+        ...new Set([...(captured?.names ?? []), ...roster]),
+      ];
+      const registeredNames = registered.flatMap((asset) => [
+        asset.name,
+        ...(asset.aliases ?? []),
+      ]);
       const missing = discoveredNames.filter(
-        (name) => !registeredNames.has(normaliseName(name)),
+        (name) =>
+          !rosterMatched(name, registeredNames) &&
+          !rosterMatched(name, countyNames),
       );
       const discoveredSet = new Set(discoveredNames.map(normaliseName));
       const extra = registered
@@ -89,6 +157,7 @@ export const computeCoverage = async (registry, discovery = {}) => {
         registered: registered.length,
         discovered: discoveredNames.length || registered.length,
         missing: source?.status === "imported" ? [] : missing,
+        rosterCount: roster.length,
         extra: source?.status === "ready" ? extra : [],
         capturedAt: captured?.capturedAt,
       };

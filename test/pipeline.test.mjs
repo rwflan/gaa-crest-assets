@@ -180,3 +180,52 @@ test("legacy register identifiers still resolve to a county and code", () => {
     { county: "roscommon", code: "gaa" },
   );
 });
+
+test("Next.js all-clubs pages pair a cloudfront crest with the club heading", () => {
+  const html = `
+    <article>
+      <img alt="St. Brigids crest" src="https://cdn.cloudfront.net/f/311724/100x99/abc/st-brigids.png/m/1920x0/filters:quality(75)" />
+      <h2><a href="/clubs/st-brigids">St. Brigids</a></h2>
+    </article>
+    <article>
+      <img alt="Dublin GAA crest" src="https://cdn.cloudfront.net/f/311724/logo/dublin.png" />
+      <h2><a href="/about">Dublin GAA</a></h2>
+    </article>`;
+  const candidates = extractCandidates(
+    {
+      adapter: "next-club-cards",
+      url: "https://www.dublingaa.ie/mens-football/all-clubs",
+      countyName: "Dublin",
+    },
+    html,
+  );
+  assert.equal(candidates.length, 1);
+  assert.equal(candidates[0].name, "St. Brigids");
+  assert.equal(
+    candidates[0].url,
+    "https://cdn.cloudfront.net/f/311724/100x99/abc/st-brigids.png",
+  );
+});
+
+test("upload images without alt text yield a readable club name", () => {
+  const html = `
+    <img class="wp-image-535 size-thumbnail" src="https://longfordlgfa.ie/wp-content/uploads/2025/01/ballymore-lgfa-150x150.jpg" />
+    <img class="wp-image-84 size-thumbnail" src="https://longfordlgfa.ie/wp-content/uploads/2025/01/clonguish-lgfa-e1738171551211-150x150.jpg" />`;
+  const candidates = extractCandidates(
+    {
+      adapter: "wp-image-filenames",
+      url: "https://longfordlgfa.ie/our-clubs/",
+      countyName: "Longford",
+      pathIncludes: "/wp-content/uploads/202",
+    },
+    html,
+  );
+  assert.deepEqual(
+    candidates.map((entry) => entry.name),
+    ["Ballymore Lgfa", "Clonguish Lgfa"],
+  );
+  assert.equal(
+    candidates[0].url,
+    "https://longfordlgfa.ie/wp-content/uploads/2025/01/ballymore-lgfa.jpg",
+  );
+});
