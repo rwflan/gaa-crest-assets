@@ -40,16 +40,27 @@ const countAssets = (assets) => ({
   fallback: assets.filter((asset) => asset.kind === "fallback").length,
 });
 
+const GENERIC_ALIASES = new Set(["club", "clubs", "home", "all clubs"]);
+
 export const saveRegistry = async (registry) => {
-  const assets = [...registry.assets].sort(
-    (left, right) =>
-      (KIND_ORDER[left.kind] ?? 9) - (KIND_ORDER[right.kind] ?? 9) ||
-      left.id.localeCompare(right.id),
-  );
+  const assets = registry.assets
+    .map((asset) => ({
+      ...asset,
+      aliases: (asset.aliases ?? []).filter(
+        (alias) => !GENERIC_ALIASES.has(alias.toLowerCase()),
+      ),
+    }))
+    .sort(
+      (left, right) =>
+        (KIND_ORDER[left.kind] ?? 9) - (KIND_ORDER[right.kind] ?? 9) ||
+        left.id.localeCompare(right.id),
+    );
   const next = {
     ...registry,
     generatedFrom: {
-      ...registry.generatedFrom,
+      repository: "https://github.com/rwflan/gaa-crest-assets",
+      repositoryVisibility: "public",
+      path: "dist/crests",
       retrievedAt: new Date().toISOString(),
     },
     standards: {

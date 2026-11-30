@@ -19,6 +19,8 @@ pnpm scrape --county=kildare --code=gaa
 pnpm scrape --code=gaa                       # every ready GAA source
 pnpm scrape --force --county=down --code=gaa # re-download and re-normalise
 pnpm validate                                # standards, checksums, orphans
+node scripts/build-rosters.mjs               # refresh the external gap list
+pnpm coverage                                # name clubs still without crests
 pnpm test
 ```
 
@@ -34,6 +36,7 @@ pnpm test
 | `dist/crests/registry.json` | names, aliases, sources, licences, sizes and SHA-256 checksums |
 | `dist/crests/README.md`     | generated standards, coverage and source summary               |
 | `sources/counties.mjs`      | the county/code source register and adapters                   |
+| `sources/rosters.json`      | external club names used to report gaps                        |
 | `src/lib/`                  | fetch, extract, normalise, register, coverage and validation   |
 | `reports/coverage.md`       | generated county-by-code coverage report                       |
 | `PLAN.md`                   | the rollout plan this pipeline implements                      |

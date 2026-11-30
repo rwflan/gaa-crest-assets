@@ -35,7 +35,11 @@ export const counties = [
         "https://antrim.gaa.ie/clubs/",
         "Antrim GAA club directory",
       ),
-      lgfa: pending("Official Antrim LGFA domain not yet identified."),
+      lgfa: source(
+        "antrim-assets",
+        "https://antrimlgfa.ie/clubs/",
+        "Antrim LGFA club directory",
+      ),
       camogie: pending("Official Antrim camogie domain not yet identified."),
     },
   },
@@ -98,7 +102,11 @@ export const counties = [
     province: "Munster",
     legacyPrefix: "clare",
     sources: {
-      gaa: pending("Clare GAA club directory does not publish crest artwork."),
+      gaa: source(
+        "wordpress-cards",
+        "https://clare.gaa.ie/clubs/",
+        "Clare GAA club directory",
+      ),
       lgfa: pending("Official Clare LGFA domain not yet identified."),
       camogie: pending("Official Clare camogie domain not yet identified."),
     },
@@ -170,9 +178,17 @@ export const counties = [
     province: "Leinster",
     legacyPrefix: "dublin",
     sources: {
-      gaa: pending("Dublin GAA club directory URL not yet identified."),
-      lgfa: pending("Official Dublin LGFA directory not yet identified."),
-      camogie: pending("Official Dublin camogie directory not yet identified."),
+      gaa: source(
+        "next-club-cards",
+        "https://www.dublingaa.ie/mens-football/all-clubs",
+        "Dublin GAA all-clubs directory",
+      ),
+      lgfa: pending(
+        "Dublin LGFA clubs share the GAA crest directory indexed under dublin-gaa.",
+      ),
+      camogie: pending(
+        "Dublin camogie clubs share the GAA crest directory indexed under dublin-gaa.",
+      ),
     },
   },
   {
@@ -182,7 +198,11 @@ export const counties = [
     province: "Ulster",
     legacyPrefix: "fermanagh",
     sources: {
-      gaa: pending("Fermanagh GAA club directory URL not yet identified."),
+      gaa: source(
+        "wordpress-cards",
+        "https://fermanagh.gaa.ie/clubs/",
+        "Fermanagh GAA club directory",
+      ),
       lgfa: pending("Official Fermanagh LGFA domain not yet identified."),
       camogie: pending("Official Fermanagh camogie domain not yet identified."),
     },
@@ -315,7 +335,12 @@ export const counties = [
       gaa: pending(
         "Longford GAA club directory does not publish crest artwork.",
       ),
-      lgfa: pending("Official Longford LGFA domain not yet identified."),
+      lgfa: source(
+        "wp-image-filenames",
+        "https://longfordlgfa.ie/our-clubs/",
+        "Longford LGFA club directory",
+        { pathIncludes: "/wp-content/uploads/202" },
+      ),
       camogie: pending("Official Longford camogie domain not yet identified."),
     },
   },
@@ -350,8 +375,16 @@ export const counties = [
     province: "Leinster",
     legacyPrefix: "meath",
     sources: {
-      gaa: pending("Meath GAA club directory URL not yet identified."),
-      lgfa: pending("Official Meath LGFA domain not yet identified."),
+      gaa: source(
+        "wordpress-cards",
+        "https://meath.gaa.ie/clubs/",
+        "Meath GAA club directory",
+      ),
+      lgfa: source(
+        "sportlomo-grid",
+        "https://meathlgfa.ie/clubloc/",
+        "Meath LGFA club locator",
+      ),
       camogie: pending("Official Meath camogie domain not yet identified."),
     },
   },
@@ -378,7 +411,11 @@ export const counties = [
     province: "Leinster",
     legacyPrefix: "offaly",
     sources: {
-      gaa: pending("Offaly GAA club directory URL not yet identified."),
+      gaa: source(
+        "wordpress-cards",
+        "https://offaly.gaa.ie/clubs/",
+        "Offaly GAA club directory",
+      ),
       lgfa: pending("Official Offaly LGFA domain not yet identified."),
       camogie: pending("Official Offaly camogie domain not yet identified."),
     },
@@ -446,7 +483,11 @@ export const counties = [
     province: "Munster",
     legacyPrefix: "waterford",
     sources: {
-      gaa: pending("Waterford GAA club directory URL not yet identified."),
+      gaa: source(
+        "sportlomo-grid",
+        "https://www.waterfordgaa.ie/club-map/",
+        "Waterford GAA club map",
+      ),
       lgfa: pending("Official Waterford LGFA domain not yet identified."),
       camogie: pending("Official Waterford camogie domain not yet identified."),
     },
@@ -474,7 +515,40 @@ export const counties = [
     province: "Leinster",
     legacyPrefix: "wexford",
     sources: {
-      gaa: pending("Wexford GAA club directory URL not yet identified."),
+      gaa: source(
+        "wp-image-filenames",
+        "https://wexfordgaa.ie/clubs/",
+        "Wexford GAA club directory",
+        {
+          pathIncludes: "/2022/09/",
+          extraClubs: [
+            {
+              name: "Clonee",
+              url: "https://wexfordgaa.ie/wp-content/uploads/2023/02/Clonee-1.png",
+            },
+            {
+              name: "Naomh Eanna",
+              url: "https://wexfordgaa.ie/wp-content/uploads/jet-form-builder/36e131af7d4e74aed508a7b6c625f2de/2023/03/Naomh-Eanna.png",
+            },
+            {
+              name: "Rapparees Starlights",
+              url: "https://wexfordgaa.ie/wp-content/uploads/2023/02/Rapparees-Starlights.png",
+            },
+            {
+              name: "Shelmaliers",
+              url: "https://wexfordgaa.ie/wp-content/uploads/2023/02/Shelmaliers.png",
+            },
+            {
+              name: "St. Abbans Adamstown",
+              url: "https://wexfordgaa.ie/wp-content/uploads/2023/02/St.-Abbans-Adamstown.png",
+            },
+            {
+              name: "St. Johns Volunteers",
+              url: "https://wexfordgaa.ie/wp-content/uploads/2023/02/St.-Johns-Volunteers.png",
+            },
+          ],
+        },
+      ),
       lgfa: pending("Official Wexford LGFA domain not yet identified."),
       camogie: pending("Official Wexford camogie domain not yet identified."),
     },
@@ -486,7 +560,11 @@ export const counties = [
     province: "Leinster",
     legacyPrefix: "wicklow",
     sources: {
-      gaa: pending("Wicklow GAA club directory URL not yet identified."),
+      gaa: source(
+        "wordpress-cards",
+        "https://officialwicklowgaa.ie/clubs/",
+        "Wicklow GAA club directory",
+      ),
       lgfa: pending("Official Wicklow LGFA domain not yet identified."),
       camogie: pending("Official Wicklow camogie domain not yet identified."),
     },
